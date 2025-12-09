@@ -1,0 +1,15 @@
+$schema: https://azuremlschemas.azureedge.net/latest/commandJob.schema.json
+code: .
+command: >
+  bash -lc "
+    python -V &&
+    pip install -r requirements.txt &&
+    python sequential_trainer.py --non-interactive --plan-file seq_plan.yaml
+  "
+
+
+environment:
+  image: mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:latest
+compute: azureml:cpu-cluster
+experiment_name: masterarbeit
+display_name: cloud-run-seq

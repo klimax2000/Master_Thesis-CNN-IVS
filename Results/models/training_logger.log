@@ -1,0 +1,3914 @@
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-09-05 00:39:10
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250905_003910
+Config: tmp_train_har_NAN_nearest_neighbor_v17_iv_tensor.pt.yaml
+Model type: HAR Vectorized (Analytical OLS)
+HAR (Vectorized): Uses analytical OLS solution - epochs/LR/batch size not applicable
+Device: cpu
+Loading pre-split data...
+Training data: X[3087, 264], y[3087, 88]
+Validation data: X[772, 264], y[772, 88]
+HAR Vectorized model initialized
+Loss: MSE
+Training HAR model...
+HAR model trained successfully!
+Calculating validation metrics...
+HAR Vectorized | VAL -> MSE: 0.000133, MAE: 0.007506, QLIKE: 0.001062, R²: 0.9729
+Retraining HAR on combined train+validation data for final model...
+Final HAR model trained on 3859 combined samples
+✅ HAR Vectorized training completed in 0.18s
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-09-05 00:39:04
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250905_003904
+Config: tmp_train_har_NAN_global_median_v17_iv_tensor.pt.yaml
+Model type: HAR Vectorized (Analytical OLS)
+HAR (Vectorized): Uses analytical OLS solution - epochs/LR/batch size not applicable
+Device: cpu
+Loading pre-split data...
+Training data: X[3087, 264], y[3087, 88]
+Validation data: X[772, 264], y[772, 88]
+HAR Vectorized model initialized
+Loss: MSE
+Training HAR model...
+HAR model trained successfully!
+Calculating validation metrics...
+HAR Vectorized | VAL -> MSE: 0.000124, MAE: 0.007219, QLIKE: 0.000990, R²: 0.9747
+Retraining HAR on combined train+validation data for final model...
+Final HAR model trained on 3859 combined samples
+✅ HAR Vectorized training completed in 0.18s
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-09-05 00:38:58
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250905_003858
+Config: tmp_train_har_NAN_global_mean_v17_iv_tensor.pt.yaml
+Model type: HAR Vectorized (Analytical OLS)
+HAR (Vectorized): Uses analytical OLS solution - epochs/LR/batch size not applicable
+Device: cpu
+Loading pre-split data...
+Training data: X[3087, 264], y[3087, 88]
+Validation data: X[772, 264], y[772, 88]
+HAR Vectorized model initialized
+Loss: MSE
+Training HAR model...
+HAR model trained successfully!
+Calculating validation metrics...
+HAR Vectorized | VAL -> MSE: 0.000124, MAE: 0.007207, QLIKE: 0.000988, R²: 0.9748
+Retraining HAR on combined train+validation data for final model...
+Final HAR model trained on 3859 combined samples
+✅ HAR Vectorized training completed in 0.20s
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-09-05 00:38:51
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250905_003851
+Config: tmp_train_har_NAN_delta_median_v17_iv_tensor.pt.yaml
+Model type: HAR Vectorized (Analytical OLS)
+HAR (Vectorized): Uses analytical OLS solution - epochs/LR/batch size not applicable
+Device: cpu
+Loading pre-split data...
+Training data: X[3087, 264], y[3087, 88]
+Validation data: X[772, 264], y[772, 88]
+HAR Vectorized model initialized
+Loss: MSE
+Training HAR model...
+HAR model trained successfully!
+Calculating validation metrics...
+HAR Vectorized | VAL -> MSE: 0.000133, MAE: 0.007507, QLIKE: 0.001062, R²: 0.9729
+Retraining HAR on combined train+validation data for final model...
+Final HAR model trained on 3859 combined samples
+✅ HAR Vectorized training completed in 0.19s
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-09-05 00:38:45
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250905_003845
+Config: tmp_train_har_NAN_delta_mean_v17_iv_tensor.pt.yaml
+Model type: HAR Vectorized (Analytical OLS)
+HAR (Vectorized): Uses analytical OLS solution - epochs/LR/batch size not applicable
+Device: cpu
+Loading pre-split data...
+Training data: X[3087, 264], y[3087, 88]
+Validation data: X[772, 264], y[772, 88]
+HAR Vectorized model initialized
+Loss: MSE
+Training HAR model...
+HAR model trained successfully!
+Calculating validation metrics...
+HAR Vectorized | VAL -> MSE: 0.000133, MAE: 0.007507, QLIKE: 0.001062, R²: 0.9729
+Retraining HAR on combined train+validation data for final model...
+Final HAR model trained on 3859 combined samples
+✅ HAR Vectorized training completed in 0.21s
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-09-05 00:38:39
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250905_003839
+Config: tmp_train_har_NAN_custom_value_100_v17_iv_tensor.pt.yaml
+Model type: HAR Vectorized (Analytical OLS)
+HAR (Vectorized): Uses analytical OLS solution - epochs/LR/batch size not applicable
+Device: cpu
+Loading pre-split data...
+Training data: X[3087, 264], y[3087, 88]
+Validation data: X[772, 264], y[772, 88]
+HAR Vectorized model initialized
+Loss: MSE
+Training HAR model...
+HAR model trained successfully!
+Calculating validation metrics...
+HAR Vectorized | VAL -> MSE: 0.310144, MAE: 0.270857, QLIKE: 0.209311, R²: -62.3182
+Retraining HAR on combined train+validation data for final model...
+Final HAR model trained on 3859 combined samples
+✅ HAR Vectorized training completed in 0.31s
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-09-05 00:15:09
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250905_001509
+Config: tmp_train_cnn_NAN_global_mean_v17_iv_tensor.pt.yaml
+Model type: CNN
+Epochs: 500, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training data: X[3088, 1, 8, 11], y[3088, 1, 8, 11]
+Validation data: X[772, 1, 8, 11], y[772, 1, 8, 11]
+Loss: MSE
+Model parameters: 305
+Starting training loop...
+Epoch 001/500 | train: 0.022789 | val: 0.013655
+Epoch 002/500 | train: 0.010261 | val: 0.010000
+Epoch 003/500 | train: 0.007574 | val: 0.006780
+Epoch 004/500 | train: 0.005002 | val: 0.004412
+Epoch 005/500 | train: 0.003246 | val: 0.002928
+Epoch 006/500 | train: 0.002216 | val: 0.002125
+Epoch 007/500 | train: 0.001654 | val: 0.001665
+Epoch 008/500 | train: 0.001304 | val: 0.001354
+Epoch 009/500 | train: 0.001040 | val: 0.001094
+Epoch 010/500 | train: 0.000833 | val: 0.000886
+Epoch 011/500 | train: 0.000712 | val: 0.000781
+Epoch 012/500 | train: 0.000647 | val: 0.000727
+Epoch 013/500 | train: 0.000603 | val: 0.000684
+Epoch 014/500 | train: 0.000572 | val: 0.000650
+Epoch 015/500 | train: 0.000541 | val: 0.000615
+Epoch 016/500 | train: 0.000514 | val: 0.000577
+Epoch 017/500 | train: 0.000486 | val: 0.000538
+Epoch 018/500 | train: 0.000461 | val: 0.000511
+Epoch 019/500 | train: 0.000438 | val: 0.000488
+Epoch 020/500 | train: 0.000419 | val: 0.000478
+Epoch 021/500 | train: 0.000404 | val: 0.000458
+Epoch 022/500 | train: 0.000388 | val: 0.000442
+Epoch 023/500 | train: 0.000374 | val: 0.000429
+Epoch 024/500 | train: 0.000363 | val: 0.000421
+Epoch 025/500 | train: 0.000351 | val: 0.000411
+Epoch 026/500 | train: 0.000342 | val: 0.000401
+Epoch 027/500 | train: 0.000332 | val: 0.000391
+Epoch 028/500 | train: 0.000323 | val: 0.000386
+Epoch 029/500 | train: 0.000314 | val: 0.000375
+Epoch 030/500 | train: 0.000307 | val: 0.000366
+Epoch 031/500 | train: 0.000299 | val: 0.000358
+Epoch 032/500 | train: 0.000290 | val: 0.000350
+Epoch 033/500 | train: 0.000284 | val: 0.000341
+Epoch 034/500 | train: 0.000278 | val: 0.000332
+Epoch 035/500 | train: 0.000270 | val: 0.000325
+Epoch 036/500 | train: 0.000265 | val: 0.000318
+Epoch 037/500 | train: 0.000258 | val: 0.000313
+Epoch 038/500 | train: 0.000255 | val: 0.000304
+Epoch 039/500 | train: 0.000249 | val: 0.000298
+Epoch 040/500 | train: 0.000243 | val: 0.000291
+Epoch 041/500 | train: 0.000240 | val: 0.000286
+Epoch 042/500 | train: 0.000236 | val: 0.000280
+Epoch 043/500 | train: 0.000232 | val: 0.000276
+Epoch 044/500 | train: 0.000229 | val: 0.000268
+Epoch 045/500 | train: 0.000226 | val: 0.000266
+Epoch 046/500 | train: 0.000222 | val: 0.000259
+Epoch 047/500 | train: 0.000219 | val: 0.000254
+Epoch 048/500 | train: 0.000216 | val: 0.000254
+Epoch 049/500 | train: 0.000215 | val: 0.000247
+Epoch 050/500 | train: 0.000212 | val: 0.000243
+Early stopping at epoch 50
+✅ Training completed in 21.89s
+Best validation loss: 0.000325
+VAL -> MSE: 0.000325, MAE: 0.012337, QLIKE: 0.002722, R²: 0.9333
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-09-05 00:14:12
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250905_001412
+Config: tmp_train_cnn2_NAN_delta_median_v17_iv_tensor.pt.yaml
+Model type: CNN2
+Epochs: 500, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training data: X[3088, 1, 8, 11], y[3088, 1, 8, 11]
+Validation data: X[772, 1, 8, 11], y[772, 1, 8, 11]
+Loss: MSE
+Model parameters: 19,729
+Starting training loop...
+Epoch 001/500 | train: 0.016748 | val: 0.008515
+Epoch 002/500 | train: 0.005214 | val: 0.002785
+Epoch 003/500 | train: 0.002252 | val: 0.001415
+Epoch 004/500 | train: 0.000927 | val: 0.000461
+Epoch 005/500 | train: 0.000490 | val: 0.000370
+Epoch 006/500 | train: 0.000408 | val: 0.000324
+Epoch 007/500 | train: 0.000368 | val: 0.000313
+Epoch 008/500 | train: 0.000343 | val: 0.000290
+Epoch 009/500 | train: 0.000329 | val: 0.000285
+Epoch 010/500 | train: 0.000320 | val: 0.000262
+Epoch 011/500 | train: 0.000308 | val: 0.000257
+Epoch 012/500 | train: 0.000297 | val: 0.000248
+Epoch 013/500 | train: 0.000296 | val: 0.000241
+Epoch 014/500 | train: 0.000289 | val: 0.000252
+Epoch 015/500 | train: 0.000282 | val: 0.000229
+Epoch 016/500 | train: 0.000277 | val: 0.000228
+Epoch 017/500 | train: 0.000274 | val: 0.000217
+Epoch 018/500 | train: 0.000270 | val: 0.000207
+Epoch 019/500 | train: 0.000264 | val: 0.000207
+Epoch 020/500 | train: 0.000260 | val: 0.000202
+Epoch 021/500 | train: 0.000256 | val: 0.000202
+Epoch 022/500 | train: 0.000256 | val: 0.000205
+Epoch 023/500 | train: 0.000252 | val: 0.000191
+Epoch 024/500 | train: 0.000249 | val: 0.000191
+Epoch 025/500 | train: 0.000246 | val: 0.000186
+Epoch 026/500 | train: 0.000248 | val: 0.000202
+Epoch 027/500 | train: 0.000242 | val: 0.000186
+Epoch 028/500 | train: 0.000240 | val: 0.000180
+Epoch 029/500 | train: 0.000240 | val: 0.000181
+Epoch 030/500 | train: 0.000243 | val: 0.000179
+Epoch 031/500 | train: 0.000238 | val: 0.000179
+Epoch 032/500 | train: 0.000239 | val: 0.000176
+Early stopping at epoch 32
+✅ Training completed in 43.81s
+Best validation loss: 0.000217
+VAL -> MSE: 0.000216, MAE: 0.010393, QLIKE: 0.001742, R²: 0.9557
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-09-05 00:13:45
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250905_001345
+Config: tmp_train_cnn_NAN_delta_median_v17_iv_tensor.pt.yaml
+Model type: CNN
+Epochs: 500, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training data: X[3088, 1, 8, 11], y[3088, 1, 8, 11]
+Validation data: X[772, 1, 8, 11], y[772, 1, 8, 11]
+Loss: MSE
+Model parameters: 305
+Starting training loop...
+Epoch 001/500 | train: 0.022849 | val: 0.013653
+Epoch 002/500 | train: 0.010315 | val: 0.009998
+Epoch 003/500 | train: 0.007633 | val: 0.006779
+Epoch 004/500 | train: 0.005073 | val: 0.004411
+Epoch 005/500 | train: 0.003323 | val: 0.002930
+Epoch 006/500 | train: 0.002300 | val: 0.002128
+Epoch 007/500 | train: 0.001742 | val: 0.001671
+Epoch 008/500 | train: 0.001405 | val: 0.001367
+Epoch 009/500 | train: 0.001157 | val: 0.001150
+Epoch 010/500 | train: 0.000959 | val: 0.000934
+Epoch 011/500 | train: 0.000814 | val: 0.000807
+Epoch 012/500 | train: 0.000737 | val: 0.000750
+Epoch 013/500 | train: 0.000690 | val: 0.000710
+Epoch 014/500 | train: 0.000659 | val: 0.000683
+Epoch 015/500 | train: 0.000632 | val: 0.000661
+Epoch 016/500 | train: 0.000608 | val: 0.000637
+Epoch 017/500 | train: 0.000587 | val: 0.000613
+Epoch 018/500 | train: 0.000567 | val: 0.000595
+Epoch 019/500 | train: 0.000548 | val: 0.000573
+Epoch 020/500 | train: 0.000530 | val: 0.000564
+Epoch 021/500 | train: 0.000514 | val: 0.000544
+Epoch 022/500 | train: 0.000496 | val: 0.000521
+Epoch 023/500 | train: 0.000479 | val: 0.000495
+Epoch 024/500 | train: 0.000464 | val: 0.000476
+Epoch 025/500 | train: 0.000447 | val: 0.000456
+Epoch 026/500 | train: 0.000434 | val: 0.000432
+Epoch 027/500 | train: 0.000421 | val: 0.000420
+Epoch 028/500 | train: 0.000409 | val: 0.000404
+Epoch 029/500 | train: 0.000399 | val: 0.000388
+Epoch 030/500 | train: 0.000392 | val: 0.000378
+Epoch 031/500 | train: 0.000382 | val: 0.000373
+Epoch 032/500 | train: 0.000373 | val: 0.000364
+Epoch 033/500 | train: 0.000368 | val: 0.000349
+Epoch 034/500 | train: 0.000360 | val: 0.000343
+Epoch 035/500 | train: 0.000353 | val: 0.000338
+Epoch 036/500 | train: 0.000347 | val: 0.000334
+Epoch 037/500 | train: 0.000341 | val: 0.000323
+Epoch 038/500 | train: 0.000336 | val: 0.000317
+Epoch 039/500 | train: 0.000331 | val: 0.000315
+Epoch 040/500 | train: 0.000323 | val: 0.000312
+Epoch 041/500 | train: 0.000318 | val: 0.000306
+Epoch 042/500 | train: 0.000319 | val: 0.000297
+Epoch 043/500 | train: 0.000310 | val: 0.000299
+Epoch 044/500 | train: 0.000306 | val: 0.000291
+Epoch 045/500 | train: 0.000302 | val: 0.000278
+Epoch 046/500 | train: 0.000300 | val: 0.000282
+Epoch 047/500 | train: 0.000293 | val: 0.000273
+Epoch 048/500 | train: 0.000289 | val: 0.000265
+Early stopping at epoch 48
+✅ Training completed in 20.46s
+Best validation loss: 0.000349
+VAL -> MSE: 0.000347, MAE: 0.013417, QLIKE: 0.002985, R²: 0.9289
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-09-05 00:12:43
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250905_001243
+Config: tmp_train_cnn2_NAN_delta_mean_v17_iv_tensor.pt.yaml
+Model type: CNN2
+Epochs: 500, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training data: X[3088, 1, 8, 11], y[3088, 1, 8, 11]
+Validation data: X[772, 1, 8, 11], y[772, 1, 8, 11]
+Loss: MSE
+Model parameters: 19,729
+Starting training loop...
+Epoch 001/500 | train: 0.016748 | val: 0.008515
+Epoch 002/500 | train: 0.005214 | val: 0.002785
+Epoch 003/500 | train: 0.002252 | val: 0.001415
+Epoch 004/500 | train: 0.000927 | val: 0.000461
+Epoch 005/500 | train: 0.000490 | val: 0.000370
+Epoch 006/500 | train: 0.000408 | val: 0.000324
+Epoch 007/500 | train: 0.000368 | val: 0.000313
+Epoch 008/500 | train: 0.000343 | val: 0.000290
+Epoch 009/500 | train: 0.000329 | val: 0.000285
+Epoch 010/500 | train: 0.000320 | val: 0.000262
+Epoch 011/500 | train: 0.000308 | val: 0.000257
+Epoch 012/500 | train: 0.000297 | val: 0.000248
+Epoch 013/500 | train: 0.000296 | val: 0.000241
+Epoch 014/500 | train: 0.000289 | val: 0.000252
+Epoch 015/500 | train: 0.000282 | val: 0.000229
+Epoch 016/500 | train: 0.000277 | val: 0.000228
+Epoch 017/500 | train: 0.000274 | val: 0.000217
+Epoch 018/500 | train: 0.000270 | val: 0.000207
+Epoch 019/500 | train: 0.000264 | val: 0.000207
+Epoch 020/500 | train: 0.000260 | val: 0.000202
+Epoch 021/500 | train: 0.000256 | val: 0.000202
+Epoch 022/500 | train: 0.000256 | val: 0.000205
+Epoch 023/500 | train: 0.000252 | val: 0.000191
+Epoch 024/500 | train: 0.000249 | val: 0.000191
+Epoch 025/500 | train: 0.000246 | val: 0.000186
+Epoch 026/500 | train: 0.000248 | val: 0.000202
+Epoch 027/500 | train: 0.000242 | val: 0.000186
+Epoch 028/500 | train: 0.000240 | val: 0.000180
+Epoch 029/500 | train: 0.000240 | val: 0.000181
+Epoch 030/500 | train: 0.000243 | val: 0.000179
+Epoch 031/500 | train: 0.000238 | val: 0.000179
+Epoch 032/500 | train: 0.000239 | val: 0.000176
+Early stopping at epoch 32
+✅ Training completed in 47.79s
+Best validation loss: 0.000217
+VAL -> MSE: 0.000216, MAE: 0.010393, QLIKE: 0.001742, R²: 0.9557
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-09-05 00:12:09
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250905_001209
+Config: tmp_train_cnn_NAN_delta_mean_v17_iv_tensor.pt.yaml
+Model type: CNN
+Epochs: 500, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training data: X[3088, 1, 8, 11], y[3088, 1, 8, 11]
+Validation data: X[772, 1, 8, 11], y[772, 1, 8, 11]
+Loss: MSE
+Model parameters: 305
+Starting training loop...
+Epoch 001/500 | train: 0.022849 | val: 0.013653
+Epoch 002/500 | train: 0.010315 | val: 0.009998
+Epoch 003/500 | train: 0.007633 | val: 0.006779
+Epoch 004/500 | train: 0.005073 | val: 0.004411
+Epoch 005/500 | train: 0.003323 | val: 0.002930
+Epoch 006/500 | train: 0.002300 | val: 0.002128
+Epoch 007/500 | train: 0.001742 | val: 0.001671
+Epoch 008/500 | train: 0.001405 | val: 0.001367
+Epoch 009/500 | train: 0.001157 | val: 0.001150
+Epoch 010/500 | train: 0.000959 | val: 0.000934
+Epoch 011/500 | train: 0.000814 | val: 0.000807
+Epoch 012/500 | train: 0.000737 | val: 0.000750
+Epoch 013/500 | train: 0.000690 | val: 0.000710
+Epoch 014/500 | train: 0.000659 | val: 0.000683
+Epoch 015/500 | train: 0.000632 | val: 0.000661
+Epoch 016/500 | train: 0.000608 | val: 0.000637
+Epoch 017/500 | train: 0.000587 | val: 0.000613
+Epoch 018/500 | train: 0.000567 | val: 0.000595
+Epoch 019/500 | train: 0.000548 | val: 0.000573
+Epoch 020/500 | train: 0.000530 | val: 0.000564
+Epoch 021/500 | train: 0.000514 | val: 0.000544
+Epoch 022/500 | train: 0.000496 | val: 0.000521
+Epoch 023/500 | train: 0.000479 | val: 0.000495
+Epoch 024/500 | train: 0.000464 | val: 0.000476
+Epoch 025/500 | train: 0.000447 | val: 0.000456
+Epoch 026/500 | train: 0.000434 | val: 0.000432
+Epoch 027/500 | train: 0.000421 | val: 0.000420
+Epoch 028/500 | train: 0.000409 | val: 0.000404
+Epoch 029/500 | train: 0.000399 | val: 0.000388
+Epoch 030/500 | train: 0.000392 | val: 0.000378
+Epoch 031/500 | train: 0.000382 | val: 0.000373
+Epoch 032/500 | train: 0.000373 | val: 0.000364
+Epoch 033/500 | train: 0.000368 | val: 0.000349
+Epoch 034/500 | train: 0.000360 | val: 0.000343
+Epoch 035/500 | train: 0.000353 | val: 0.000338
+Epoch 036/500 | train: 0.000347 | val: 0.000334
+Epoch 037/500 | train: 0.000341 | val: 0.000323
+Epoch 038/500 | train: 0.000336 | val: 0.000317
+Epoch 039/500 | train: 0.000331 | val: 0.000315
+Epoch 040/500 | train: 0.000323 | val: 0.000312
+Epoch 041/500 | train: 0.000318 | val: 0.000306
+Epoch 042/500 | train: 0.000319 | val: 0.000297
+Epoch 043/500 | train: 0.000310 | val: 0.000299
+Epoch 044/500 | train: 0.000306 | val: 0.000291
+Epoch 045/500 | train: 0.000302 | val: 0.000278
+Epoch 046/500 | train: 0.000300 | val: 0.000282
+Epoch 047/500 | train: 0.000293 | val: 0.000273
+Epoch 048/500 | train: 0.000289 | val: 0.000265
+Early stopping at epoch 48
+✅ Training completed in 26.02s
+Best validation loss: 0.000349
+VAL -> MSE: 0.000347, MAE: 0.013417, QLIKE: 0.002985, R²: 0.9289
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-09-05 00:11:24
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250905_001124
+Config: tmp_train_cnn2_NAN_custom_value_100_v17_iv_tensor.pt.yaml
+Model type: CNN2
+Epochs: 500, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training data: X[3088, 1, 8, 11], y[3088, 1, 8, 11]
+Validation data: X[772, 1, 8, 11], y[772, 1, 8, 11]
+Loss: MSE
+Model parameters: 19,729
+Starting training loop...
+Epoch 001/500 | train: 211.754460 | val: 0.015673
+Epoch 002/500 | train: 126.049887 | val: 0.014959
+Epoch 003/500 | train: 118.019992 | val: 0.024805
+Epoch 004/500 | train: 115.598458 | val: 0.039212
+Epoch 005/500 | train: 114.690367 | val: 0.051211
+Epoch 006/500 | train: 113.333840 | val: 0.070564
+Epoch 007/500 | train: 112.972074 | val: 0.087294
+Epoch 008/500 | train: 113.435480 | val: 0.110910
+Epoch 009/500 | train: 112.450137 | val: 0.119298
+Epoch 010/500 | train: 112.913108 | val: 0.119254
+Epoch 011/500 | train: 112.666116 | val: 0.129424
+Epoch 012/500 | train: 111.989444 | val: 0.132717
+Epoch 013/500 | train: 111.761338 | val: 0.137503
+Epoch 014/500 | train: 111.650541 | val: 0.144492
+Epoch 015/500 | train: 112.112623 | val: 0.139250
+Epoch 016/500 | train: 111.488650 | val: 0.148505
+Epoch 017/500 | train: 111.613015 | val: 0.142733
+Early stopping at epoch 17
+✅ Training completed in 28.51s
+Best validation loss: 0.014959
+VAL -> MSE: 0.014986, MAE: 0.096960, QLIKE: 0.314852, R²: -2.0699
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-09-05 00:10:59
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250905_001059
+Config: tmp_train_cnn_NAN_custom_value_100_v17_iv_tensor.pt.yaml
+Model type: CNN
+Epochs: 500, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training data: X[3088, 1, 8, 11], y[3088, 1, 8, 11]
+Validation data: X[772, 1, 8, 11], y[772, 1, 8, 11]
+Loss: MSE
+Model parameters: 305
+Starting training loop...
+Epoch 001/500 | train: 240.501561 | val: 0.047407
+Epoch 002/500 | train: 200.964427 | val: 0.034646
+Epoch 003/500 | train: 165.050536 | val: 0.028043
+Epoch 004/500 | train: 145.681132 | val: 0.026064
+Epoch 005/500 | train: 137.159922 | val: 0.022987
+Epoch 006/500 | train: 132.148771 | val: 0.022953
+Epoch 007/500 | train: 128.986516 | val: 0.021664
+Epoch 008/500 | train: 128.082730 | val: 0.018574
+Epoch 009/500 | train: 126.317732 | val: 0.015752
+Epoch 010/500 | train: 125.845429 | val: 0.014511
+Epoch 011/500 | train: 125.869391 | val: 0.013418
+Epoch 012/500 | train: 125.234962 | val: 0.012566
+Epoch 013/500 | train: 126.666066 | val: 0.011841
+Epoch 014/500 | train: 124.329390 | val: 0.011465
+Epoch 015/500 | train: 124.243634 | val: 0.011956
+Epoch 016/500 | train: 123.688348 | val: 0.013149
+Epoch 017/500 | train: 123.711830 | val: 0.014357
+Epoch 018/500 | train: 123.445616 | val: 0.015924
+Epoch 019/500 | train: 123.688171 | val: 0.017368
+Epoch 020/500 | train: 123.175942 | val: 0.021324
+Epoch 021/500 | train: 122.769022 | val: 0.022353
+Epoch 022/500 | train: 123.503039 | val: 0.024267
+Epoch 023/500 | train: 123.007465 | val: 0.025246
+Epoch 024/500 | train: 122.281436 | val: 0.028017
+Epoch 025/500 | train: 122.536341 | val: 0.028902
+Epoch 026/500 | train: 122.077488 | val: 0.030662
+Epoch 027/500 | train: 121.941899 | val: 0.031432
+Epoch 028/500 | train: 121.875359 | val: 0.032797
+Epoch 029/500 | train: 122.410574 | val: 0.033882
+Early stopping at epoch 29
+✅ Training completed in 18.85s
+Best validation loss: 0.011465
+VAL -> MSE: 0.011497, MAE: 0.084053, QLIKE: 36047.972656, R²: -1.3551
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-09-03 01:17:41
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250903_011741
+Config: config.yaml
+Model type: HAR Vectorized (Analytical OLS)
+HAR (Vectorized): Uses analytical OLS solution - epochs/LR/batch size not applicable
+Device: cpu
+Loading pre-split data...
+Training data: X[3087, 264], y[3087, 88]
+Validation data: X[772, 264], y[772, 88]
+HAR Vectorized model initialized
+Loss: MSE
+Training HAR model...
+HAR model trained successfully!
+Calculating validation metrics...
+HAR Vectorized | VAL -> MSE: 0.000143, MAE: 0.007929, QLIKE: 0.001159, R²: 0.9708
+Retraining HAR on combined train+validation data for final model...
+Final HAR model trained on 3859 combined samples
+✅ HAR Vectorized training completed in 0.25s
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-09-03 00:44:02
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250903_004402
+Config: config.yaml
+Model type: HAR Vectorized (Analytical OLS)
+HAR (Vectorized): Uses analytical OLS solution - epochs/LR/batch size not applicable
+Device: cpu
+Loading pre-split data...
+Training data: X[3087, 264], y[3087, 88]
+Validation data: X[772, 264], y[772, 88]
+HAR Vectorized model initialized
+Loss: MSE
+Training HAR model...
+HAR model trained successfully!
+Calculating validation metrics...
+HAR Vectorized | VAL -> MSE: 0.000143, MAE: 0.007929, QLIKE: 0.001159, R²: 0.9708
+Retraining HAR on combined train+validation data for final model...
+Final HAR model trained on 3859 combined samples
+✅ HAR Vectorized training completed in 0.11s
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-09-03 00:37:52
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250903_003752
+Config: config.yaml
+Model type: HAR Vectorized (Analytical OLS)
+HAR (Vectorized): Uses analytical OLS solution - epochs/LR/batch size not applicable
+Device: cpu
+Loading pre-split data...
+Training data: X[3087, 264], y[3087, 88]
+Validation data: X[772, 264], y[772, 88]
+HAR Vectorized model initialized
+Loss: MSE
+Training HAR model...
+HAR model trained successfully!
+Calculating validation metrics...
+HAR Vectorized | VAL -> MSE: 0.000143, MAE: 0.007929, QLIKE: 0.001159, R²: 0.9708
+Retraining HAR on combined train+validation data for final model...
+Final HAR model trained on 3859 combined samples
+✅ HAR Vectorized training completed in 0.36s
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-09-02 21:11:58
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250902_211158
+Config: config.yaml
+Model type: CNN2
+Epochs: 500, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training data: X[3088, 1, 8, 11], y[3088, 1, 8, 11]
+Validation data: X[772, 1, 8, 11], y[772, 1, 8, 11]
+Loss: MSE
+Model parameters: 19,729
+Starting training loop...
+Epoch 001/500 | train: 0.017559 | val: 0.008565
+Epoch 002/500 | train: 0.006009 | val: 0.002897
+Epoch 003/500 | train: 0.003044 | val: 0.001680
+Epoch 004/500 | train: 0.001801 | val: 0.000757
+Epoch 005/500 | train: 0.001198 | val: 0.000565
+Epoch 006/500 | train: 0.001045 | val: 0.000499
+Epoch 007/500 | train: 0.000970 | val: 0.000451
+Epoch 008/500 | train: 0.000921 | val: 0.000396
+Epoch 009/500 | train: 0.000883 | val: 0.000360
+Epoch 010/500 | train: 0.000857 | val: 0.000341
+Epoch 011/500 | train: 0.000837 | val: 0.000313
+Epoch 012/500 | train: 0.000813 | val: 0.000298
+Epoch 013/500 | train: 0.000802 | val: 0.000288
+Epoch 014/500 | train: 0.000791 | val: 0.000312
+Epoch 015/500 | train: 0.000777 | val: 0.000265
+Epoch 016/500 | train: 0.000768 | val: 0.000255
+Epoch 017/500 | train: 0.000759 | val: 0.000249
+Epoch 018/500 | train: 0.000747 | val: 0.000236
+Epoch 019/500 | train: 0.000742 | val: 0.000231
+Epoch 020/500 | train: 0.000735 | val: 0.000230
+Epoch 021/500 | train: 0.000736 | val: 0.000244
+Epoch 022/500 | train: 0.000729 | val: 0.000227
+Epoch 023/500 | train: 0.000726 | val: 0.000219
+Epoch 024/500 | train: 0.000719 | val: 0.000224
+Epoch 025/500 | train: 0.000715 | val: 0.000212
+Epoch 026/500 | train: 0.000713 | val: 0.000222
+Epoch 027/500 | train: 0.000708 | val: 0.000226
+Epoch 028/500 | train: 0.000704 | val: 0.000209
+Epoch 029/500 | train: 0.000699 | val: 0.000210
+Epoch 030/500 | train: 0.000701 | val: 0.000210
+Epoch 031/500 | train: 0.000697 | val: 0.000202
+Epoch 032/500 | train: 0.000702 | val: 0.000211
+Epoch 033/500 | train: 0.000692 | val: 0.000225
+Early stopping at epoch 33
+✅ Training completed in 54.04s
+Best validation loss: 0.000236
+VAL -> MSE: 0.000235, MAE: 0.010636, QLIKE: 0.001944, R²: 0.9518
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-09-02 21:10:38
+Model folder: C:/Users/Masterarbeit/Results/models\20250902_211038
+Config: config.yaml
+Model type: CNN
+Epochs: 500, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training data: X[3088, 1, 8, 11], y[3088, 1, 8, 11]
+Validation data: X[772, 1, 8, 11], y[772, 1, 8, 11]
+Loss: MSE
+Model parameters: 305
+Starting training loop...
+Epoch 001/500 | train: 0.023170 | val: 0.013624
+Epoch 002/500 | train: 0.011120 | val: 0.010012
+Epoch 003/500 | train: 0.008487 | val: 0.006808
+Epoch 004/500 | train: 0.005945 | val: 0.004480
+Epoch 005/500 | train: 0.004197 | val: 0.002979
+Epoch 006/500 | train: 0.003130 | val: 0.002150
+Epoch 007/500 | train: 0.002528 | val: 0.001669
+Epoch 008/500 | train: 0.002169 | val: 0.001368
+Epoch 009/500 | train: 0.001918 | val: 0.001167
+Epoch 010/500 | train: 0.001736 | val: 0.001023
+Epoch 011/500 | train: 0.001598 | val: 0.000899
+Epoch 012/500 | train: 0.001491 | val: 0.000791
+Epoch 013/500 | train: 0.001424 | val: 0.000722
+Epoch 014/500 | train: 0.001367 | val: 0.000689
+Epoch 015/500 | train: 0.001329 | val: 0.000652
+Epoch 016/500 | train: 0.001297 | val: 0.000627
+Epoch 017/500 | train: 0.001271 | val: 0.000599
+Epoch 018/500 | train: 0.001244 | val: 0.000579
+Epoch 019/500 | train: 0.001221 | val: 0.000557
+Epoch 020/500 | train: 0.001195 | val: 0.000549
+Epoch 021/500 | train: 0.001173 | val: 0.000528
+Epoch 022/500 | train: 0.001155 | val: 0.000504
+Epoch 023/500 | train: 0.001131 | val: 0.000479
+Epoch 024/500 | train: 0.001110 | val: 0.000464
+Epoch 025/500 | train: 0.001093 | val: 0.000437
+Epoch 026/500 | train: 0.001076 | val: 0.000421
+Epoch 027/500 | train: 0.001058 | val: 0.000407
+Epoch 028/500 | train: 0.001042 | val: 0.000395
+Epoch 029/500 | train: 0.001030 | val: 0.000376
+Epoch 030/500 | train: 0.001010 | val: 0.000351
+Epoch 031/500 | train: 0.000990 | val: 0.000331
+Epoch 032/500 | train: 0.000977 | val: 0.000317
+Epoch 033/500 | train: 0.000966 | val: 0.000306
+Epoch 034/500 | train: 0.000959 | val: 0.000296
+Epoch 035/500 | train: 0.000947 | val: 0.000291
+Epoch 036/500 | train: 0.000935 | val: 0.000285
+Epoch 037/500 | train: 0.000926 | val: 0.000282
+Epoch 038/500 | train: 0.000919 | val: 0.000280
+Epoch 039/500 | train: 0.000911 | val: 0.000277
+Epoch 040/500 | train: 0.000905 | val: 0.000270
+Epoch 041/500 | train: 0.000895 | val: 0.000268
+Epoch 042/500 | train: 0.000895 | val: 0.000264
+Epoch 043/500 | train: 0.000885 | val: 0.000264
+Epoch 044/500 | train: 0.000877 | val: 0.000258
+Epoch 045/500 | train: 0.000872 | val: 0.000258
+Epoch 046/500 | train: 0.000868 | val: 0.000259
+Epoch 047/500 | train: 0.000861 | val: 0.000256
+Epoch 048/500 | train: 0.000851 | val: 0.000259
+Epoch 049/500 | train: 0.000850 | val: 0.000256
+Epoch 050/500 | train: 0.000840 | val: 0.000254
+Epoch 051/500 | train: 0.000835 | val: 0.000252
+Epoch 052/500 | train: 0.000832 | val: 0.000251
+Epoch 053/500 | train: 0.000823 | val: 0.000253
+Epoch 054/500 | train: 0.000817 | val: 0.000248
+Epoch 055/500 | train: 0.000815 | val: 0.000258
+Early stopping at epoch 55
+✅ Training completed in 26.39s
+Best validation loss: 0.000270
+VAL -> MSE: 0.000269, MAE: 0.011654, QLIKE: 0.002202, R²: 0.9448
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-09-02 21:09:09
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250902_210909
+Config: config.yaml
+Model type: HAR Vectorized (Analytical OLS)
+HAR (Vectorized): Uses analytical OLS solution - epochs/LR/batch size not applicable
+Device: cpu
+Loading pre-split data...
+Training data: X[3087, 264], y[3087, 88]
+Validation data: X[772, 264], y[772, 88]
+HAR Vectorized model initialized
+Loss: MSE
+Training HAR model...
+HAR model trained successfully!
+Calculating validation metrics...
+HAR Vectorized | VAL -> MSE: 0.000143, MAE: 0.007929, QLIKE: 0.001159, R²: 0.9708
+Retraining HAR on combined train+validation data for final model...
+Final HAR model trained on 3859 combined samples
+✅ HAR Vectorized training completed in 0.24s
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-09-02 20:56:19
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250902_205619
+Config: config.yaml
+Model type: CNN2
+Epochs: 500, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training data: X[3088, 1, 8, 11], y[3088, 1, 8, 11]
+Validation data: X[772, 1, 8, 11], y[772, 1, 8, 11]
+Loss: MSE
+Model parameters: 19,729
+Starting training loop...
+Epoch 001/500 | train: 0.017559 | val: 0.008565
+Epoch 002/500 | train: 0.006009 | val: 0.002897
+Epoch 003/500 | train: 0.003044 | val: 0.001680
+Epoch 004/500 | train: 0.001801 | val: 0.000757
+Epoch 005/500 | train: 0.001198 | val: 0.000565
+Epoch 006/500 | train: 0.001045 | val: 0.000499
+Epoch 007/500 | train: 0.000970 | val: 0.000451
+Epoch 008/500 | train: 0.000921 | val: 0.000396
+Epoch 009/500 | train: 0.000883 | val: 0.000360
+Epoch 010/500 | train: 0.000857 | val: 0.000341
+Epoch 011/500 | train: 0.000837 | val: 0.000313
+Epoch 012/500 | train: 0.000813 | val: 0.000298
+Epoch 013/500 | train: 0.000802 | val: 0.000288
+Epoch 014/500 | train: 0.000791 | val: 0.000312
+Epoch 015/500 | train: 0.000777 | val: 0.000265
+Epoch 016/500 | train: 0.000768 | val: 0.000255
+Epoch 017/500 | train: 0.000759 | val: 0.000249
+Epoch 018/500 | train: 0.000747 | val: 0.000236
+Epoch 019/500 | train: 0.000742 | val: 0.000231
+Epoch 020/500 | train: 0.000735 | val: 0.000230
+Epoch 021/500 | train: 0.000736 | val: 0.000244
+Epoch 022/500 | train: 0.000729 | val: 0.000227
+Epoch 023/500 | train: 0.000726 | val: 0.000219
+Epoch 024/500 | train: 0.000719 | val: 0.000224
+Epoch 025/500 | train: 0.000715 | val: 0.000212
+Epoch 026/500 | train: 0.000713 | val: 0.000222
+Epoch 027/500 | train: 0.000708 | val: 0.000226
+Epoch 028/500 | train: 0.000704 | val: 0.000209
+Epoch 029/500 | train: 0.000699 | val: 0.000210
+Epoch 030/500 | train: 0.000701 | val: 0.000210
+Epoch 031/500 | train: 0.000697 | val: 0.000202
+Epoch 032/500 | train: 0.000702 | val: 0.000211
+Epoch 033/500 | train: 0.000692 | val: 0.000225
+Early stopping at epoch 33
+✅ Training completed in 51.73s
+Best validation loss: 0.000236
+VAL -> MSE: 0.000235, MAE: 0.010636, QLIKE: 0.001944, R²: 0.9518
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-09-01 19:30:16
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250901_193016
+Config: config.yaml
+Model type: CNN
+Epochs: 500, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training data: X[3088, 1, 8, 11], y[3088, 1, 8, 11]
+Validation data: X[772, 1, 8, 11], y[772, 1, 8, 11]
+Loss: MSE
+Model parameters: 305
+Starting training loop...
+Epoch 001/500 | train: 0.023170 | val: 0.013624
+Epoch 002/500 | train: 0.011120 | val: 0.010012
+Epoch 003/500 | train: 0.008487 | val: 0.006808
+Epoch 004/500 | train: 0.005945 | val: 0.004480
+Epoch 005/500 | train: 0.004197 | val: 0.002979
+Epoch 006/500 | train: 0.003130 | val: 0.002150
+Epoch 007/500 | train: 0.002528 | val: 0.001669
+Epoch 008/500 | train: 0.002169 | val: 0.001368
+Epoch 009/500 | train: 0.001918 | val: 0.001167
+Epoch 010/500 | train: 0.001736 | val: 0.001023
+Epoch 011/500 | train: 0.001598 | val: 0.000899
+Epoch 012/500 | train: 0.001491 | val: 0.000791
+Epoch 013/500 | train: 0.001424 | val: 0.000722
+Epoch 014/500 | train: 0.001367 | val: 0.000689
+Epoch 015/500 | train: 0.001329 | val: 0.000652
+Epoch 016/500 | train: 0.001297 | val: 0.000627
+Epoch 017/500 | train: 0.001271 | val: 0.000599
+Epoch 018/500 | train: 0.001244 | val: 0.000579
+Epoch 019/500 | train: 0.001221 | val: 0.000557
+Epoch 020/500 | train: 0.001195 | val: 0.000549
+Epoch 021/500 | train: 0.001173 | val: 0.000528
+Epoch 022/500 | train: 0.001155 | val: 0.000504
+Epoch 023/500 | train: 0.001131 | val: 0.000479
+Epoch 024/500 | train: 0.001110 | val: 0.000464
+Epoch 025/500 | train: 0.001093 | val: 0.000437
+Epoch 026/500 | train: 0.001076 | val: 0.000421
+Epoch 027/500 | train: 0.001058 | val: 0.000407
+Epoch 028/500 | train: 0.001042 | val: 0.000395
+Epoch 029/500 | train: 0.001030 | val: 0.000376
+Epoch 030/500 | train: 0.001010 | val: 0.000351
+Epoch 031/500 | train: 0.000990 | val: 0.000331
+Epoch 032/500 | train: 0.000977 | val: 0.000317
+Epoch 033/500 | train: 0.000966 | val: 0.000306
+Epoch 034/500 | train: 0.000959 | val: 0.000296
+Epoch 035/500 | train: 0.000947 | val: 0.000291
+Epoch 036/500 | train: 0.000935 | val: 0.000285
+Epoch 037/500 | train: 0.000926 | val: 0.000282
+Epoch 038/500 | train: 0.000919 | val: 0.000280
+Epoch 039/500 | train: 0.000911 | val: 0.000277
+Epoch 040/500 | train: 0.000905 | val: 0.000270
+Epoch 041/500 | train: 0.000895 | val: 0.000268
+Epoch 042/500 | train: 0.000895 | val: 0.000264
+Epoch 043/500 | train: 0.000885 | val: 0.000264
+Epoch 044/500 | train: 0.000877 | val: 0.000258
+Epoch 045/500 | train: 0.000872 | val: 0.000258
+Epoch 046/500 | train: 0.000868 | val: 0.000259
+Epoch 047/500 | train: 0.000861 | val: 0.000256
+Epoch 048/500 | train: 0.000851 | val: 0.000259
+Epoch 049/500 | train: 0.000850 | val: 0.000256
+Epoch 050/500 | train: 0.000840 | val: 0.000254
+Epoch 051/500 | train: 0.000835 | val: 0.000252
+Epoch 052/500 | train: 0.000832 | val: 0.000251
+Epoch 053/500 | train: 0.000823 | val: 0.000253
+Epoch 054/500 | train: 0.000817 | val: 0.000248
+Epoch 055/500 | train: 0.000815 | val: 0.000258
+Early stopping at epoch 55
+✅ Training completed in 36.07s
+Best validation loss: 0.000270
+VAL -> MSE: 0.000269, MAE: 0.011654, QLIKE: 0.002202, R²: 0.9448
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-09-01 19:01:35
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250901_190135
+Config: config.yaml
+Model type: HAR | Method: Analytical (OLS)
+HAR (OLS): LR/epochs/batch size are not used; config values will be ignored.
+Device: cpu
+Loading pre-split data...
+Training DF rows: X271744, y271744
+Validation DF rows: X67936, y67936
+HAR model initialized: Analytical (OLS)
+Loss: MSE
+HAR Analytical (OLS) | VAL -> MSE: 0.002448, MAE: 0.041566, QLIKE: 0.021921, R²: 0.5001
+Retraining HAR on combined train+validation data for final model...
+Final HAR model trained on 339680 combined samples
+✅ HAR Analytical (OLS) training completed in 330.26s
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-09-01 18:28:32
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250901_182832
+Config: config.yaml
+Model type: HAR | Method: Analytical (OLS)
+HAR (OLS): LR/epochs/batch size are not used; config values will be ignored.
+Device: cpu
+Loading pre-split data...
+Training DF rows: X271744, y271744
+Validation DF rows: X67936, y67936
+HAR model initialized: Analytical (OLS)
+Loss: MSE
+HAR Analytical (OLS) | VAL -> MSE: nan, MAE: nan, QLIKE: nan, R²: 0.0000
+Retraining HAR on combined train+validation data for final model...
+Final HAR model trained on 339680 combined samples
+✅ HAR Analytical (OLS) training completed in 10.65s
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-09-01 17:57:58
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250901_175758
+Config: config.yaml
+Model type: CNN2
+Epochs: 500, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training data: X[3088, 1, 8, 11], y[3088, 1, 8, 11]
+Validation data: X[772, 1, 8, 11], y[772, 1, 8, 11]
+Loss: MSE
+Model parameters: 19,729
+Starting training loop...
+Epoch 001/500 | train: 0.017559 | val: 0.008565
+Epoch 002/500 | train: 0.006009 | val: 0.002897
+Epoch 003/500 | train: 0.003044 | val: 0.001680
+Epoch 004/500 | train: 0.001801 | val: 0.000757
+Epoch 005/500 | train: 0.001198 | val: 0.000565
+Epoch 006/500 | train: 0.001045 | val: 0.000499
+Epoch 007/500 | train: 0.000970 | val: 0.000451
+Epoch 008/500 | train: 0.000921 | val: 0.000396
+Epoch 009/500 | train: 0.000883 | val: 0.000360
+Epoch 010/500 | train: 0.000857 | val: 0.000341
+Epoch 011/500 | train: 0.000837 | val: 0.000313
+Epoch 012/500 | train: 0.000813 | val: 0.000298
+Epoch 013/500 | train: 0.000802 | val: 0.000288
+Epoch 014/500 | train: 0.000791 | val: 0.000312
+Epoch 015/500 | train: 0.000777 | val: 0.000265
+Epoch 016/500 | train: 0.000768 | val: 0.000255
+Epoch 017/500 | train: 0.000759 | val: 0.000249
+Epoch 018/500 | train: 0.000747 | val: 0.000236
+Epoch 019/500 | train: 0.000742 | val: 0.000231
+Epoch 020/500 | train: 0.000735 | val: 0.000230
+Epoch 021/500 | train: 0.000736 | val: 0.000244
+Epoch 022/500 | train: 0.000729 | val: 0.000227
+Epoch 023/500 | train: 0.000726 | val: 0.000219
+Epoch 024/500 | train: 0.000719 | val: 0.000224
+Epoch 025/500 | train: 0.000715 | val: 0.000212
+Epoch 026/500 | train: 0.000713 | val: 0.000222
+Epoch 027/500 | train: 0.000708 | val: 0.000226
+Epoch 028/500 | train: 0.000704 | val: 0.000209
+Epoch 029/500 | train: 0.000699 | val: 0.000210
+Epoch 030/500 | train: 0.000701 | val: 0.000210
+Epoch 031/500 | train: 0.000697 | val: 0.000202
+Epoch 032/500 | train: 0.000702 | val: 0.000211
+Epoch 033/500 | train: 0.000692 | val: 0.000225
+Early stopping at epoch 33
+✅ Training completed in 50.31s
+Best validation loss: 0.000236
+VAL -> MSE: 0.000235, MAE: 0.010636, QLIKE: 0.001944, R²: 0.9518
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-09-01 17:56:45
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250901_175645
+Config: config.yaml
+Model type: CNN
+Epochs: 500, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training data: X[3088, 1, 8, 11], y[3088, 1, 8, 11]
+Validation data: X[772, 1, 8, 11], y[772, 1, 8, 11]
+Loss: MSE
+Model parameters: 305
+Starting training loop...
+Epoch 001/500 | train: 0.023170 | val: 0.013624
+Epoch 002/500 | train: 0.011120 | val: 0.010012
+Epoch 003/500 | train: 0.008487 | val: 0.006808
+Epoch 004/500 | train: 0.005945 | val: 0.004480
+Epoch 005/500 | train: 0.004197 | val: 0.002979
+Epoch 006/500 | train: 0.003130 | val: 0.002150
+Epoch 007/500 | train: 0.002528 | val: 0.001669
+Epoch 008/500 | train: 0.002169 | val: 0.001368
+Epoch 009/500 | train: 0.001918 | val: 0.001167
+Epoch 010/500 | train: 0.001736 | val: 0.001023
+Epoch 011/500 | train: 0.001598 | val: 0.000899
+Epoch 012/500 | train: 0.001491 | val: 0.000791
+Epoch 013/500 | train: 0.001424 | val: 0.000722
+Epoch 014/500 | train: 0.001367 | val: 0.000689
+Epoch 015/500 | train: 0.001329 | val: 0.000652
+Epoch 016/500 | train: 0.001297 | val: 0.000627
+Epoch 017/500 | train: 0.001271 | val: 0.000599
+Epoch 018/500 | train: 0.001244 | val: 0.000579
+Epoch 019/500 | train: 0.001221 | val: 0.000557
+Epoch 020/500 | train: 0.001195 | val: 0.000549
+Epoch 021/500 | train: 0.001173 | val: 0.000528
+Epoch 022/500 | train: 0.001155 | val: 0.000504
+Epoch 023/500 | train: 0.001131 | val: 0.000479
+Epoch 024/500 | train: 0.001110 | val: 0.000464
+Epoch 025/500 | train: 0.001093 | val: 0.000437
+Epoch 026/500 | train: 0.001076 | val: 0.000421
+Epoch 027/500 | train: 0.001058 | val: 0.000407
+Epoch 028/500 | train: 0.001042 | val: 0.000395
+Epoch 029/500 | train: 0.001030 | val: 0.000376
+Epoch 030/500 | train: 0.001010 | val: 0.000351
+Epoch 031/500 | train: 0.000990 | val: 0.000331
+Epoch 032/500 | train: 0.000977 | val: 0.000317
+Epoch 033/500 | train: 0.000966 | val: 0.000306
+Epoch 034/500 | train: 0.000959 | val: 0.000296
+Epoch 035/500 | train: 0.000947 | val: 0.000291
+Epoch 036/500 | train: 0.000935 | val: 0.000285
+Epoch 037/500 | train: 0.000926 | val: 0.000282
+Epoch 038/500 | train: 0.000919 | val: 0.000280
+Epoch 039/500 | train: 0.000911 | val: 0.000277
+Epoch 040/500 | train: 0.000905 | val: 0.000270
+Epoch 041/500 | train: 0.000895 | val: 0.000268
+Epoch 042/500 | train: 0.000895 | val: 0.000264
+Epoch 043/500 | train: 0.000885 | val: 0.000264
+Epoch 044/500 | train: 0.000877 | val: 0.000258
+Epoch 045/500 | train: 0.000872 | val: 0.000258
+Epoch 046/500 | train: 0.000868 | val: 0.000259
+Epoch 047/500 | train: 0.000861 | val: 0.000256
+Epoch 048/500 | train: 0.000851 | val: 0.000259
+Epoch 049/500 | train: 0.000850 | val: 0.000256
+Epoch 050/500 | train: 0.000840 | val: 0.000254
+Epoch 051/500 | train: 0.000835 | val: 0.000252
+Epoch 052/500 | train: 0.000832 | val: 0.000251
+Epoch 053/500 | train: 0.000823 | val: 0.000253
+Epoch 054/500 | train: 0.000817 | val: 0.000248
+Epoch 055/500 | train: 0.000815 | val: 0.000258
+Early stopping at epoch 55
+✅ Training completed in 31.90s
+Best validation loss: 0.000270
+VAL -> MSE: 0.000269, MAE: 0.011654, QLIKE: 0.002202, R²: 0.9448
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-09-01 17:55:13
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250901_175513
+Config: config.yaml
+Model type: HAR | Method: Analytical (OLS)
+HAR (OLS): LR/epochs/batch size are not used; config values will be ignored.
+Device: cpu
+Loading pre-split data...
+Training DF rows: X271744, y271744
+Validation DF rows: X67936, y67936
+HAR model initialized: Analytical (OLS)
+Loss: MSE
+HAR Analytical (OLS) | VAL -> MSE: nan, MAE: nan, QLIKE: nan, R²: 0.0000
+Retraining HAR on combined train+validation data for final model...
+Final HAR model trained on 339680 combined samples
+✅ HAR Analytical (OLS) training completed in 12.71s
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-09-01 14:45:18
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250901_144518
+Config: config.yaml
+Model type: HAR | Method: Analytical (OLS)
+HAR (OLS): LR/epochs/batch size are not used; config values will be ignored.
+Device: cpu
+Loading pre-split data...
+Training DF rows: X271744, y271744
+Validation DF rows: X67936, y67936
+HAR model initialized: Analytical (OLS)
+Loss: MSE
+HAR Analytical (OLS) | VAL -> MSE: nan, MAE: nan, QLIKE: nan, R²: 0.0000
+Retraining HAR on combined train+validation data for final model...
+Final HAR model trained on 339680 combined samples
+✅ HAR Analytical (OLS) training completed in 245.65s
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-08-31 18:14:02
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250831_181402
+Config: config.yaml
+Model type: HAR | Method: Analytical (OLS)
+HAR (OLS): LR/epochs/batch size are not used; config values will be ignored.
+Device: cpu
+Loading pre-split data...
+Training DF rows: X271744, y271744
+Validation DF rows: X67936, y67936
+HAR model initialized: Analytical (OLS)
+Loss: MSE
+HAR Analytical (OLS) | VAL -> MSE: 0.002448, MAE: 0.041566, QLIKE: 0.021921, R²: 0.5001
+Retraining HAR on combined train+validation data for final model...
+Final HAR model trained on 339680 combined samples
+✅ HAR Analytical (OLS) training completed in 347.20s
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-08-28 18:44:54
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250828_184454
+Config: config.yaml
+Model type: CNN
+Epochs: 500, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training data: X[3088, 1, 8, 11], y[3088, 1, 8, 11]
+Validation data: X[772, 1, 8, 11], y[772, 1, 8, 11]
+Loss: MSE
+Model parameters: 305
+Starting training loop...
+Epoch 001/500 | train: 0.023170 | val: 0.013624
+Epoch 002/500 | train: 0.011120 | val: 0.010012
+Epoch 003/500 | train: 0.008487 | val: 0.006808
+Epoch 004/500 | train: 0.005945 | val: 0.004480
+Epoch 005/500 | train: 0.004197 | val: 0.002979
+Epoch 006/500 | train: 0.003130 | val: 0.002150
+Epoch 007/500 | train: 0.002528 | val: 0.001669
+Epoch 008/500 | train: 0.002169 | val: 0.001368
+Epoch 009/500 | train: 0.001918 | val: 0.001167
+Epoch 010/500 | train: 0.001736 | val: 0.001023
+Epoch 011/500 | train: 0.001598 | val: 0.000899
+Epoch 012/500 | train: 0.001491 | val: 0.000791
+Epoch 013/500 | train: 0.001424 | val: 0.000722
+Epoch 014/500 | train: 0.001367 | val: 0.000689
+Epoch 015/500 | train: 0.001329 | val: 0.000652
+Epoch 016/500 | train: 0.001297 | val: 0.000627
+Epoch 017/500 | train: 0.001271 | val: 0.000599
+Epoch 018/500 | train: 0.001244 | val: 0.000579
+Epoch 019/500 | train: 0.001221 | val: 0.000557
+Epoch 020/500 | train: 0.001195 | val: 0.000549
+Epoch 021/500 | train: 0.001173 | val: 0.000528
+Epoch 022/500 | train: 0.001155 | val: 0.000504
+Epoch 023/500 | train: 0.001131 | val: 0.000479
+Epoch 024/500 | train: 0.001110 | val: 0.000464
+Epoch 025/500 | train: 0.001093 | val: 0.000437
+Epoch 026/500 | train: 0.001076 | val: 0.000421
+Epoch 027/500 | train: 0.001058 | val: 0.000407
+Epoch 028/500 | train: 0.001042 | val: 0.000395
+Epoch 029/500 | train: 0.001030 | val: 0.000376
+Epoch 030/500 | train: 0.001010 | val: 0.000351
+Epoch 031/500 | train: 0.000990 | val: 0.000331
+Epoch 032/500 | train: 0.000977 | val: 0.000317
+Epoch 033/500 | train: 0.000966 | val: 0.000306
+Epoch 034/500 | train: 0.000959 | val: 0.000296
+Epoch 035/500 | train: 0.000947 | val: 0.000291
+Epoch 036/500 | train: 0.000935 | val: 0.000285
+Epoch 037/500 | train: 0.000926 | val: 0.000282
+Epoch 038/500 | train: 0.000919 | val: 0.000280
+Epoch 039/500 | train: 0.000911 | val: 0.000277
+Epoch 040/500 | train: 0.000905 | val: 0.000270
+Epoch 041/500 | train: 0.000895 | val: 0.000268
+Epoch 042/500 | train: 0.000895 | val: 0.000264
+Epoch 043/500 | train: 0.000885 | val: 0.000264
+Epoch 044/500 | train: 0.000877 | val: 0.000258
+Epoch 045/500 | train: 0.000872 | val: 0.000258
+Epoch 046/500 | train: 0.000868 | val: 0.000259
+Epoch 047/500 | train: 0.000861 | val: 0.000256
+Epoch 048/500 | train: 0.000851 | val: 0.000259
+Epoch 049/500 | train: 0.000850 | val: 0.000256
+Epoch 050/500 | train: 0.000840 | val: 0.000254
+Epoch 051/500 | train: 0.000835 | val: 0.000252
+Epoch 052/500 | train: 0.000832 | val: 0.000251
+Epoch 053/500 | train: 0.000823 | val: 0.000253
+Epoch 054/500 | train: 0.000817 | val: 0.000248
+Epoch 055/500 | train: 0.000815 | val: 0.000258
+Early stopping at epoch 55
+✅ Training completed in 27.72s
+Best validation loss: 0.000270
+VAL -> MSE: 0.000269, MAE: 0.011654, QLIKE: 0.002202, R²: 0.9448
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-08-28 15:46:38
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250828_154638
+Config: config.yaml
+Model type: CNN
+Epochs: 500, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training data: X[3088, 1, 8, 11], y[3088, 1, 8, 11]
+Validation data: X[772, 1, 8, 11], y[772, 1, 8, 11]
+Loss: MSE
+Model parameters: 10
+Starting training loop...
+Epoch 001/500 | train: 0.056002 | val: 0.058451
+Epoch 002/500 | train: 0.047133 | val: 0.049206
+Epoch 003/500 | train: 0.039874 | val: 0.041781
+Epoch 004/500 | train: 0.034128 | val: 0.035947
+Epoch 005/500 | train: 0.029604 | val: 0.031382
+Epoch 006/500 | train: 0.026201 | val: 0.027899
+Epoch 007/500 | train: 0.023596 | val: 0.025284
+Epoch 008/500 | train: 0.021665 | val: 0.023347
+Epoch 009/500 | train: 0.020250 | val: 0.021907
+Epoch 010/500 | train: 0.019232 | val: 0.020844
+Epoch 011/500 | train: 0.018442 | val: 0.020041
+Epoch 012/500 | train: 0.017830 | val: 0.019429
+Epoch 013/500 | train: 0.017379 | val: 0.018956
+Epoch 014/500 | train: 0.017007 | val: 0.018577
+Epoch 015/500 | train: 0.016706 | val: 0.018259
+Epoch 016/500 | train: 0.016460 | val: 0.017978
+Epoch 017/500 | train: 0.016227 | val: 0.017711
+Epoch 018/500 | train: 0.016006 | val: 0.017448
+Epoch 019/500 | train: 0.015803 | val: 0.017182
+Epoch 020/500 | train: 0.015577 | val: 0.016907
+Epoch 021/500 | train: 0.015357 | val: 0.016618
+Epoch 022/500 | train: 0.015146 | val: 0.016318
+Epoch 023/500 | train: 0.014880 | val: 0.016004
+Epoch 024/500 | train: 0.014611 | val: 0.015677
+Epoch 025/500 | train: 0.014342 | val: 0.015342
+Epoch 026/500 | train: 0.014063 | val: 0.014998
+Epoch 027/500 | train: 0.013747 | val: 0.014649
+Epoch 028/500 | train: 0.013454 | val: 0.014295
+Epoch 029/500 | train: 0.013144 | val: 0.013939
+Epoch 030/500 | train: 0.012802 | val: 0.013582
+Epoch 031/500 | train: 0.012478 | val: 0.013220
+Epoch 032/500 | train: 0.012216 | val: 0.012860
+Epoch 033/500 | train: 0.011866 | val: 0.012498
+Epoch 034/500 | train: 0.011526 | val: 0.012136
+Epoch 035/500 | train: 0.011216 | val: 0.011775
+Epoch 036/500 | train: 0.010882 | val: 0.011414
+Epoch 037/500 | train: 0.010569 | val: 0.011055
+Epoch 038/500 | train: 0.010242 | val: 0.010697
+Epoch 039/500 | train: 0.009924 | val: 0.010342
+Epoch 040/500 | train: 0.009610 | val: 0.009982
+Epoch 041/500 | train: 0.009296 | val: 0.009615
+Epoch 042/500 | train: 0.008952 | val: 0.009229
+Epoch 043/500 | train: 0.008624 | val: 0.008813
+Epoch 044/500 | train: 0.008257 | val: 0.008391
+Epoch 045/500 | train: 0.007872 | val: 0.007977
+Epoch 046/500 | train: 0.007518 | val: 0.007577
+Epoch 047/500 | train: 0.007176 | val: 0.007190
+Epoch 048/500 | train: 0.006847 | val: 0.006816
+Epoch 049/500 | train: 0.006519 | val: 0.006454
+Epoch 050/500 | train: 0.006194 | val: 0.006108
+Epoch 051/500 | train: 0.005903 | val: 0.005774
+Epoch 052/500 | train: 0.005610 | val: 0.005454
+Epoch 053/500 | train: 0.005341 | val: 0.005146
+Epoch 054/500 | train: 0.005068 | val: 0.004852
+Epoch 055/500 | train: 0.004821 | val: 0.004571
+Epoch 056/500 | train: 0.004569 | val: 0.004301
+Epoch 057/500 | train: 0.004348 | val: 0.004045
+Epoch 058/500 | train: 0.004115 | val: 0.003799
+Epoch 059/500 | train: 0.003911 | val: 0.003569
+Epoch 060/500 | train: 0.003715 | val: 0.003348
+Epoch 061/500 | train: 0.003520 | val: 0.003139
+Epoch 062/500 | train: 0.003344 | val: 0.002942
+Epoch 063/500 | train: 0.003173 | val: 0.002754
+Epoch 064/500 | train: 0.003015 | val: 0.002577
+Epoch 065/500 | train: 0.002868 | val: 0.002412
+Epoch 066/500 | train: 0.002725 | val: 0.002256
+Epoch 067/500 | train: 0.002596 | val: 0.002111
+Epoch 068/500 | train: 0.002478 | val: 0.001976
+Epoch 069/500 | train: 0.002360 | val: 0.001847
+Epoch 070/500 | train: 0.002252 | val: 0.001728
+Epoch 071/500 | train: 0.002162 | val: 0.001620
+Epoch 072/500 | train: 0.002064 | val: 0.001518
+Epoch 073/500 | train: 0.001982 | val: 0.001422
+Epoch 074/500 | train: 0.001896 | val: 0.001333
+Epoch 075/500 | train: 0.001822 | val: 0.001250
+Epoch 076/500 | train: 0.001753 | val: 0.001181
+Epoch 077/500 | train: 0.001691 | val: 0.001108
+Epoch 078/500 | train: 0.001633 | val: 0.001044
+Epoch 079/500 | train: 0.001581 | val: 0.000984
+Epoch 080/500 | train: 0.001531 | val: 0.000931
+Epoch 081/500 | train: 0.001487 | val: 0.000884
+Epoch 082/500 | train: 0.001448 | val: 0.000837
+Epoch 083/500 | train: 0.001407 | val: 0.000793
+Epoch 084/500 | train: 0.001372 | val: 0.000754
+Epoch 085/500 | train: 0.001340 | val: 0.000725
+Epoch 086/500 | train: 0.001312 | val: 0.000689
+Epoch 087/500 | train: 0.001282 | val: 0.000657
+Epoch 088/500 | train: 0.001257 | val: 0.000629
+Epoch 089/500 | train: 0.001236 | val: 0.000600
+Epoch 090/500 | train: 0.001215 | val: 0.000581
+Epoch 091/500 | train: 0.001191 | val: 0.000553
+Epoch 092/500 | train: 0.001173 | val: 0.000533
+Epoch 093/500 | train: 0.001168 | val: 0.000512
+Epoch 094/500 | train: 0.001139 | val: 0.000506
+Epoch 095/500 | train: 0.001125 | val: 0.000479
+Epoch 096/500 | train: 0.001109 | val: 0.000463
+Epoch 097/500 | train: 0.001096 | val: 0.000448
+Epoch 098/500 | train: 0.001083 | val: 0.000435
+Epoch 099/500 | train: 0.001069 | val: 0.000417
+Epoch 100/500 | train: 0.001058 | val: 0.000405
+Epoch 101/500 | train: 0.001050 | val: 0.000398
+Epoch 102/500 | train: 0.001038 | val: 0.000381
+Epoch 103/500 | train: 0.001027 | val: 0.000372
+Epoch 104/500 | train: 0.001025 | val: 0.000360
+Epoch 105/500 | train: 0.001009 | val: 0.000354
+Epoch 106/500 | train: 0.001002 | val: 0.000340
+Epoch 107/500 | train: 0.000996 | val: 0.000336
+Epoch 108/500 | train: 0.000989 | val: 0.000324
+Epoch 109/500 | train: 0.000982 | val: 0.000315
+Epoch 110/500 | train: 0.000992 | val: 0.000309
+Epoch 111/500 | train: 0.000969 | val: 0.000301
+Epoch 112/500 | train: 0.000977 | val: 0.000293
+Epoch 113/500 | train: 0.000955 | val: 0.000287
+Epoch 114/500 | train: 0.000951 | val: 0.000279
+Epoch 115/500 | train: 0.000945 | val: 0.000273
+Epoch 116/500 | train: 0.000940 | val: 0.000267
+Epoch 117/500 | train: 0.000935 | val: 0.000266
+Epoch 118/500 | train: 0.000931 | val: 0.000259
+Epoch 119/500 | train: 0.000928 | val: 0.000254
+Epoch 120/500 | train: 0.000923 | val: 0.000250
+Epoch 121/500 | train: 0.000919 | val: 0.000243
+Epoch 122/500 | train: 0.000915 | val: 0.000240
+Epoch 123/500 | train: 0.000911 | val: 0.000240
+Epoch 124/500 | train: 0.000908 | val: 0.000229
+Epoch 125/500 | train: 0.000906 | val: 0.000229
+Epoch 126/500 | train: 0.000902 | val: 0.000224
+Epoch 127/500 | train: 0.000904 | val: 0.000223
+Epoch 128/500 | train: 0.000900 | val: 0.000219
+Epoch 129/500 | train: 0.000894 | val: 0.000217
+Epoch 130/500 | train: 0.000891 | val: 0.000215
+Epoch 131/500 | train: 0.000890 | val: 0.000213
+Early stopping at epoch 131
+✅ Training completed in 39.28s
+Best validation loss: 0.000267
+VAL -> MSE: 0.000267, MAE: 0.011215, QLIKE: 0.002734, R²: 0.9454
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-08-28 14:58:08
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250828_145808
+Config: config.yaml
+Model type: CNN2
+Epochs: 500, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training data: X[3088, 1, 8, 11], y[3088, 1, 8, 11]
+Validation data: X[772, 1, 8, 11], y[772, 1, 8, 11]
+Loss: MSE
+Model parameters: 19,729
+Starting training loop...
+Epoch 001/500 | train: 0.017559 | val: 0.008565
+Epoch 002/500 | train: 0.006009 | val: 0.002897
+Epoch 003/500 | train: 0.003044 | val: 0.001680
+Epoch 004/500 | train: 0.001801 | val: 0.000757
+Epoch 005/500 | train: 0.001198 | val: 0.000565
+Epoch 006/500 | train: 0.001045 | val: 0.000499
+Epoch 007/500 | train: 0.000970 | val: 0.000451
+Epoch 008/500 | train: 0.000921 | val: 0.000396
+Epoch 009/500 | train: 0.000883 | val: 0.000360
+Epoch 010/500 | train: 0.000857 | val: 0.000341
+Epoch 011/500 | train: 0.000837 | val: 0.000313
+Epoch 012/500 | train: 0.000813 | val: 0.000298
+Epoch 013/500 | train: 0.000802 | val: 0.000288
+Epoch 014/500 | train: 0.000791 | val: 0.000312
+Epoch 015/500 | train: 0.000777 | val: 0.000265
+Epoch 016/500 | train: 0.000768 | val: 0.000255
+Epoch 017/500 | train: 0.000759 | val: 0.000249
+Epoch 018/500 | train: 0.000747 | val: 0.000236
+Epoch 019/500 | train: 0.000742 | val: 0.000231
+Epoch 020/500 | train: 0.000735 | val: 0.000230
+Epoch 021/500 | train: 0.000736 | val: 0.000244
+Epoch 022/500 | train: 0.000729 | val: 0.000227
+Epoch 023/500 | train: 0.000726 | val: 0.000219
+Epoch 024/500 | train: 0.000719 | val: 0.000224
+Epoch 025/500 | train: 0.000715 | val: 0.000212
+Epoch 026/500 | train: 0.000713 | val: 0.000222
+Epoch 027/500 | train: 0.000708 | val: 0.000226
+Epoch 028/500 | train: 0.000704 | val: 0.000209
+Epoch 029/500 | train: 0.000699 | val: 0.000210
+Epoch 030/500 | train: 0.000701 | val: 0.000210
+Epoch 031/500 | train: 0.000697 | val: 0.000202
+Epoch 032/500 | train: 0.000702 | val: 0.000211
+Epoch 033/500 | train: 0.000692 | val: 0.000225
+Early stopping at epoch 33
+✅ Training completed in 49.35s
+Best validation loss: 0.000236
+VAL -> MSE: 0.000235, MAE: 0.010636, QLIKE: 0.001944, R²: 0.9518
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-08-28 14:21:53
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250828_142153
+Config: config.yaml
+Model type: CNN2
+Epochs: 500, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training data: X[3088, 1, 8, 11], y[3088, 1, 8, 11]
+Validation data: X[772, 1, 8, 11], y[772, 1, 8, 11]
+Loss: MSE
+Model parameters: 19,729
+Starting training loop...
+Epoch 001/500 | train: 0.017559 | val: 0.008565
+Epoch 002/500 | train: 0.006009 | val: 0.002897
+Epoch 003/500 | train: 0.003044 | val: 0.001680
+Epoch 004/500 | train: 0.001801 | val: 0.000757
+Epoch 005/500 | train: 0.001198 | val: 0.000565
+Epoch 006/500 | train: 0.001045 | val: 0.000499
+Epoch 007/500 | train: 0.000970 | val: 0.000451
+Epoch 008/500 | train: 0.000921 | val: 0.000396
+Epoch 009/500 | train: 0.000883 | val: 0.000360
+Epoch 010/500 | train: 0.000857 | val: 0.000341
+Epoch 011/500 | train: 0.000837 | val: 0.000313
+Epoch 012/500 | train: 0.000813 | val: 0.000298
+Epoch 013/500 | train: 0.000802 | val: 0.000288
+Epoch 014/500 | train: 0.000791 | val: 0.000312
+Epoch 015/500 | train: 0.000777 | val: 0.000265
+Epoch 016/500 | train: 0.000768 | val: 0.000255
+Epoch 017/500 | train: 0.000759 | val: 0.000249
+Epoch 018/500 | train: 0.000747 | val: 0.000236
+Epoch 019/500 | train: 0.000742 | val: 0.000231
+Epoch 020/500 | train: 0.000735 | val: 0.000230
+Epoch 021/500 | train: 0.000736 | val: 0.000244
+Epoch 022/500 | train: 0.000729 | val: 0.000227
+Epoch 023/500 | train: 0.000726 | val: 0.000219
+Epoch 024/500 | train: 0.000719 | val: 0.000224
+Epoch 025/500 | train: 0.000715 | val: 0.000212
+Epoch 026/500 | train: 0.000713 | val: 0.000222
+Epoch 027/500 | train: 0.000708 | val: 0.000226
+Epoch 028/500 | train: 0.000704 | val: 0.000209
+Epoch 029/500 | train: 0.000699 | val: 0.000210
+Epoch 030/500 | train: 0.000701 | val: 0.000210
+Epoch 031/500 | train: 0.000697 | val: 0.000202
+Epoch 032/500 | train: 0.000702 | val: 0.000211
+Epoch 033/500 | train: 0.000692 | val: 0.000225
+Early stopping at epoch 33
+✅ Training completed in 51.65s
+Best validation loss: 0.000236
+VAL -> MSE: 0.000235, MAE: 0.010636, QLIKE: 0.001944, R²: 0.9518
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-08-28 13:46:35
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250828_134635
+Config: config.yaml
+Model type: CNN2
+Epochs: 500, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training data: X[3088, 1, 8, 11], y[3088, 1, 8, 11]
+Validation data: X[772, 1, 8, 11], y[772, 1, 8, 11]
+Loss: MSE
+Model parameters: 19,889
+Starting training loop...
+Epoch 001/500 | train: 0.486782 | val: 0.101996
+Epoch 002/500 | train: 0.063983 | val: 0.028603
+Epoch 003/500 | train: 0.032659 | val: 0.018365
+Epoch 004/500 | train: 0.023014 | val: 0.014515
+Epoch 005/500 | train: 0.018012 | val: 0.011661
+Epoch 006/500 | train: 0.014849 | val: 0.009584
+Epoch 007/500 | train: 0.011859 | val: 0.008461
+Epoch 008/500 | train: 0.010462 | val: 0.007343
+Epoch 009/500 | train: 0.009153 | val: 0.006529
+Epoch 010/500 | train: 0.008220 | val: 0.005618
+Epoch 011/500 | train: 0.007222 | val: 0.004696
+Epoch 012/500 | train: 0.006628 | val: 0.004711
+Epoch 013/500 | train: 0.005921 | val: 0.004188
+Epoch 014/500 | train: 0.005356 | val: 0.003510
+Epoch 015/500 | train: 0.005235 | val: 0.003289
+Epoch 016/500 | train: 0.004686 | val: 0.003256
+Epoch 017/500 | train: 0.004446 | val: 0.002822
+Epoch 018/500 | train: 0.003988 | val: 0.002829
+Epoch 019/500 | train: 0.003937 | val: 0.002871
+Epoch 020/500 | train: 0.003652 | val: 0.002630
+Epoch 021/500 | train: 0.003435 | val: 0.002290
+Epoch 022/500 | train: 0.003329 | val: 0.002428
+Epoch 023/500 | train: 0.003064 | val: 0.001997
+Epoch 024/500 | train: 0.002932 | val: 0.001918
+Epoch 025/500 | train: 0.002896 | val: 0.001811
+Epoch 026/500 | train: 0.002704 | val: 0.001668
+Epoch 027/500 | train: 0.002587 | val: 0.001588
+Epoch 028/500 | train: 0.002479 | val: 0.001490
+Epoch 029/500 | train: 0.002391 | val: 0.001405
+Epoch 030/500 | train: 0.002363 | val: 0.001379
+Epoch 031/500 | train: 0.002235 | val: 0.001299
+Epoch 032/500 | train: 0.002228 | val: 0.001208
+Epoch 033/500 | train: 0.002113 | val: 0.001238
+Epoch 034/500 | train: 0.002088 | val: 0.001176
+Epoch 035/500 | train: 0.001962 | val: 0.001085
+Epoch 036/500 | train: 0.001968 | val: 0.001104
+Epoch 037/500 | train: 0.001895 | val: 0.001070
+Epoch 038/500 | train: 0.001808 | val: 0.000943
+Epoch 039/500 | train: 0.001735 | val: 0.000926
+Epoch 040/500 | train: 0.001719 | val: 0.001019
+Epoch 041/500 | train: 0.001645 | val: 0.000873
+Epoch 042/500 | train: 0.001642 | val: 0.000898
+Epoch 043/500 | train: 0.001614 | val: 0.000780
+Epoch 044/500 | train: 0.001541 | val: 0.000760
+Epoch 045/500 | train: 0.001548 | val: 0.000847
+Epoch 046/500 | train: 0.001497 | val: 0.000714
+Epoch 047/500 | train: 0.001438 | val: 0.000751
+Epoch 048/500 | train: 0.001425 | val: 0.000696
+Epoch 049/500 | train: 0.001413 | val: 0.000697
+Epoch 050/500 | train: 0.001369 | val: 0.000617
+Epoch 051/500 | train: 0.001429 | val: 0.000626
+Epoch 052/500 | train: 0.001318 | val: 0.000633
+Epoch 053/500 | train: 0.001351 | val: 0.000597
+Epoch 054/500 | train: 0.001303 | val: 0.000578
+Epoch 055/500 | train: 0.001254 | val: 0.000569
+Epoch 056/500 | train: 0.001230 | val: 0.000536
+Epoch 057/500 | train: 0.001281 | val: 0.000521
+Epoch 058/500 | train: 0.001251 | val: 0.000518
+Epoch 059/500 | train: 0.001249 | val: 0.000519
+Epoch 060/500 | train: 0.001227 | val: 0.000483
+Epoch 061/500 | train: 0.001169 | val: 0.000492
+Epoch 062/500 | train: 0.001160 | val: 0.000492
+Epoch 063/500 | train: 0.001183 | val: 0.000483
+Epoch 064/500 | train: 0.001127 | val: 0.000476
+Epoch 065/500 | train: 0.001112 | val: 0.000476
+Epoch 066/500 | train: 0.001110 | val: 0.000471
+Epoch 067/500 | train: 0.001114 | val: 0.000468
+Epoch 068/500 | train: 0.001061 | val: 0.000421
+Epoch 069/500 | train: 0.001117 | val: 0.000462
+Epoch 070/500 | train: 0.001103 | val: 0.000474
+Epoch 071/500 | train: 0.001076 | val: 0.000442
+Epoch 072/500 | train: 0.001071 | val: 0.000391
+Epoch 073/500 | train: 0.001045 | val: 0.000406
+Epoch 074/500 | train: 0.001032 | val: 0.000416
+Epoch 075/500 | train: 0.001081 | val: 0.000449
+Early stopping at epoch 75
+✅ Training completed in 147.96s
+Best validation loss: 0.000483
+VAL -> MSE: 0.000480, MAE: 0.015910, QLIKE: 0.004617, R²: 0.9016
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-08-28 13:30:49
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250828_133049
+Config: config.yaml
+Model type: CNN2
+Epochs: 500, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training data: X[3088, 1, 8, 11], y[3088, 1, 8, 11]
+Validation data: X[772, 1, 8, 11], y[772, 1, 8, 11]
+Loss: MSE
+Model parameters: 19,889
+Starting training loop...
+Epoch 001/500 | train: 1.222045 | val: 0.284564
+Epoch 002/500 | train: 0.165266 | val: 0.048500
+Epoch 003/500 | train: 0.060666 | val: 0.024692
+Epoch 004/500 | train: 0.036797 | val: 0.017405
+Epoch 005/500 | train: 0.025946 | val: 0.012401
+Epoch 006/500 | train: 0.020248 | val: 0.009954
+Epoch 007/500 | train: 0.015326 | val: 0.008180
+Epoch 008/500 | train: 0.013060 | val: 0.007167
+Epoch 009/500 | train: 0.011174 | val: 0.005983
+Epoch 010/500 | train: 0.009859 | val: 0.005301
+Epoch 011/500 | train: 0.008522 | val: 0.004434
+Epoch 012/500 | train: 0.007588 | val: 0.004437
+Epoch 013/500 | train: 0.006807 | val: 0.003786
+Epoch 014/500 | train: 0.006079 | val: 0.003015
+Epoch 015/500 | train: 0.005809 | val: 0.002882
+Epoch 016/500 | train: 0.005157 | val: 0.002790
+Epoch 017/500 | train: 0.004809 | val: 0.002325
+Epoch 018/500 | train: 0.004248 | val: 0.002459
+Epoch 019/500 | train: 0.004172 | val: 0.002424
+Epoch 020/500 | train: 0.003792 | val: 0.002208
+Epoch 021/500 | train: 0.003567 | val: 0.001730
+Epoch 022/500 | train: 0.003457 | val: 0.001876
+Epoch 023/500 | train: 0.003139 | val: 0.001481
+Epoch 024/500 | train: 0.003014 | val: 0.001464
+Epoch 025/500 | train: 0.002913 | val: 0.001394
+Epoch 026/500 | train: 0.002735 | val: 0.001318
+Epoch 027/500 | train: 0.002602 | val: 0.001196
+Epoch 028/500 | train: 0.002493 | val: 0.001143
+Epoch 029/500 | train: 0.002379 | val: 0.001145
+Epoch 030/500 | train: 0.002358 | val: 0.001127
+Epoch 031/500 | train: 0.002214 | val: 0.001054
+Epoch 032/500 | train: 0.002220 | val: 0.000917
+Epoch 033/500 | train: 0.002095 | val: 0.000929
+Epoch 034/500 | train: 0.002052 | val: 0.000925
+Epoch 035/500 | train: 0.001913 | val: 0.000792
+Epoch 036/500 | train: 0.001966 | val: 0.000848
+Epoch 037/500 | train: 0.001861 | val: 0.000820
+Epoch 038/500 | train: 0.001781 | val: 0.000759
+Epoch 039/500 | train: 0.001721 | val: 0.000746
+Epoch 040/500 | train: 0.001696 | val: 0.000741
+Epoch 041/500 | train: 0.001631 | val: 0.000703
+Epoch 042/500 | train: 0.001626 | val: 0.000674
+Epoch 043/500 | train: 0.001595 | val: 0.000649
+Epoch 044/500 | train: 0.001500 | val: 0.000580
+Epoch 045/500 | train: 0.001537 | val: 0.000619
+Epoch 046/500 | train: 0.001450 | val: 0.000558
+Epoch 047/500 | train: 0.001408 | val: 0.000545
+Epoch 048/500 | train: 0.001400 | val: 0.000534
+Epoch 049/500 | train: 0.001389 | val: 0.000532
+Epoch 050/500 | train: 0.001343 | val: 0.000540
+Epoch 051/500 | train: 0.001395 | val: 0.000507
+Epoch 052/500 | train: 0.001294 | val: 0.000517
+Epoch 053/500 | train: 0.001333 | val: 0.000492
+Epoch 054/500 | train: 0.001271 | val: 0.000454
+Epoch 055/500 | train: 0.001236 | val: 0.000477
+Epoch 056/500 | train: 0.001204 | val: 0.000467
+Epoch 057/500 | train: 0.001260 | val: 0.000416
+Epoch 058/500 | train: 0.001228 | val: 0.000414
+Epoch 059/500 | train: 0.001227 | val: 0.000421
+Epoch 060/500 | train: 0.001214 | val: 0.000373
+Epoch 061/500 | train: 0.001143 | val: 0.000380
+Epoch 062/500 | train: 0.001151 | val: 0.000375
+Epoch 063/500 | train: 0.001177 | val: 0.000365
+Epoch 064/500 | train: 0.001113 | val: 0.000369
+Epoch 065/500 | train: 0.001092 | val: 0.000355
+Epoch 066/500 | train: 0.001088 | val: 0.000355
+Epoch 067/500 | train: 0.001086 | val: 0.000344
+Epoch 068/500 | train: 0.001036 | val: 0.000337
+Epoch 069/500 | train: 0.001100 | val: 0.000352
+Epoch 070/500 | train: 0.001084 | val: 0.000339
+Epoch 071/500 | train: 0.001056 | val: 0.000352
+Epoch 072/500 | train: 0.001045 | val: 0.000300
+Epoch 073/500 | train: 0.001019 | val: 0.000293
+Epoch 074/500 | train: 0.001025 | val: 0.000302
+Epoch 075/500 | train: 0.001069 | val: 0.000321
+Epoch 076/500 | train: 0.001053 | val: 0.000292
+Epoch 077/500 | train: 0.000990 | val: 0.000318
+Epoch 078/500 | train: 0.000976 | val: 0.000286
+Epoch 079/500 | train: 0.000970 | val: 0.000286
+Epoch 080/500 | train: 0.001015 | val: 0.000274
+Epoch 081/500 | train: 0.000951 | val: 0.000269
+Epoch 082/500 | train: 0.001007 | val: 0.000270
+Early stopping at epoch 82
+✅ Training completed in 117.06s
+Best validation loss: 0.000344
+VAL -> MSE: 0.000342, MAE: 0.013329, QLIKE: 0.003468, R²: 0.9299
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-08-28 13:26:52
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250828_132652
+Config: config.yaml
+Model type: CNN2
+Epochs: 500, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training data: X[3088, 1, 8, 11], y[3088, 1, 8, 11]
+Validation data: X[772, 1, 8, 11], y[772, 1, 8, 11]
+Loss: MSE
+Model parameters: 19,889
+Starting training loop...
+Epoch 001/500 | train: 1.306365 | val: 0.324277
+Epoch 002/500 | train: 0.199232 | val: 0.048973
+Epoch 003/500 | train: 0.062702 | val: 0.023393
+Epoch 004/500 | train: 0.036553 | val: 0.015532
+Epoch 005/500 | train: 0.025159 | val: 0.011326
+Epoch 006/500 | train: 0.018988 | val: 0.008546
+Epoch 007/500 | train: 0.014032 | val: 0.007184
+Epoch 008/500 | train: 0.011733 | val: 0.006248
+Epoch 009/500 | train: 0.009845 | val: 0.005210
+Epoch 010/500 | train: 0.008533 | val: 0.004403
+Epoch 011/500 | train: 0.007324 | val: 0.003578
+Epoch 012/500 | train: 0.006612 | val: 0.003599
+Epoch 013/500 | train: 0.005854 | val: 0.003029
+Epoch 014/500 | train: 0.005220 | val: 0.002501
+Epoch 015/500 | train: 0.005016 | val: 0.002340
+Epoch 016/500 | train: 0.004431 | val: 0.002235
+Epoch 017/500 | train: 0.004202 | val: 0.001945
+Epoch 018/500 | train: 0.003729 | val: 0.001953
+Epoch 019/500 | train: 0.003637 | val: 0.002046
+Epoch 020/500 | train: 0.003344 | val: 0.001809
+Epoch 021/500 | train: 0.003147 | val: 0.001495
+Epoch 022/500 | train: 0.003045 | val: 0.001593
+Epoch 023/500 | train: 0.002769 | val: 0.001270
+Epoch 024/500 | train: 0.002697 | val: 0.001265
+Epoch 025/500 | train: 0.002616 | val: 0.001216
+Epoch 026/500 | train: 0.002444 | val: 0.001110
+Epoch 027/500 | train: 0.002323 | val: 0.001028
+Epoch 028/500 | train: 0.002250 | val: 0.001018
+Epoch 029/500 | train: 0.002141 | val: 0.000997
+Epoch 030/500 | train: 0.002138 | val: 0.001006
+Epoch 031/500 | train: 0.001998 | val: 0.000935
+Epoch 032/500 | train: 0.002014 | val: 0.000804
+Epoch 033/500 | train: 0.001906 | val: 0.000817
+Epoch 034/500 | train: 0.001866 | val: 0.000841
+Epoch 035/500 | train: 0.001746 | val: 0.000697
+Epoch 036/500 | train: 0.001794 | val: 0.000758
+Epoch 037/500 | train: 0.001706 | val: 0.000746
+Epoch 038/500 | train: 0.001647 | val: 0.000680
+Epoch 039/500 | train: 0.001583 | val: 0.000654
+Epoch 040/500 | train: 0.001575 | val: 0.000670
+Epoch 041/500 | train: 0.001511 | val: 0.000622
+Epoch 042/500 | train: 0.001516 | val: 0.000607
+Epoch 043/500 | train: 0.001490 | val: 0.000604
+Epoch 044/500 | train: 0.001397 | val: 0.000528
+Epoch 045/500 | train: 0.001441 | val: 0.000565
+Epoch 046/500 | train: 0.001372 | val: 0.000520
+Epoch 047/500 | train: 0.001320 | val: 0.000486
+Epoch 048/500 | train: 0.001316 | val: 0.000493
+Epoch 049/500 | train: 0.001311 | val: 0.000477
+Epoch 050/500 | train: 0.001276 | val: 0.000530
+Epoch 051/500 | train: 0.001324 | val: 0.000488
+Epoch 052/500 | train: 0.001232 | val: 0.000456
+Epoch 053/500 | train: 0.001262 | val: 0.000450
+Epoch 054/500 | train: 0.001210 | val: 0.000420
+Epoch 055/500 | train: 0.001177 | val: 0.000429
+Epoch 056/500 | train: 0.001157 | val: 0.000449
+Epoch 057/500 | train: 0.001211 | val: 0.000411
+Epoch 058/500 | train: 0.001192 | val: 0.000403
+Epoch 059/500 | train: 0.001184 | val: 0.000397
+Epoch 060/500 | train: 0.001173 | val: 0.000365
+Epoch 061/500 | train: 0.001111 | val: 0.000384
+Epoch 062/500 | train: 0.001118 | val: 0.000371
+Epoch 063/500 | train: 0.001140 | val: 0.000357
+Epoch 064/500 | train: 0.001080 | val: 0.000341
+Epoch 065/500 | train: 0.001067 | val: 0.000360
+Epoch 066/500 | train: 0.001061 | val: 0.000324
+Epoch 067/500 | train: 0.001061 | val: 0.000345
+Epoch 068/500 | train: 0.001011 | val: 0.000332
+Epoch 069/500 | train: 0.001078 | val: 0.000328
+Early stopping at epoch 69
+✅ Training completed in 102.26s
+Best validation loss: 0.000420
+VAL -> MSE: 0.000413, MAE: 0.014693, QLIKE: 0.004142, R²: 0.9154
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-08-26 15:50:22
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250826_155022
+Config: config.yaml
+Model type: CNN
+Epochs: 500, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training data: X[3088, 1, 8, 11], y[3088, 1, 8, 11]
+Validation data: X[772, 1, 8, 11], y[772, 1, 8, 11]
+Loss: MSE
+Model parameters: 169
+Starting training loop...
+Epoch 001/500 | train: 0.602295 | val: 0.300784
+Epoch 002/500 | train: 0.278476 | val: 0.124019
+Epoch 003/500 | train: 0.158289 | val: 0.076881
+Epoch 004/500 | train: 0.108891 | val: 0.058380
+Epoch 005/500 | train: 0.084575 | val: 0.048367
+Epoch 006/500 | train: 0.069929 | val: 0.039575
+Epoch 007/500 | train: 0.059972 | val: 0.034634
+Epoch 008/500 | train: 0.052170 | val: 0.030099
+Epoch 009/500 | train: 0.046250 | val: 0.026282
+Epoch 010/500 | train: 0.041481 | val: 0.023382
+Epoch 011/500 | train: 0.036443 | val: 0.020852
+Epoch 012/500 | train: 0.033366 | val: 0.017929
+Epoch 013/500 | train: 0.030701 | val: 0.016354
+Epoch 014/500 | train: 0.028194 | val: 0.014366
+Epoch 015/500 | train: 0.025809 | val: 0.013258
+Epoch 016/500 | train: 0.023791 | val: 0.011851
+Epoch 017/500 | train: 0.022030 | val: 0.010690
+Epoch 018/500 | train: 0.020350 | val: 0.009902
+Epoch 019/500 | train: 0.018921 | val: 0.008842
+Epoch 020/500 | train: 0.017676 | val: 0.008279
+Epoch 021/500 | train: 0.016533 | val: 0.007514
+Epoch 022/500 | train: 0.015517 | val: 0.006843
+Epoch 023/500 | train: 0.014312 | val: 0.006217
+Epoch 024/500 | train: 0.013571 | val: 0.005855
+Epoch 025/500 | train: 0.012820 | val: 0.005417
+Epoch 026/500 | train: 0.011981 | val: 0.005081
+Epoch 027/500 | train: 0.011261 | val: 0.004667
+Epoch 028/500 | train: 0.010462 | val: 0.004311
+Epoch 029/500 | train: 0.009536 | val: 0.004060
+Epoch 030/500 | train: 0.008915 | val: 0.003722
+Epoch 031/500 | train: 0.008458 | val: 0.003435
+Epoch 032/500 | train: 0.007800 | val: 0.003226
+Epoch 033/500 | train: 0.007311 | val: 0.003077
+Epoch 034/500 | train: 0.006867 | val: 0.002872
+Epoch 035/500 | train: 0.006556 | val: 0.002668
+Epoch 036/500 | train: 0.006223 | val: 0.002599
+Epoch 037/500 | train: 0.005828 | val: 0.002321
+Epoch 038/500 | train: 0.005678 | val: 0.002259
+Epoch 039/500 | train: 0.005351 | val: 0.002153
+Epoch 040/500 | train: 0.005033 | val: 0.002057
+Epoch 041/500 | train: 0.004797 | val: 0.001919
+Epoch 042/500 | train: 0.004582 | val: 0.001891
+Epoch 043/500 | train: 0.004381 | val: 0.001805
+Epoch 044/500 | train: 0.004252 | val: 0.001788
+Epoch 045/500 | train: 0.004072 | val: 0.001666
+Epoch 046/500 | train: 0.003934 | val: 0.001613
+Epoch 047/500 | train: 0.003778 | val: 0.001507
+Epoch 048/500 | train: 0.003607 | val: 0.001463
+Epoch 049/500 | train: 0.003492 | val: 0.001404
+Epoch 050/500 | train: 0.003397 | val: 0.001399
+Epoch 051/500 | train: 0.003341 | val: 0.001284
+Epoch 052/500 | train: 0.003273 | val: 0.001257
+Epoch 053/500 | train: 0.003085 | val: 0.001220
+Epoch 054/500 | train: 0.003009 | val: 0.001206
+Epoch 055/500 | train: 0.002891 | val: 0.001093
+Epoch 056/500 | train: 0.002872 | val: 0.001068
+Epoch 057/500 | train: 0.002727 | val: 0.001085
+Epoch 058/500 | train: 0.002752 | val: 0.001025
+Epoch 059/500 | train: 0.002680 | val: 0.001012
+Epoch 060/500 | train: 0.002583 | val: 0.000961
+Epoch 061/500 | train: 0.002536 | val: 0.000914
+Epoch 062/500 | train: 0.002518 | val: 0.000928
+Epoch 063/500 | train: 0.002486 | val: 0.000942
+Epoch 064/500 | train: 0.002415 | val: 0.000885
+Epoch 065/500 | train: 0.002256 | val: 0.000836
+Epoch 066/500 | train: 0.002293 | val: 0.000872
+Epoch 067/500 | train: 0.002175 | val: 0.000793
+Epoch 068/500 | train: 0.002227 | val: 0.000786
+Epoch 069/500 | train: 0.002116 | val: 0.000763
+Epoch 070/500 | train: 0.002105 | val: 0.000788
+Epoch 071/500 | train: 0.002109 | val: 0.000754
+Epoch 072/500 | train: 0.002037 | val: 0.000722
+Epoch 073/500 | train: 0.001979 | val: 0.000722
+Epoch 074/500 | train: 0.001953 | val: 0.000702
+Epoch 075/500 | train: 0.002007 | val: 0.000700
+Epoch 076/500 | train: 0.001897 | val: 0.000657
+Epoch 077/500 | train: 0.001878 | val: 0.000652
+Epoch 078/500 | train: 0.001850 | val: 0.000664
+Epoch 079/500 | train: 0.001826 | val: 0.000652
+Epoch 080/500 | train: 0.001890 | val: 0.000643
+Epoch 081/500 | train: 0.001805 | val: 0.000627
+Epoch 082/500 | train: 0.001756 | val: 0.000618
+Epoch 083/500 | train: 0.001749 | val: 0.000589
+Epoch 084/500 | train: 0.001715 | val: 0.000569
+Epoch 085/500 | train: 0.001706 | val: 0.000578
+Epoch 086/500 | train: 0.001633 | val: 0.000578
+Epoch 087/500 | train: 0.001719 | val: 0.000569
+Epoch 088/500 | train: 0.001661 | val: 0.000547
+Epoch 089/500 | train: 0.001598 | val: 0.000534
+Epoch 090/500 | train: 0.001613 | val: 0.000530
+Epoch 091/500 | train: 0.001577 | val: 0.000501
+Epoch 092/500 | train: 0.001571 | val: 0.000501
+Epoch 093/500 | train: 0.001505 | val: 0.000524
+Epoch 094/500 | train: 0.001586 | val: 0.000492
+Epoch 095/500 | train: 0.001530 | val: 0.000490
+Epoch 096/500 | train: 0.001497 | val: 0.000505
+Epoch 097/500 | train: 0.001495 | val: 0.000464
+Epoch 098/500 | train: 0.001479 | val: 0.000466
+Epoch 099/500 | train: 0.001448 | val: 0.000454
+Epoch 100/500 | train: 0.001435 | val: 0.000480
+Epoch 101/500 | train: 0.001483 | val: 0.000486
+Epoch 102/500 | train: 0.001404 | val: 0.000456
+Epoch 103/500 | train: 0.001417 | val: 0.000449
+Epoch 104/500 | train: 0.001410 | val: 0.000435
+Epoch 105/500 | train: 0.001465 | val: 0.000419
+Epoch 106/500 | train: 0.001419 | val: 0.000407
+Early stopping at epoch 106
+✅ Training completed in 42.09s
+Best validation loss: 0.000501
+VAL -> MSE: 0.000498, MAE: 0.016363, QLIKE: 0.005719, R²: 0.8979
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-08-26 15:35:12
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250826_153512
+Config: config.yaml
+Model type: CNN
+Epochs: 500, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training data: X[3088, 1, 8, 11], y[3088, 1, 8, 11]
+Validation data: X[772, 1, 8, 11], y[772, 1, 8, 11]
+Loss: MSE
+Model parameters: 2,513
+Starting training loop...
+Epoch 001/500 | train: 0.595036 | val: 0.213503
+Epoch 002/500 | train: 0.153982 | val: 0.064098
+Epoch 003/500 | train: 0.071150 | val: 0.035173
+Epoch 004/500 | train: 0.046800 | val: 0.023366
+Epoch 005/500 | train: 0.033501 | val: 0.017772
+Epoch 006/500 | train: 0.026290 | val: 0.012979
+Epoch 007/500 | train: 0.021355 | val: 0.010356
+Epoch 008/500 | train: 0.018335 | val: 0.008946
+Epoch 009/500 | train: 0.015999 | val: 0.007295
+Epoch 010/500 | train: 0.014015 | val: 0.006512
+Epoch 011/500 | train: 0.012490 | val: 0.005771
+Epoch 012/500 | train: 0.010781 | val: 0.004918
+Epoch 013/500 | train: 0.009980 | val: 0.004726
+Epoch 014/500 | train: 0.008943 | val: 0.004036
+Epoch 015/500 | train: 0.008318 | val: 0.003753
+Epoch 016/500 | train: 0.007518 | val: 0.003350
+Epoch 017/500 | train: 0.007075 | val: 0.003155
+Epoch 018/500 | train: 0.006559 | val: 0.002880
+Epoch 019/500 | train: 0.006008 | val: 0.002698
+Epoch 020/500 | train: 0.005926 | val: 0.002516
+Epoch 021/500 | train: 0.005501 | val: 0.002350
+Epoch 022/500 | train: 0.005078 | val: 0.002267
+Epoch 023/500 | train: 0.004869 | val: 0.002080
+Epoch 024/500 | train: 0.004556 | val: 0.001935
+Epoch 025/500 | train: 0.004268 | val: 0.001936
+Epoch 026/500 | train: 0.004078 | val: 0.001746
+Epoch 027/500 | train: 0.003975 | val: 0.001701
+Epoch 028/500 | train: 0.003737 | val: 0.001603
+Epoch 029/500 | train: 0.003504 | val: 0.001483
+Epoch 030/500 | train: 0.003336 | val: 0.001418
+Epoch 031/500 | train: 0.003342 | val: 0.001364
+Epoch 032/500 | train: 0.003156 | val: 0.001326
+Epoch 033/500 | train: 0.003092 | val: 0.001322
+Epoch 034/500 | train: 0.003004 | val: 0.001202
+Epoch 035/500 | train: 0.002946 | val: 0.001174
+Epoch 036/500 | train: 0.002693 | val: 0.001132
+Epoch 037/500 | train: 0.002665 | val: 0.001068
+Epoch 038/500 | train: 0.002608 | val: 0.001045
+Epoch 039/500 | train: 0.002512 | val: 0.000965
+Epoch 040/500 | train: 0.002361 | val: 0.000978
+Epoch 041/500 | train: 0.002450 | val: 0.000951
+Epoch 042/500 | train: 0.002325 | val: 0.000953
+Epoch 043/500 | train: 0.002226 | val: 0.000905
+Epoch 044/500 | train: 0.002148 | val: 0.000827
+Epoch 045/500 | train: 0.002123 | val: 0.000791
+Epoch 046/500 | train: 0.002059 | val: 0.000791
+Epoch 047/500 | train: 0.002055 | val: 0.000786
+Epoch 048/500 | train: 0.001932 | val: 0.000724
+Epoch 049/500 | train: 0.001954 | val: 0.000772
+Epoch 050/500 | train: 0.001890 | val: 0.000695
+Epoch 051/500 | train: 0.001856 | val: 0.000691
+Epoch 052/500 | train: 0.001775 | val: 0.000649
+Epoch 053/500 | train: 0.001763 | val: 0.000642
+Epoch 054/500 | train: 0.001741 | val: 0.000644
+Epoch 055/500 | train: 0.001697 | val: 0.000625
+Epoch 056/500 | train: 0.001683 | val: 0.000556
+Epoch 057/500 | train: 0.001611 | val: 0.000577
+Epoch 058/500 | train: 0.001606 | val: 0.000575
+Epoch 059/500 | train: 0.001587 | val: 0.000502
+Epoch 060/500 | train: 0.001569 | val: 0.000524
+Epoch 061/500 | train: 0.001506 | val: 0.000502
+Epoch 062/500 | train: 0.001481 | val: 0.000477
+Epoch 063/500 | train: 0.001460 | val: 0.000481
+Epoch 064/500 | train: 0.001432 | val: 0.000462
+Epoch 065/500 | train: 0.001504 | val: 0.000460
+Epoch 066/500 | train: 0.001425 | val: 0.000467
+Epoch 067/500 | train: 0.001393 | val: 0.000427
+Epoch 068/500 | train: 0.001383 | val: 0.000455
+Epoch 069/500 | train: 0.001402 | val: 0.000406
+Epoch 070/500 | train: 0.001366 | val: 0.000404
+Epoch 071/500 | train: 0.001329 | val: 0.000396
+Epoch 072/500 | train: 0.001306 | val: 0.000381
+Epoch 073/500 | train: 0.001284 | val: 0.000363
+Epoch 074/500 | train: 0.001265 | val: 0.000350
+Epoch 075/500 | train: 0.001301 | val: 0.000353
+Epoch 076/500 | train: 0.001230 | val: 0.000356
+Epoch 077/500 | train: 0.001210 | val: 0.000338
+Epoch 078/500 | train: 0.001214 | val: 0.000354
+Epoch 079/500 | train: 0.001172 | val: 0.000330
+Epoch 080/500 | train: 0.001143 | val: 0.000322
+Epoch 081/500 | train: 0.001185 | val: 0.000327
+Epoch 082/500 | train: 0.001200 | val: 0.000337
+Epoch 083/500 | train: 0.001166 | val: 0.000319
+Epoch 084/500 | train: 0.001144 | val: 0.000307
+Epoch 085/500 | train: 0.001221 | val: 0.000405
+Epoch 086/500 | train: 0.001150 | val: 0.000298
+Epoch 087/500 | train: 0.001120 | val: 0.000312
+Epoch 088/500 | train: 0.001140 | val: 0.000289
+Epoch 089/500 | train: 0.001190 | val: 0.000387
+Epoch 090/500 | train: 0.001133 | val: 0.000282
+Epoch 091/500 | train: 0.001137 | val: 0.000302
+Epoch 092/500 | train: 0.001092 | val: 0.000310
+Epoch 093/500 | train: 0.001076 | val: 0.000275
+Epoch 094/500 | train: 0.001091 | val: 0.000271
+Epoch 095/500 | train: 0.001027 | val: 0.000267
+Early stopping at epoch 95
+✅ Training completed in 98.74s
+Best validation loss: 0.000322
+VAL -> MSE: 0.000322, MAE: 0.013173, QLIKE: 0.002792, R²: 0.9341
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-08-23 20:36:36
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250823_203636
+Config: config.yaml
+Model type: CNN2
+Epochs: 500, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training data: X[3088, 1, 8, 11], y[3088, 1, 8, 11]
+Validation data: X[772, 1, 8, 11], y[772, 1, 8, 11]
+Loss: MSE
+Model parameters: 14,721
+Starting training loop...
+Epoch 001/500 | train: 0.897291 | val: 0.174511
+Epoch 002/500 | train: 0.231463 | val: 0.059776
+Epoch 003/500 | train: 0.095337 | val: 0.032946
+Epoch 004/500 | train: 0.055597 | val: 0.020617
+Epoch 005/500 | train: 0.038861 | val: 0.015122
+Epoch 006/500 | train: 0.030108 | val: 0.011573
+Epoch 007/500 | train: 0.024073 | val: 0.009649
+Epoch 008/500 | train: 0.020793 | val: 0.007566
+Epoch 009/500 | train: 0.017446 | val: 0.006556
+Epoch 010/500 | train: 0.015248 | val: 0.005675
+Epoch 011/500 | train: 0.013545 | val: 0.004962
+Epoch 012/500 | train: 0.012102 | val: 0.004390
+Epoch 013/500 | train: 0.010773 | val: 0.003981
+Epoch 014/500 | train: 0.009695 | val: 0.003635
+Epoch 015/500 | train: 0.008976 | val: 0.003278
+Epoch 016/500 | train: 0.008145 | val: 0.002989
+Epoch 017/500 | train: 0.007493 | val: 0.002817
+Epoch 018/500 | train: 0.007320 | val: 0.002363
+Epoch 019/500 | train: 0.006842 | val: 0.002388
+Epoch 020/500 | train: 0.006095 | val: 0.002002
+Epoch 021/500 | train: 0.005970 | val: 0.001926
+Epoch 022/500 | train: 0.005560 | val: 0.001822
+Epoch 023/500 | train: 0.005310 | val: 0.001684
+Epoch 024/500 | train: 0.004924 | val: 0.001450
+Epoch 025/500 | train: 0.004693 | val: 0.001433
+Epoch 026/500 | train: 0.004450 | val: 0.001244
+Epoch 027/500 | train: 0.004130 | val: 0.001291
+Epoch 028/500 | train: 0.004085 | val: 0.001118
+Epoch 029/500 | train: 0.003945 | val: 0.001193
+Epoch 030/500 | train: 0.003704 | val: 0.001029
+Epoch 031/500 | train: 0.003525 | val: 0.000990
+Epoch 032/500 | train: 0.003495 | val: 0.001062
+Epoch 033/500 | train: 0.003259 | val: 0.000939
+Epoch 034/500 | train: 0.003358 | val: 0.000871
+Epoch 035/500 | train: 0.003123 | val: 0.000919
+Epoch 036/500 | train: 0.003035 | val: 0.000808
+Epoch 037/500 | train: 0.002842 | val: 0.000815
+Epoch 038/500 | train: 0.002809 | val: 0.000769
+Epoch 039/500 | train: 0.002629 | val: 0.000766
+Epoch 040/500 | train: 0.002690 | val: 0.000710
+Epoch 041/500 | train: 0.002560 | val: 0.000664
+Epoch 042/500 | train: 0.002459 | val: 0.000644
+Epoch 043/500 | train: 0.002498 | val: 0.000627
+Epoch 044/500 | train: 0.002366 | val: 0.000702
+Epoch 045/500 | train: 0.002305 | val: 0.000664
+Epoch 046/500 | train: 0.002197 | val: 0.000552
+Epoch 047/500 | train: 0.002245 | val: 0.000610
+Epoch 048/500 | train: 0.002194 | val: 0.000594
+Epoch 049/500 | train: 0.002086 | val: 0.000569
+Epoch 050/500 | train: 0.002052 | val: 0.000536
+Epoch 051/500 | train: 0.002019 | val: 0.000521
+Epoch 052/500 | train: 0.001928 | val: 0.000509
+Epoch 053/500 | train: 0.001949 | val: 0.000573
+Epoch 054/500 | train: 0.001903 | val: 0.000527
+Epoch 055/500 | train: 0.001868 | val: 0.000509
+Epoch 056/500 | train: 0.001785 | val: 0.000473
+Epoch 057/500 | train: 0.001745 | val: 0.000480
+Epoch 058/500 | train: 0.001808 | val: 0.000457
+Epoch 059/500 | train: 0.001694 | val: 0.000495
+Epoch 060/500 | train: 0.001620 | val: 0.000466
+Epoch 061/500 | train: 0.001664 | val: 0.000400
+Epoch 062/500 | train: 0.001584 | val: 0.000436
+Epoch 063/500 | train: 0.001584 | val: 0.000433
+Epoch 064/500 | train: 0.001568 | val: 0.000437
+Epoch 065/500 | train: 0.001500 | val: 0.000412
+Epoch 066/500 | train: 0.001563 | val: 0.000451
+Epoch 067/500 | train: 0.001477 | val: 0.000384
+Epoch 068/500 | train: 0.001440 | val: 0.000407
+Epoch 069/500 | train: 0.001440 | val: 0.000387
+Epoch 070/500 | train: 0.001409 | val: 0.000401
+Epoch 071/500 | train: 0.001372 | val: 0.000363
+Epoch 072/500 | train: 0.001358 | val: 0.000396
+Epoch 073/500 | train: 0.001374 | val: 0.000459
+Epoch 074/500 | train: 0.001335 | val: 0.000336
+Epoch 075/500 | train: 0.001365 | val: 0.000365
+Epoch 076/500 | train: 0.001286 | val: 0.000344
+Early stopping at epoch 76
+✅ Training completed in 108.66s
+Best validation loss: 0.000400
+VAL -> MSE: 0.000400, MAE: 0.014354, QLIKE: 0.003428, R²: 0.9180
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-08-21 02:30:04
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250821_023004
+Config: config.yaml
+Model type: CNN2
+Epochs: 100, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training data: X[3088, 1, 8, 11], y[3088, 1, 8, 11]
+Validation data: X[772, 1, 8, 11], y[772, 1, 8, 11]
+Loss: MSE
+Model parameters: 11,905
+Starting training loop...
+Epoch 001/100 | train: 0.576601 | val: 0.234147
+Epoch 002/100 | train: 0.147753 | val: 0.075306
+Epoch 003/100 | train: 0.053100 | val: 0.037833
+Epoch 004/100 | train: 0.028909 | val: 0.024128
+Epoch 005/100 | train: 0.020333 | val: 0.017227
+Epoch 006/100 | train: 0.015335 | val: 0.012572
+Epoch 007/100 | train: 0.011696 | val: 0.009877
+Epoch 008/100 | train: 0.009824 | val: 0.008126
+Epoch 009/100 | train: 0.008710 | val: 0.007318
+Epoch 010/100 | train: 0.007033 | val: 0.006108
+Epoch 011/100 | train: 0.006691 | val: 0.005571
+Epoch 012/100 | train: 0.006018 | val: 0.004512
+Epoch 013/100 | train: 0.005656 | val: 0.004510
+Epoch 014/100 | train: 0.005167 | val: 0.004042
+Epoch 015/100 | train: 0.004575 | val: 0.003728
+Epoch 016/100 | train: 0.004350 | val: 0.003339
+Epoch 017/100 | train: 0.004069 | val: 0.003195
+Epoch 018/100 | train: 0.003737 | val: 0.002815
+Epoch 019/100 | train: 0.003752 | val: 0.002926
+Epoch 020/100 | train: 0.003615 | val: 0.002642
+Epoch 021/100 | train: 0.003312 | val: 0.002387
+Epoch 022/100 | train: 0.003420 | val: 0.002403
+Epoch 023/100 | train: 0.003082 | val: 0.002118
+Epoch 024/100 | train: 0.003059 | val: 0.002142
+Epoch 025/100 | train: 0.002913 | val: 0.002095
+Epoch 026/100 | train: 0.002808 | val: 0.002037
+Epoch 027/100 | train: 0.002676 | val: 0.002024
+Epoch 028/100 | train: 0.002706 | val: 0.001846
+Epoch 029/100 | train: 0.002530 | val: 0.001725
+Epoch 030/100 | train: 0.002518 | val: 0.001760
+Epoch 031/100 | train: 0.002475 | val: 0.001605
+Epoch 032/100 | train: 0.002348 | val: 0.001625
+Epoch 033/100 | train: 0.002318 | val: 0.001608
+Epoch 034/100 | train: 0.002303 | val: 0.001484
+Epoch 035/100 | train: 0.002219 | val: 0.001454
+Epoch 036/100 | train: 0.002199 | val: 0.001534
+Epoch 037/100 | train: 0.002016 | val: 0.001435
+Epoch 038/100 | train: 0.001929 | val: 0.001412
+Epoch 039/100 | train: 0.002063 | val: 0.001369
+Epoch 040/100 | train: 0.002094 | val: 0.001347
+Epoch 041/100 | train: 0.001965 | val: 0.001296
+Epoch 042/100 | train: 0.001786 | val: 0.001257
+Epoch 043/100 | train: 0.001878 | val: 0.001215
+Epoch 044/100 | train: 0.001734 | val: 0.001179
+Epoch 045/100 | train: 0.001698 | val: 0.001218
+Epoch 046/100 | train: 0.001670 | val: 0.001124
+Epoch 047/100 | train: 0.001825 | val: 0.001250
+Epoch 048/100 | train: 0.001730 | val: 0.001105
+Epoch 049/100 | train: 0.001644 | val: 0.001060
+Epoch 050/100 | train: 0.001680 | val: 0.000990
+Epoch 051/100 | train: 0.001520 | val: 0.001032
+Epoch 052/100 | train: 0.001649 | val: 0.001027
+Epoch 053/100 | train: 0.001557 | val: 0.000970
+Epoch 054/100 | train: 0.001513 | val: 0.000946
+Epoch 055/100 | train: 0.001452 | val: 0.000943
+Epoch 056/100 | train: 0.001443 | val: 0.000911
+Epoch 057/100 | train: 0.001416 | val: 0.000874
+Epoch 058/100 | train: 0.001528 | val: 0.000899
+Epoch 059/100 | train: 0.001377 | val: 0.000878
+Epoch 060/100 | train: 0.001371 | val: 0.000868
+Epoch 061/100 | train: 0.001406 | val: 0.000845
+Epoch 062/100 | train: 0.001426 | val: 0.000844
+Epoch 063/100 | train: 0.001379 | val: 0.000826
+Epoch 064/100 | train: 0.001326 | val: 0.000837
+Epoch 065/100 | train: 0.001294 | val: 0.000792
+Epoch 066/100 | train: 0.001342 | val: 0.000750
+Epoch 067/100 | train: 0.001342 | val: 0.000763
+Epoch 068/100 | train: 0.001370 | val: 0.000802
+Epoch 069/100 | train: 0.001219 | val: 0.000721
+Epoch 070/100 | train: 0.001303 | val: 0.000716
+Epoch 071/100 | train: 0.001241 | val: 0.000746
+Epoch 072/100 | train: 0.001239 | val: 0.000801
+Epoch 073/100 | train: 0.001261 | val: 0.000731
+Epoch 074/100 | train: 0.001198 | val: 0.000724
+Epoch 075/100 | train: 0.001221 | val: 0.000724
+Epoch 076/100 | train: 0.001214 | val: 0.000675
+Epoch 077/100 | train: 0.001165 | val: 0.000717
+Epoch 078/100 | train: 0.001163 | val: 0.000694
+Epoch 079/100 | train: 0.001192 | val: 0.000799
+Epoch 080/100 | train: 0.001108 | val: 0.000676
+Epoch 081/100 | train: 0.001141 | val: 0.000657
+Early stopping at epoch 81
+✅ Training completed in 259.11s
+Best validation loss: 0.000750
+VAL -> MSE: 0.000750, MAE: 0.019894, QLIKE: 0.007027, R²: 0.8464
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-08-21 02:26:26
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250821_022626
+Config: config.yaml
+Model type: CNN
+Epochs: 100, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training data: X[3088, 1, 8, 11], y[3088, 1, 8, 11]
+Validation data: X[772, 1, 8, 11], y[772, 1, 8, 11]
+Loss: MSE
+Model parameters: 11,905
+Starting training loop...
+Epoch 001/100 | train: 0.588376 | val: 0.171844
+Epoch 002/100 | train: 0.121066 | val: 0.052193
+Epoch 003/100 | train: 0.053645 | val: 0.028707
+Epoch 004/100 | train: 0.033179 | val: 0.017360
+Epoch 005/100 | train: 0.024710 | val: 0.011925
+Epoch 006/100 | train: 0.019081 | val: 0.008929
+Epoch 007/100 | train: 0.015570 | val: 0.007802
+Epoch 008/100 | train: 0.013278 | val: 0.006580
+Epoch 009/100 | train: 0.011543 | val: 0.006411
+Epoch 010/100 | train: 0.009857 | val: 0.005144
+Epoch 011/100 | train: 0.009200 | val: 0.004705
+Epoch 012/100 | train: 0.008107 | val: 0.003719
+Epoch 013/100 | train: 0.007371 | val: 0.003726
+Epoch 014/100 | train: 0.006872 | val: 0.003400
+Epoch 015/100 | train: 0.006009 | val: 0.002952
+Epoch 016/100 | train: 0.005706 | val: 0.002831
+Epoch 017/100 | train: 0.005263 | val: 0.002480
+Epoch 018/100 | train: 0.004898 | val: 0.002208
+Epoch 019/100 | train: 0.004676 | val: 0.002289
+Epoch 020/100 | train: 0.004422 | val: 0.002114
+Epoch 021/100 | train: 0.004097 | val: 0.001848
+Epoch 022/100 | train: 0.004066 | val: 0.001885
+Epoch 023/100 | train: 0.003755 | val: 0.001635
+Epoch 024/100 | train: 0.003606 | val: 0.001632
+Epoch 025/100 | train: 0.003413 | val: 0.001505
+Epoch 026/100 | train: 0.003231 | val: 0.001388
+Epoch 027/100 | train: 0.003097 | val: 0.001441
+Epoch 028/100 | train: 0.003082 | val: 0.001252
+Epoch 029/100 | train: 0.002797 | val: 0.001178
+Epoch 030/100 | train: 0.002800 | val: 0.001140
+Epoch 031/100 | train: 0.002656 | val: 0.001080
+Epoch 032/100 | train: 0.002560 | val: 0.001045
+Epoch 033/100 | train: 0.002476 | val: 0.000986
+Epoch 034/100 | train: 0.002430 | val: 0.000926
+Epoch 035/100 | train: 0.002301 | val: 0.000890
+Epoch 036/100 | train: 0.002233 | val: 0.000850
+Epoch 037/100 | train: 0.002117 | val: 0.000798
+Epoch 038/100 | train: 0.002021 | val: 0.000780
+Epoch 039/100 | train: 0.002056 | val: 0.000817
+Epoch 040/100 | train: 0.002038 | val: 0.000734
+Epoch 041/100 | train: 0.001954 | val: 0.000755
+Epoch 042/100 | train: 0.001827 | val: 0.000679
+Epoch 043/100 | train: 0.001872 | val: 0.000623
+Epoch 044/100 | train: 0.001718 | val: 0.000617
+Epoch 045/100 | train: 0.001664 | val: 0.000590
+Epoch 046/100 | train: 0.001634 | val: 0.000574
+Epoch 047/100 | train: 0.001723 | val: 0.000617
+Epoch 048/100 | train: 0.001645 | val: 0.000557
+Epoch 049/100 | train: 0.001587 | val: 0.000520
+Epoch 050/100 | train: 0.001563 | val: 0.000526
+Epoch 051/100 | train: 0.001434 | val: 0.000538
+Epoch 052/100 | train: 0.001543 | val: 0.000499
+Epoch 053/100 | train: 0.001426 | val: 0.000464
+Epoch 054/100 | train: 0.001408 | val: 0.000460
+Epoch 055/100 | train: 0.001359 | val: 0.000492
+Epoch 056/100 | train: 0.001320 | val: 0.000444
+Epoch 057/100 | train: 0.001304 | val: 0.000420
+Epoch 058/100 | train: 0.001368 | val: 0.000415
+Epoch 059/100 | train: 0.001253 | val: 0.000408
+Epoch 060/100 | train: 0.001254 | val: 0.000395
+Epoch 061/100 | train: 0.001275 | val: 0.000402
+Epoch 062/100 | train: 0.001280 | val: 0.000403
+Epoch 063/100 | train: 0.001241 | val: 0.000358
+Epoch 064/100 | train: 0.001193 | val: 0.000367
+Epoch 065/100 | train: 0.001179 | val: 0.000342
+Epoch 066/100 | train: 0.001210 | val: 0.000348
+Epoch 067/100 | train: 0.001229 | val: 0.000356
+Epoch 068/100 | train: 0.001218 | val: 0.000374
+Epoch 069/100 | train: 0.001076 | val: 0.000318
+Epoch 070/100 | train: 0.001156 | val: 0.000318
+Epoch 071/100 | train: 0.001110 | val: 0.000329
+Epoch 072/100 | train: 0.001100 | val: 0.000316
+Epoch 073/100 | train: 0.001105 | val: 0.000318
+Epoch 074/100 | train: 0.001061 | val: 0.000345
+Epoch 075/100 | train: 0.001075 | val: 0.000301
+Epoch 076/100 | train: 0.001080 | val: 0.000294
+Epoch 077/100 | train: 0.001046 | val: 0.000308
+Epoch 078/100 | train: 0.001044 | val: 0.000297
+Epoch 079/100 | train: 0.001080 | val: 0.000301
+Epoch 080/100 | train: 0.001009 | val: 0.000276
+Epoch 081/100 | train: 0.001029 | val: 0.000282
+Epoch 082/100 | train: 0.001014 | val: 0.000261
+Epoch 083/100 | train: 0.001011 | val: 0.000309
+Epoch 084/100 | train: 0.001038 | val: 0.000274
+Early stopping at epoch 84
+✅ Training completed in 151.47s
+Best validation loss: 0.000318
+VAL -> MSE: 0.000317, MAE: 0.013244, QLIKE: 0.003086, R²: 0.9352
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-08-21 01:14:58
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250821_011458
+Config: config.yaml
+Model type: HAR | Method: Analytical (OLS)
+HAR (OLS): LR/epochs/batch size are not used; config values will be ignored.
+Device: cpu
+Loading pre-split data...
+Training DF rows: X271744, y271744
+Validation DF rows: X67936, y67936
+HAR model initialized: Analytical (OLS)
+Loss: MSE
+HAR Analytical (OLS) | VAL -> MSE: 0.002448, MAE: 0.041566, QLIKE: 0.021921, R²: 0.5001
+Retraining HAR on combined train+validation data for final model...
+Final HAR model trained on 339680 combined samples
+✅ HAR Analytical (OLS) training completed in 420.90s
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-08-20 22:21:40
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250820_222140
+Config: config.yaml
+Model type: HAR | Method: Analytical (OLS)
+HAR (OLS): LR/epochs/batch size are not used; config values will be ignored.
+Device: cpu
+Loading pre-split data...
+Training DF rows: X271744, y271744
+Validation DF rows: X67936, y67936
+HAR model initialized: Analytical (OLS)
+Loss: MSE
+HAR Analytical (OLS) | VAL -> MSE: 0.002448, MAE: 0.041566, QLIKE: 0.021921, R²: 0.5001
+✅ HAR Analytical (OLS) training completed in 394.66s
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-08-18 23:24:51
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250818_232451
+Config: config.yaml
+Model type: HAR | Method: Analytical (OLS)
+HAR (OLS): LR/epochs/batch size are not used; config values will be ignored.
+Device: cpu
+Loading pre-split data...
+Training DF rows: X271744, y271744
+Validation DF rows: X67936, y67936
+HAR model initialized: Analytical (OLS)
+Loss: MSE
+HAR Analytical (OLS) | VAL -> MSE: 0.000149, MAE: 0.008160, QLIKE: 0.001213, R²: 0.9695
+✅ HAR Analytical (OLS) training completed in 66.92s
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-08-18 23:00:45
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250818_230121
+Config: config.yaml
+Model type: HAR | Method: Analytical (OLS)
+HAR (OLS): LR/epochs/batch size are not used; config values will be ignored.
+Device: cpu
+Loading pre-split data...
+Training DF rows: X271744, y271744
+Validation DF rows: X67936, y67936
+HAR model initialized: Analytical (OLS)
+Loss: MSE
+HAR Analytical (OLS) | VAL -> MSE: 0.000149, MAE: 0.008160, QLIKE: 0.001213, R²: 0.9695
+✅ HAR Analytical (OLS) training completed in 1318.72s
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-08-18 22:41:31
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250818_224131
+Config: config.yaml
+Model type: CNN2
+Epochs: 3000, Batch size: 32, LR: 0.01
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training data: X[3088, 1, 8, 11], y[3088, 1, 8, 11]
+Validation data: X[772, 1, 8, 11], y[772, 1, 8, 11]
+Loss: MSE
+Model parameters: 11,905
+Starting training loop...
+Epoch 001/3000 | train: 0.024714 | val: 0.001602
+Epoch 002/3000 | train: 0.002340 | val: 0.001030
+Epoch 003/3000 | train: 0.001636 | val: 0.000898
+Epoch 004/3000 | train: 0.001397 | val: 0.000597
+Epoch 005/3000 | train: 0.001436 | val: 0.000581
+Epoch 006/3000 | train: 0.001251 | val: 0.000630
+Epoch 007/3000 | train: 0.001262 | val: 0.000673
+Epoch 008/3000 | train: 0.001083 | val: 0.000456
+Epoch 009/3000 | train: 0.001126 | val: 0.000676
+Epoch 010/3000 | train: 0.001043 | val: 0.000423
+Epoch 011/3000 | train: 0.001037 | val: 0.000476
+Epoch 012/3000 | train: 0.001007 | val: 0.000489
+Epoch 013/3000 | train: 0.001028 | val: 0.000408
+Epoch 014/3000 | train: 0.000933 | val: 0.000496
+Epoch 015/3000 | train: 0.000882 | val: 0.000561
+Epoch 016/3000 | train: 0.000916 | val: 0.000542
+Epoch 017/3000 | train: 0.000895 | val: 0.000445
+Epoch 018/3000 | train: 0.000918 | val: 0.000334
+Epoch 019/3000 | train: 0.001132 | val: 0.000458
+Epoch 020/3000 | train: 0.001036 | val: 0.000373
+Epoch 021/3000 | train: 0.001056 | val: 0.000665
+Epoch 022/3000 | train: 0.001103 | val: 0.000630
+Epoch 023/3000 | train: 0.000933 | val: 0.000352
+Epoch 024/3000 | train: 0.000935 | val: 0.000382
+Epoch 025/3000 | train: 0.000891 | val: 0.000295
+Epoch 026/3000 | train: 0.000850 | val: 0.000308
+Epoch 027/3000 | train: 0.000834 | val: 0.000374
+Epoch 028/3000 | train: 0.000932 | val: 0.000446
+Epoch 029/3000 | train: 0.000853 | val: 0.000316
+Epoch 030/3000 | train: 0.000839 | val: 0.000364
+Epoch 031/3000 | train: 0.000796 | val: 0.000295
+Epoch 032/3000 | train: 0.000780 | val: 0.000283
+Epoch 033/3000 | train: 0.000766 | val: 0.000332
+Early stopping at epoch 33
+✅ Training completed in 47.74s
+Best validation loss: 0.000334
+VAL -> MSE: 0.000336, MAE: 0.012868, QLIKE: 0.002871, R²: 0.9312
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-08-18 22:35:25
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250818_223525
+Config: config.yaml
+Model type: HAR | Method: Numerical (Adam)
+HAR (Numerical): Epochs: 3000, LR: 0.01
+Device: cpu
+Loading pre-split data...
+Training DF rows: X271744, y271744
+Validation DF rows: X67936, y67936
+HAR model initialized: Numerical (Adam)
+Loss: MSE
+HAR Numerical (Adam) | VAL -> MSE: 0.000159, MAE: 0.008461, QLIKE: 0.001291, R²: 0.9675
+✅ HAR Numerical (Adam) training completed in 193.44s
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-08-18 22:30:09
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250818_223009
+Config: config.yaml
+Model type: HAR | Method: Numerical (Adam)
+HAR (Numerical): Epochs: 100, LR: 0.0001
+Device: cpu
+Loading pre-split data...
+Training DF rows: X271744, y271744
+Validation DF rows: X67936, y67936
+HAR model initialized: Numerical (Adam)
+Loss: MSE
+HAR Numerical (Adam) | VAL -> MSE: 0.247699, MAE: 0.401848, QLIKE: 14154495.000000, R²: -49.5696
+✅ HAR Numerical (Adam) training completed in 13.42s
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-08-18 22:25:40
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250818_222540
+Config: config.yaml
+Model type: HAR | Method: Analytical (OLS)
+HAR (OLS): LR/epochs/batch size are not used; config values will be ignored.
+Device: cpu
+Loading pre-split data...
+Training DF rows: X271744, y271744
+Validation DF rows: X67936, y67936
+HAR model initialized: Analytical (OLS)
+Loss: MSE
+HAR Analytical (OLS) | VAL -> MSE: 0.000149, MAE: 0.008160, QLIKE: 0.001213, R²: 0.9695
+✅ HAR Analytical (OLS) training completed in 2.63s
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-08-18 22:07:42
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250818_220742
+Config: config.yaml
+Model type: CNN
+Epochs: 100, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training data: X[3088, 1, 8, 11], y[3088, 1, 8, 11]
+Validation data: X[772, 1, 8, 11], y[772, 1, 8, 11]
+Loss: MSE
+Model parameters: 11,905
+Starting training loop...
+Epoch 001/100 | train: 0.588376 | val: 0.171844
+Epoch 002/100 | train: 0.121066 | val: 0.052193
+Epoch 003/100 | train: 0.053645 | val: 0.028707
+Epoch 004/100 | train: 0.033179 | val: 0.017360
+Epoch 005/100 | train: 0.024710 | val: 0.011925
+Epoch 006/100 | train: 0.019081 | val: 0.008929
+Epoch 007/100 | train: 0.015570 | val: 0.007802
+Epoch 008/100 | train: 0.013278 | val: 0.006580
+Epoch 009/100 | train: 0.011543 | val: 0.006411
+Epoch 010/100 | train: 0.009857 | val: 0.005144
+Epoch 011/100 | train: 0.009200 | val: 0.004705
+Epoch 012/100 | train: 0.008107 | val: 0.003719
+Epoch 013/100 | train: 0.007371 | val: 0.003726
+Epoch 014/100 | train: 0.006872 | val: 0.003400
+Epoch 015/100 | train: 0.006009 | val: 0.002952
+Epoch 016/100 | train: 0.005706 | val: 0.002831
+Epoch 017/100 | train: 0.005263 | val: 0.002480
+Epoch 018/100 | train: 0.004898 | val: 0.002208
+Epoch 019/100 | train: 0.004676 | val: 0.002289
+Epoch 020/100 | train: 0.004422 | val: 0.002114
+Epoch 021/100 | train: 0.004097 | val: 0.001848
+Epoch 022/100 | train: 0.004066 | val: 0.001885
+Epoch 023/100 | train: 0.003755 | val: 0.001635
+Epoch 024/100 | train: 0.003606 | val: 0.001632
+Epoch 025/100 | train: 0.003413 | val: 0.001505
+Epoch 026/100 | train: 0.003231 | val: 0.001388
+Epoch 027/100 | train: 0.003097 | val: 0.001441
+Epoch 028/100 | train: 0.003082 | val: 0.001252
+Epoch 029/100 | train: 0.002797 | val: 0.001178
+Epoch 030/100 | train: 0.002800 | val: 0.001140
+Epoch 031/100 | train: 0.002656 | val: 0.001080
+Epoch 032/100 | train: 0.002560 | val: 0.001045
+Epoch 033/100 | train: 0.002476 | val: 0.000986
+Epoch 034/100 | train: 0.002430 | val: 0.000926
+Epoch 035/100 | train: 0.002301 | val: 0.000890
+Epoch 036/100 | train: 0.002233 | val: 0.000850
+Epoch 037/100 | train: 0.002117 | val: 0.000798
+Epoch 038/100 | train: 0.002021 | val: 0.000780
+Epoch 039/100 | train: 0.002056 | val: 0.000817
+Epoch 040/100 | train: 0.002038 | val: 0.000734
+Epoch 041/100 | train: 0.001954 | val: 0.000755
+Epoch 042/100 | train: 0.001827 | val: 0.000679
+Epoch 043/100 | train: 0.001872 | val: 0.000623
+Epoch 044/100 | train: 0.001718 | val: 0.000617
+Epoch 045/100 | train: 0.001664 | val: 0.000590
+Epoch 046/100 | train: 0.001634 | val: 0.000574
+Epoch 047/100 | train: 0.001723 | val: 0.000617
+Epoch 048/100 | train: 0.001645 | val: 0.000557
+Epoch 049/100 | train: 0.001587 | val: 0.000520
+Epoch 050/100 | train: 0.001563 | val: 0.000526
+Epoch 051/100 | train: 0.001434 | val: 0.000538
+Epoch 052/100 | train: 0.001543 | val: 0.000499
+Epoch 053/100 | train: 0.001426 | val: 0.000464
+Epoch 054/100 | train: 0.001408 | val: 0.000460
+Epoch 055/100 | train: 0.001359 | val: 0.000492
+Epoch 056/100 | train: 0.001320 | val: 0.000444
+Epoch 057/100 | train: 0.001304 | val: 0.000420
+Epoch 058/100 | train: 0.001368 | val: 0.000415
+Epoch 059/100 | train: 0.001253 | val: 0.000408
+Epoch 060/100 | train: 0.001254 | val: 0.000395
+Epoch 061/100 | train: 0.001275 | val: 0.000402
+Epoch 062/100 | train: 0.001280 | val: 0.000403
+Epoch 063/100 | train: 0.001241 | val: 0.000358
+Epoch 064/100 | train: 0.001193 | val: 0.000367
+Epoch 065/100 | train: 0.001179 | val: 0.000342
+Epoch 066/100 | train: 0.001210 | val: 0.000348
+Epoch 067/100 | train: 0.001229 | val: 0.000356
+Epoch 068/100 | train: 0.001218 | val: 0.000374
+Epoch 069/100 | train: 0.001076 | val: 0.000318
+Epoch 070/100 | train: 0.001156 | val: 0.000318
+Epoch 071/100 | train: 0.001110 | val: 0.000329
+Epoch 072/100 | train: 0.001100 | val: 0.000316
+Epoch 073/100 | train: 0.001105 | val: 0.000318
+Epoch 074/100 | train: 0.001061 | val: 0.000345
+Epoch 075/100 | train: 0.001075 | val: 0.000301
+Epoch 076/100 | train: 0.001080 | val: 0.000294
+Epoch 077/100 | train: 0.001046 | val: 0.000308
+Epoch 078/100 | train: 0.001044 | val: 0.000297
+Epoch 079/100 | train: 0.001080 | val: 0.000301
+Epoch 080/100 | train: 0.001009 | val: 0.000276
+Epoch 081/100 | train: 0.001029 | val: 0.000282
+Epoch 082/100 | train: 0.001014 | val: 0.000261
+Epoch 083/100 | train: 0.001011 | val: 0.000309
+Epoch 084/100 | train: 0.001038 | val: 0.000274
+Early stopping at epoch 84
+✅ Training completed in 117.28s
+Best validation loss: 0.000318
+VAL -> MSE: 0.000317, MAE: 0.013244, QLIKE: 0.003086, R²: 0.9352
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-08-17 21:42:35
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250817_214235
+Config: config.yaml
+Model type: HAR | Method: Analytical (OLS)
+HAR (OLS): LR/epochs/batch size are not used; config values will be ignored.
+Device: cpu
+Loading pre-split data...
+Training DF rows: X24704, y24704
+Validation DF rows: X6176, y6176
+HAR model initialized: Analytical (OLS)
+Loss: MSE
+HAR Analytical (OLS) | VAL -> MSE: 0.000106, MAE: 0.007089, QLIKE: 0.000898, R²: 0.9710
+✅ HAR Analytical (OLS) training completed in 0.90s
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-08-17 21:35:00
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250817_213500
+Config: config.yaml
+Model type: HAR | Method: Analytical (OLS)
+HAR (OLS): LR/epochs/batch size are not used; config values will be ignored.
+Device: cpu
+Loading pre-split data...
+Training DF rows: X24704, y24704
+Validation DF rows: X6176, y6176
+HAR model initialized: Analytical (OLS)
+Loss: MSE
+HAR Analytical (OLS) | VAL -> MSE: 0.000106, MAE: 0.007089, QLIKE: 0.000898, R²: 0.9710
+✅ HAR Analytical (OLS) training completed in 0.96s
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-08-17 21:03:03
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250817_210303
+Config: config.yaml
+Model type: HAR | Method: Analytical (OLS)
+HAR (OLS): LR/epochs/batch size are not used; config values will be ignored.
+Device: cpu
+Loading pre-split data...
+Training DF rows: X24704, y24704
+Validation DF rows: X6176, y6176
+HAR model initialized: Analytical (OLS)
+Loss: MSE
+HAR Analytical (OLS) | VAL -> MSE: 0.000106, MAE: 0.007089, QLIKE: 0.000898, R²: 0.9710
+✅ HAR Analytical (OLS) training completed in 0.67s
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-08-17 20:40:15
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250817_204015
+Config: config.yaml
+Model type: HAR | Method: Analytical (OLS)
+HAR (OLS): LR/epochs/batch size are not used; config values will be ignored.
+Device: cpu
+Loading pre-split data...
+Training DF rows: X24704, y24704
+Validation DF rows: X6176, y6176
+HAR model initialized: Analytical (OLS)
+Loss: MSE
+HAR Analytical (OLS) | VAL -> MSE: 0.000106, MAE: 0.007089, QLIKE: 0.000898, R²: 0.9710
+✅ HAR Analytical (OLS) training completed in 0.94s
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-08-17 18:34:25
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250817_183425
+Config: config.yaml
+Model type: HAR | Method: Numerical (Adam)
+HAR (Numerical): Epochs: 3000, LR: 0.01
+Device: cpu
+Loading pre-split data...
+Training DF rows: X24704, y24704
+Validation DF rows: X6176, y6176
+HAR model initialized: Numerical (Adam)
+Loss: MSE
+HAR Numerical (Adam) | VAL -> MSE: 0.000112, MAE: 0.007334, QLIKE: 0.000955, R²: 0.9696
+✅ HAR Numerical (Adam) training completed in 23.17s
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-08-17 17:54:04
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250817_175404
+Config: config.yaml
+Model type: HAR | Method: Analytical (OLS)
+HAR (OLS): LR/epochs/batch size are not used; config values will be ignored.
+Device: cpu
+Loading pre-split data...
+Training DF rows: X24704, y24704
+Validation DF rows: X6176, y6176
+HAR model initialized: Analytical (OLS)
+Loss: MSE
+HAR Analytical (OLS) | VAL -> MSE: 0.000106, MAE: 0.007089, QLIKE: 0.000898, R²: 0.9710
+✅ HAR Analytical (OLS) training completed in 0.92s
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-08-17 17:41:04
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250817_174104
+Config: config.yaml
+Model type: HAR | Method: Analytical (OLS)
+Epochs: 100, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training DF rows: X24704, y24704
+Validation DF rows: X6176, y6176
+HAR model initialized: Analytical (OLS)
+Loss: MSE
+HAR Analytical (OLS) | VAL -> MSE: 0.000106, MAE: 0.007089, QLIKE: 0.000898, R²: 0.9710
+✅ HAR Analytical (OLS) training completed in 0.69s
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-08-17 17:36:37
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250817_173637
+Config: config.yaml
+Model type: HAR | Method: Numerical (Adam)
+Epochs: 100, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training DF rows: X24704, y24704
+Validation DF rows: X6176, y6176
+HAR model initialized: Numerical (Adam)
+Loss: MSE
+HAR Numerical (Adam) | VAL -> MSE: 0.148662, MAE: 0.267856, QLIKE: 5034613.000000, R²: -39.4490
+✅ HAR Numerical (Adam) training completed in 6.10s
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-08-17 14:39:58
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250817_143958
+Config: config.yaml
+Model type: HAR
+Epochs: 100, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training DF rows: X24704, y24704
+Validation DF rows: X6176, y6176
+HAR model initialized (use_ols=False)
+Loss: MSE
+VAL -> MSE: 0.148662, MAE: 0.267856, QLIKE: 5034613.000000, R²: -39.4490
+✅ HAR training completed in 5.28s
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-08-17 14:39:28
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250817_143928
+Config: config.yaml
+Model type: HAR
+Epochs: 100, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training DF rows: X24704, y24704
+Validation DF rows: X6176, y6176
+HAR model initialized (use_ols=True)
+Loss: MSE
+VAL -> MSE: 0.000106, MAE: 0.007089, QLIKE: 0.000898, R²: 0.9710
+✅ HAR training completed in 1.00s
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-08-17 14:16:48
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250817_141648
+Config: config.yaml
+Model type: HAR
+Epochs: 100, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training DF rows: X24704, y24704
+Validation DF rows: X6176, y6176
+HAR model initialized (use_ols=False)
+Loss: MSE
+VAL -> MSE: 0.148662, MAE: 0.267856, QLIKE: 5034613.000000, R²: -39.4490
+✅ HAR training completed in 5.46s
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-08-16 22:34:43
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250816_223443
+Config: config.yaml
+Model type: HAR
+Epochs: 100, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training DF rows: X24704, y24704
+Validation DF rows: X6176, y6176
+HAR model initialized (use_ols=False)
+Loss: MSE
+VAL -> MSE: 0.148662, MAE: 0.267856, QLIKE: 5034613.000000, R²: -39.4490
+✅ HAR training completed in 4.92s
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-08-16 22:29:48
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250816_222948
+Config: config.yaml
+Model type: HAR
+Epochs: 100, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training DF rows: X24704, y24704
+Validation DF rows: X6176, y6176
+HAR model initialized (use_ols=False)
+Loss: MSE
+VAL -> MSE: 0.148662, MAE: 0.267856, QLIKE: 5034613.000000, R²: -39.4490
+✅ HAR training completed in 6.13s
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-08-16 22:18:09
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250816_221809
+Config: config.yaml
+Model type: HAR
+Epochs: 100, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training DF rows: X24704, y24704
+Validation DF rows: X6176, y6176
+HAR model initialized (use_ols=True)
+Loss: MSE
+VAL -> MSE: 0.000106, MAE: 0.007089, QLIKE: 0.000898, R²: 0.9710
+✅ HAR training completed in 0.81s
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-08-16 18:58:50
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250816_185850
+Config: config.yaml
+Model type: CNN2
+Epochs: 100, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training data: X[3088, 1, 8, 11], y[3088, 1, 8, 11]
+Validation data: X[772, 1, 8, 11], y[772, 1, 8, 11]
+Loss: MSE
+Model parameters: 11,905
+Starting training loop...
+Epoch 001/100 | train: 0.576601 | val: 0.234147
+Epoch 002/100 | train: 0.147753 | val: 0.075306
+Epoch 003/100 | train: 0.053100 | val: 0.037833
+Epoch 004/100 | train: 0.028909 | val: 0.024128
+Epoch 005/100 | train: 0.020333 | val: 0.017227
+Epoch 006/100 | train: 0.015335 | val: 0.012572
+Epoch 007/100 | train: 0.011696 | val: 0.009877
+Epoch 008/100 | train: 0.009824 | val: 0.008126
+Epoch 009/100 | train: 0.008710 | val: 0.007318
+Epoch 010/100 | train: 0.007033 | val: 0.006108
+Epoch 011/100 | train: 0.006691 | val: 0.005571
+Epoch 012/100 | train: 0.006018 | val: 0.004512
+Epoch 013/100 | train: 0.005656 | val: 0.004510
+Epoch 014/100 | train: 0.005167 | val: 0.004042
+Epoch 015/100 | train: 0.004575 | val: 0.003728
+Epoch 016/100 | train: 0.004350 | val: 0.003339
+Epoch 017/100 | train: 0.004069 | val: 0.003195
+Epoch 018/100 | train: 0.003737 | val: 0.002815
+Epoch 019/100 | train: 0.003752 | val: 0.002926
+Epoch 020/100 | train: 0.003615 | val: 0.002642
+Epoch 021/100 | train: 0.003312 | val: 0.002387
+Epoch 022/100 | train: 0.003420 | val: 0.002403
+Epoch 023/100 | train: 0.003082 | val: 0.002118
+Epoch 024/100 | train: 0.003059 | val: 0.002142
+Epoch 025/100 | train: 0.002913 | val: 0.002095
+Epoch 026/100 | train: 0.002808 | val: 0.002037
+Epoch 027/100 | train: 0.002676 | val: 0.002024
+Epoch 028/100 | train: 0.002706 | val: 0.001846
+Epoch 029/100 | train: 0.002530 | val: 0.001725
+Epoch 030/100 | train: 0.002518 | val: 0.001760
+Epoch 031/100 | train: 0.002475 | val: 0.001605
+Epoch 032/100 | train: 0.002348 | val: 0.001625
+Epoch 033/100 | train: 0.002318 | val: 0.001608
+Epoch 034/100 | train: 0.002303 | val: 0.001484
+Epoch 035/100 | train: 0.002219 | val: 0.001454
+Epoch 036/100 | train: 0.002199 | val: 0.001534
+Epoch 037/100 | train: 0.002016 | val: 0.001435
+Epoch 038/100 | train: 0.001929 | val: 0.001412
+Epoch 039/100 | train: 0.002063 | val: 0.001369
+Epoch 040/100 | train: 0.002094 | val: 0.001347
+Epoch 041/100 | train: 0.001965 | val: 0.001296
+Epoch 042/100 | train: 0.001786 | val: 0.001257
+Epoch 043/100 | train: 0.001878 | val: 0.001215
+Epoch 044/100 | train: 0.001734 | val: 0.001179
+Epoch 045/100 | train: 0.001698 | val: 0.001218
+Epoch 046/100 | train: 0.001670 | val: 0.001124
+Epoch 047/100 | train: 0.001825 | val: 0.001250
+Epoch 048/100 | train: 0.001730 | val: 0.001105
+Epoch 049/100 | train: 0.001644 | val: 0.001060
+Epoch 050/100 | train: 0.001680 | val: 0.000990
+Epoch 051/100 | train: 0.001520 | val: 0.001032
+Epoch 052/100 | train: 0.001649 | val: 0.001027
+Epoch 053/100 | train: 0.001557 | val: 0.000970
+Epoch 054/100 | train: 0.001513 | val: 0.000946
+Epoch 055/100 | train: 0.001452 | val: 0.000943
+Epoch 056/100 | train: 0.001443 | val: 0.000911
+Epoch 057/100 | train: 0.001416 | val: 0.000874
+Epoch 058/100 | train: 0.001528 | val: 0.000899
+Epoch 059/100 | train: 0.001377 | val: 0.000878
+Epoch 060/100 | train: 0.001371 | val: 0.000868
+Epoch 061/100 | train: 0.001406 | val: 0.000845
+Epoch 062/100 | train: 0.001426 | val: 0.000844
+Epoch 063/100 | train: 0.001379 | val: 0.000826
+Epoch 064/100 | train: 0.001326 | val: 0.000837
+Epoch 065/100 | train: 0.001294 | val: 0.000792
+Epoch 066/100 | train: 0.001342 | val: 0.000750
+Epoch 067/100 | train: 0.001342 | val: 0.000763
+Epoch 068/100 | train: 0.001370 | val: 0.000802
+Epoch 069/100 | train: 0.001219 | val: 0.000721
+Epoch 070/100 | train: 0.001303 | val: 0.000716
+Epoch 071/100 | train: 0.001241 | val: 0.000746
+Epoch 072/100 | train: 0.001239 | val: 0.000801
+Epoch 073/100 | train: 0.001261 | val: 0.000731
+Epoch 074/100 | train: 0.001198 | val: 0.000724
+Epoch 075/100 | train: 0.001221 | val: 0.000724
+Epoch 076/100 | train: 0.001214 | val: 0.000675
+Epoch 077/100 | train: 0.001165 | val: 0.000717
+Epoch 078/100 | train: 0.001163 | val: 0.000694
+Epoch 079/100 | train: 0.001192 | val: 0.000799
+Epoch 080/100 | train: 0.001108 | val: 0.000676
+Epoch 081/100 | train: 0.001141 | val: 0.000657
+Early stopping at epoch 81
+✅ Training completed in 110.31s
+Best validation loss: 0.000750
+VAL -> MSE: 0.000750, MAE: 0.019894, QLIKE: 0.007027, R²: 0.8464
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-08-16 18:38:12
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250816_183812
+Config: config.yaml
+Model type: CNN
+Epochs: 100, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training data: X[3088, 1, 8, 11], y[3088, 1, 8, 11]
+Validation data: X[772, 1, 8, 11], y[772, 1, 8, 11]
+Loss: MSE
+Model parameters: 11,905
+Starting training loop...
+Epoch 001/100 | train: 0.588376 | val: 0.171844
+Epoch 002/100 | train: 0.121066 | val: 0.052193
+Epoch 003/100 | train: 0.053645 | val: 0.028707
+Epoch 004/100 | train: 0.033179 | val: 0.017360
+Epoch 005/100 | train: 0.024710 | val: 0.011925
+Epoch 006/100 | train: 0.019081 | val: 0.008929
+Epoch 007/100 | train: 0.015570 | val: 0.007802
+Epoch 008/100 | train: 0.013278 | val: 0.006580
+Epoch 009/100 | train: 0.011543 | val: 0.006411
+Epoch 010/100 | train: 0.009857 | val: 0.005144
+Epoch 011/100 | train: 0.009200 | val: 0.004705
+Epoch 012/100 | train: 0.008107 | val: 0.003719
+Epoch 013/100 | train: 0.007371 | val: 0.003726
+Epoch 014/100 | train: 0.006872 | val: 0.003400
+Epoch 015/100 | train: 0.006009 | val: 0.002952
+Epoch 016/100 | train: 0.005706 | val: 0.002831
+Epoch 017/100 | train: 0.005263 | val: 0.002480
+Epoch 018/100 | train: 0.004898 | val: 0.002208
+Epoch 019/100 | train: 0.004676 | val: 0.002289
+Epoch 020/100 | train: 0.004422 | val: 0.002114
+Epoch 021/100 | train: 0.004097 | val: 0.001848
+Epoch 022/100 | train: 0.004066 | val: 0.001885
+Epoch 023/100 | train: 0.003755 | val: 0.001635
+Epoch 024/100 | train: 0.003606 | val: 0.001632
+Epoch 025/100 | train: 0.003413 | val: 0.001505
+Epoch 026/100 | train: 0.003231 | val: 0.001388
+Epoch 027/100 | train: 0.003097 | val: 0.001441
+Epoch 028/100 | train: 0.003082 | val: 0.001252
+Epoch 029/100 | train: 0.002797 | val: 0.001178
+Epoch 030/100 | train: 0.002800 | val: 0.001140
+Epoch 031/100 | train: 0.002656 | val: 0.001080
+Epoch 032/100 | train: 0.002560 | val: 0.001045
+Epoch 033/100 | train: 0.002476 | val: 0.000986
+Epoch 034/100 | train: 0.002430 | val: 0.000926
+Epoch 035/100 | train: 0.002301 | val: 0.000890
+Epoch 036/100 | train: 0.002233 | val: 0.000850
+Epoch 037/100 | train: 0.002117 | val: 0.000798
+Epoch 038/100 | train: 0.002021 | val: 0.000780
+Epoch 039/100 | train: 0.002056 | val: 0.000817
+Epoch 040/100 | train: 0.002038 | val: 0.000734
+Epoch 041/100 | train: 0.001954 | val: 0.000755
+Epoch 042/100 | train: 0.001827 | val: 0.000679
+Epoch 043/100 | train: 0.001872 | val: 0.000623
+Epoch 044/100 | train: 0.001718 | val: 0.000617
+Epoch 045/100 | train: 0.001664 | val: 0.000590
+Epoch 046/100 | train: 0.001634 | val: 0.000574
+Epoch 047/100 | train: 0.001723 | val: 0.000617
+Epoch 048/100 | train: 0.001645 | val: 0.000557
+Epoch 049/100 | train: 0.001587 | val: 0.000520
+Epoch 050/100 | train: 0.001563 | val: 0.000526
+Epoch 051/100 | train: 0.001434 | val: 0.000538
+Epoch 052/100 | train: 0.001543 | val: 0.000499
+Epoch 053/100 | train: 0.001426 | val: 0.000464
+Epoch 054/100 | train: 0.001408 | val: 0.000460
+Epoch 055/100 | train: 0.001359 | val: 0.000492
+Epoch 056/100 | train: 0.001320 | val: 0.000444
+Epoch 057/100 | train: 0.001304 | val: 0.000420
+Epoch 058/100 | train: 0.001368 | val: 0.000415
+Epoch 059/100 | train: 0.001253 | val: 0.000408
+Epoch 060/100 | train: 0.001254 | val: 0.000395
+Epoch 061/100 | train: 0.001275 | val: 0.000402
+Epoch 062/100 | train: 0.001280 | val: 0.000403
+Epoch 063/100 | train: 0.001241 | val: 0.000358
+Epoch 064/100 | train: 0.001193 | val: 0.000367
+Epoch 065/100 | train: 0.001179 | val: 0.000342
+Epoch 066/100 | train: 0.001210 | val: 0.000348
+Epoch 067/100 | train: 0.001229 | val: 0.000356
+Epoch 068/100 | train: 0.001218 | val: 0.000374
+Epoch 069/100 | train: 0.001076 | val: 0.000318
+Epoch 070/100 | train: 0.001156 | val: 0.000318
+Epoch 071/100 | train: 0.001110 | val: 0.000329
+Epoch 072/100 | train: 0.001100 | val: 0.000316
+Epoch 073/100 | train: 0.001105 | val: 0.000318
+Epoch 074/100 | train: 0.001061 | val: 0.000345
+Epoch 075/100 | train: 0.001075 | val: 0.000301
+Epoch 076/100 | train: 0.001080 | val: 0.000294
+Epoch 077/100 | train: 0.001046 | val: 0.000308
+Epoch 078/100 | train: 0.001044 | val: 0.000297
+Epoch 079/100 | train: 0.001080 | val: 0.000301
+Epoch 080/100 | train: 0.001009 | val: 0.000276
+Epoch 081/100 | train: 0.001029 | val: 0.000282
+Epoch 082/100 | train: 0.001014 | val: 0.000261
+Epoch 083/100 | train: 0.001011 | val: 0.000309
+Epoch 084/100 | train: 0.001038 | val: 0.000274
+Early stopping at epoch 84
+✅ Training completed in 117.61s
+Best validation loss: 0.000318
+VAL -> MSE: 0.000317, MAE: 0.013244, QLIKE: 0.003086, R²: 0.9352
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-08-16 18:35:41
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250816_183541
+Config: config.yaml
+Model type: HAR
+Epochs: 100, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training DF rows: X24704, y24704
+Validation DF rows: X6176, y6176
+HAR model initialized (use_ols=True)
+Loss: MSE
+VAL -> MSE: 0.000000, MAE: 0.000000, QLIKE: 0.000000, R²: 1.0000
+✅ HAR training completed in 0.62s
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-08-16 18:32:34
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250816_183234
+Config: config.yaml
+Model type: HAR
+Epochs: 100, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training DF rows: X24704, y24704
+Validation DF rows: X6176, y6176
+HAR model initialized (use_ols=False)
+Loss: MSE
+VAL -> MSE: 0.148613, MAE: 0.267683, QLIKE: 5034613.000000, R²: -39.4356
+✅ HAR training completed in 3.81s
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-08-16 18:31:58
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250816_183158
+Config: config.yaml
+Model type: HAR
+Epochs: 100, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training DF rows: X24704, y24704
+Validation DF rows: X6176, y6176
+HAR model initialized (use_ols=False)
+Loss: MSE
+VAL -> MSE: 0.148613, MAE: 0.267683, QLIKE: 5034613.000000, R²: -39.4356
+✅ HAR training completed in 3.78s
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-07-18 12:27:06
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250718_122706
+Config: config.yaml
+Model type: CNN
+Epochs: 100, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training data: X[3088, 1, 8, 11], y[3088, 1, 8, 11]
+Validation data: X[772, 1, 8, 11], y[772, 1, 8, 11]
+Using MSE (L2) loss
+Model parameters: 11,905
+Starting training loop...
+Epoch   1/100 | Train: 5.151613 | Val: 1.136162 | LR: 1.00e-04 | 1.68s
+Epoch   2/100 | Train: 1.110992 | Val: 0.376412 | LR: 1.00e-04 | 1.39s
+Epoch   3/100 | Train: 0.559657 | Val: 0.187070 | LR: 1.00e-04 | 1.25s
+Epoch   4/100 | Train: 0.352153 | Val: 0.126159 | LR: 1.00e-04 | 1.21s
+Epoch   5/100 | Train: 0.239102 | Val: 0.091535 | LR: 1.00e-04 | 1.20s
+Epoch   6/100 | Train: 0.176820 | Val: 0.057542 | LR: 1.00e-04 | 1.14s
+Epoch   7/100 | Train: 0.138055 | Val: 0.047086 | LR: 1.00e-04 | 1.30s
+Epoch   8/100 | Train: 0.115324 | Val: 0.037467 | LR: 1.00e-04 | 1.20s
+Epoch   9/100 | Train: 0.095557 | Val: 0.034455 | LR: 1.00e-04 | 1.16s
+Epoch  10/100 | Train: 0.081628 | Val: 0.026218 | LR: 1.00e-04 | 1.18s
+Epoch  11/100 | Train: 0.067983 | Val: 0.029538 | LR: 1.00e-04 | 1.34s
+Epoch  12/100 | Train: 0.062669 | Val: 0.020057 | LR: 1.00e-04 | 1.19s
+Epoch  13/100 | Train: 0.054720 | Val: 0.017497 | LR: 1.00e-04 | 1.17s
+Epoch  14/100 | Train: 0.048913 | Val: 0.016765 | LR: 1.00e-04 | 1.49s
+Epoch  15/100 | Train: 0.042697 | Val: 0.013585 | LR: 1.00e-04 | 1.50s
+Epoch  16/100 | Train: 0.039152 | Val: 0.013621 | LR: 1.00e-04 | 1.43s
+Epoch  17/100 | Train: 0.035645 | Val: 0.011383 | LR: 1.00e-04 | 1.35s
+Epoch  18/100 | Train: 0.033107 | Val: 0.011641 | LR: 1.00e-04 | 2.12s
+Epoch  19/100 | Train: 0.030790 | Val: 0.010171 | LR: 1.00e-04 | 1.65s
+Epoch  20/100 | Train: 0.028931 | Val: 0.009877 | LR: 1.00e-04 | 1.50s
+Epoch  21/100 | Train: 0.025164 | Val: 0.009498 | LR: 1.00e-04 | 1.43s
+Epoch  22/100 | Train: 0.024856 | Val: 0.009300 | LR: 1.00e-04 | 1.54s
+Epoch  23/100 | Train: 0.024324 | Val: 0.008799 | LR: 1.00e-04 | 1.44s
+Epoch  24/100 | Train: 0.021384 | Val: 0.008052 | LR: 1.00e-04 | 1.43s
+Epoch  25/100 | Train: 0.020393 | Val: 0.007847 | LR: 1.00e-04 | 1.39s
+Epoch  26/100 | Train: 0.020109 | Val: 0.007651 | LR: 1.00e-04 | 1.49s
+Epoch  27/100 | Train: 0.018206 | Val: 0.007017 | LR: 1.00e-04 | 1.42s
+Epoch  28/100 | Train: 0.016820 | Val: 0.006929 | LR: 1.00e-04 | 1.78s
+Epoch  29/100 | Train: 0.016911 | Val: 0.006232 | LR: 1.00e-04 | 1.75s
+Epoch  30/100 | Train: 0.015590 | Val: 0.006548 | LR: 1.00e-04 | 1.29s
+Epoch  31/100 | Train: 0.015081 | Val: 0.005678 | LR: 1.00e-04 | 1.31s
+Epoch  32/100 | Train: 0.014332 | Val: 0.006019 | LR: 1.00e-04 | 1.35s
+Epoch  33/100 | Train: 0.013875 | Val: 0.005193 | LR: 1.00e-04 | 1.41s
+Epoch  34/100 | Train: 0.013260 | Val: 0.004884 | LR: 1.00e-04 | 1.39s
+Epoch  35/100 | Train: 0.013214 | Val: 0.005768 | LR: 1.00e-04 | 1.29s
+Epoch  36/100 | Train: 0.012154 | Val: 0.004690 | LR: 1.00e-04 | 1.42s
+Epoch  37/100 | Train: 0.011712 | Val: 0.005128 | LR: 1.00e-04 | 1.35s
+Epoch  38/100 | Train: 0.012132 | Val: 0.004848 | LR: 1.00e-04 | 1.27s
+Epoch  39/100 | Train: 0.011366 | Val: 0.004510 | LR: 1.00e-04 | 1.35s
+Epoch  40/100 | Train: 0.010501 | Val: 0.004501 | LR: 1.00e-04 | 1.43s
+Epoch  41/100 | Train: 0.010348 | Val: 0.004959 | LR: 1.00e-04 | 1.41s
+Epoch  42/100 | Train: 0.009960 | Val: 0.004016 | LR: 1.00e-04 | 1.27s
+Epoch  43/100 | Train: 0.009390 | Val: 0.004050 | LR: 1.00e-04 | 1.29s
+Epoch  44/100 | Train: 0.009378 | Val: 0.003565 | LR: 1.00e-04 | 1.44s
+Epoch  45/100 | Train: 0.008352 | Val: 0.003760 | LR: 1.00e-04 | 1.36s
+Epoch  46/100 | Train: 0.008709 | Val: 0.003863 | LR: 1.00e-04 | 1.34s
+Epoch  47/100 | Train: 0.008374 | Val: 0.003363 | LR: 1.00e-04 | 1.30s
+Epoch  48/100 | Train: 0.008406 | Val: 0.003853 | LR: 1.00e-04 | 1.40s
+Epoch  49/100 | Train: 0.008125 | Val: 0.003447 | LR: 1.00e-04 | 1.26s
+Epoch  50/100 | Train: 0.007895 | Val: 0.002986 | LR: 1.00e-04 | 1.26s
+Epoch  51/100 | Train: 0.007253 | Val: 0.003183 | LR: 1.00e-04 | 1.25s
+Epoch  52/100 | Train: 0.007132 | Val: 0.003137 | LR: 1.00e-04 | 1.38s
+Epoch  53/100 | Train: 0.007045 | Val: 0.002995 | LR: 1.00e-04 | 1.29s
+Epoch  54/100 | Train: 0.006850 | Val: 0.003100 | LR: 1.00e-04 | 1.35s
+Epoch  55/100 | Train: 0.006297 | Val: 0.002553 | LR: 1.00e-04 | 1.29s
+Epoch  56/100 | Train: 0.006232 | Val: 0.002343 | LR: 1.00e-04 | 1.39s
+Epoch  57/100 | Train: 0.006269 | Val: 0.002392 | LR: 1.00e-04 | 1.32s
+Epoch  58/100 | Train: 0.005908 | Val: 0.002204 | LR: 1.00e-04 | 1.39s
+Epoch  59/100 | Train: 0.005789 | Val: 0.002404 | LR: 1.00e-04 | 1.37s
+Epoch  60/100 | Train: 0.005673 | Val: 0.002351 | LR: 1.00e-04 | 1.37s
+Epoch  61/100 | Train: 0.005533 | Val: 0.002331 | LR: 1.00e-04 | 1.32s
+Epoch  62/100 | Train: 0.005610 | Val: 0.002713 | LR: 1.00e-04 | 1.26s
+Epoch  63/100 | Train: 0.005392 | Val: 0.002585 | LR: 1.00e-04 | 1.22s
+Epoch  64/100 | Train: 0.005338 | Val: 0.002288 | LR: 5.00e-05 | 1.25s
+Epoch  65/100 | Train: 0.004946 | Val: 0.001994 | LR: 5.00e-05 | 1.30s
+Epoch  66/100 | Train: 0.004990 | Val: 0.001965 | LR: 5.00e-05 | 1.34s
+Epoch  67/100 | Train: 0.004937 | Val: 0.002246 | LR: 5.00e-05 | 1.39s
+Epoch  68/100 | Train: 0.004870 | Val: 0.002140 | LR: 5.00e-05 | 1.31s
+Epoch  69/100 | Train: 0.004889 | Val: 0.002025 | LR: 5.00e-05 | 1.38s
+Epoch  70/100 | Train: 0.004555 | Val: 0.001992 | LR: 5.00e-05 | 1.38s
+Epoch  71/100 | Train: 0.004817 | Val: 0.001923 | LR: 5.00e-05 | 1.37s
+Epoch  72/100 | Train: 0.004537 | Val: 0.002263 | LR: 5.00e-05 | 1.29s
+Epoch  73/100 | Train: 0.004699 | Val: 0.001832 | LR: 5.00e-05 | 1.29s
+Epoch  74/100 | Train: 0.004467 | Val: 0.002038 | LR: 5.00e-05 | 1.38s
+Epoch  75/100 | Train: 0.004439 | Val: 0.001858 | LR: 5.00e-05 | 1.32s
+Epoch  76/100 | Train: 0.004444 | Val: 0.001855 | LR: 5.00e-05 | 1.23s
+Epoch  77/100 | Train: 0.004254 | Val: 0.001876 | LR: 5.00e-05 | 1.27s
+Epoch  78/100 | Train: 0.004495 | Val: 0.001891 | LR: 5.00e-05 | 1.40s
+Epoch  79/100 | Train: 0.004231 | Val: 0.001820 | LR: 5.00e-05 | 1.27s
+Epoch  80/100 | Train: 0.004203 | Val: 0.001832 | LR: 5.00e-05 | 1.26s
+Epoch  81/100 | Train: 0.004193 | Val: 0.001618 | LR: 5.00e-05 | 1.24s
+Epoch  82/100 | Train: 0.004034 | Val: 0.001628 | LR: 5.00e-05 | 1.40s
+Epoch  83/100 | Train: 0.004161 | Val: 0.001716 | LR: 5.00e-05 | 1.32s
+Epoch  84/100 | Train: 0.004027 | Val: 0.001813 | LR: 5.00e-05 | 1.45s
+Epoch  85/100 | Train: 0.003969 | Val: 0.001736 | LR: 5.00e-05 | 1.63s
+Epoch  86/100 | Train: 0.003862 | Val: 0.001604 | LR: 5.00e-05 | 1.50s
+Epoch  87/100 | Train: 0.003842 | Val: 0.001690 | LR: 5.00e-05 | 1.45s
+Epoch  88/100 | Train: 0.003867 | Val: 0.001437 | LR: 5.00e-05 | 1.34s
+Epoch  89/100 | Train: 0.003794 | Val: 0.001489 | LR: 5.00e-05 | 1.34s
+Epoch  90/100 | Train: 0.003721 | Val: 0.001788 | LR: 5.00e-05 | 1.25s
+Epoch  91/100 | Train: 0.003580 | Val: 0.001517 | LR: 5.00e-05 | 1.45s
+Epoch  92/100 | Train: 0.003702 | Val: 0.001921 | LR: 5.00e-05 | 1.29s
+Epoch  93/100 | Train: 0.003703 | Val: 0.001548 | LR: 5.00e-05 | 1.26s
+Epoch  94/100 | Train: 0.003554 | Val: 0.001481 | LR: 2.50e-05 | 1.28s
+Epoch  95/100 | Train: 0.003447 | Val: 0.001473 | LR: 2.50e-05 | 1.27s
+Epoch  96/100 | Train: 0.003470 | Val: 0.001512 | LR: 2.50e-05 | 1.26s
+Epoch  97/100 | Train: 0.003469 | Val: 0.001491 | LR: 2.50e-05 | 1.28s
+Epoch  98/100 | Train: 0.003435 | Val: 0.001584 | LR: 2.50e-05 | 1.34s
+Epoch  99/100 | Train: 0.003513 | Val: 0.001525 | LR: 2.50e-05 | 1.27s
+Epoch 100/100 | Train: 0.003412 | Val: 0.001355 | LR: 2.50e-05 | 1.24s
+✅ Training completed in 139.57s
+Best validation loss: 0.001355
+Final best model metrics - MSE: 0.001350, MAE: 0.027721, QLIKE: 7740.356445, R²: 0.7235
+Results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250718_122706\training_results.pth
+Best model saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250718_122706\best_model.pth
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-07-18 12:18:58
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250718_121859
+Config: config.yaml
+Model type: CNN2
+Epochs: 100, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training data: X[3088, 1, 8, 11], y[3088, 1, 8, 11]
+Validation data: X[772, 1, 8, 11], y[772, 1, 8, 11]
+Using MSE (L2) loss
+Model parameters: 11,905
+Starting training loop...
+Epoch   1/100 | Train: 2.899595 | Val: 1.295118 | LR: 1.00e-04 | 1.42s
+Epoch   2/100 | Train: 0.828082 | Val: 0.243500 | LR: 1.00e-04 | 1.26s
+Epoch   3/100 | Train: 0.251520 | Val: 0.078322 | LR: 1.00e-04 | 1.27s
+Epoch   4/100 | Train: 0.115870 | Val: 0.038799 | LR: 1.00e-04 | 1.40s
+Epoch   5/100 | Train: 0.072121 | Val: 0.030055 | LR: 1.00e-04 | 1.24s
+Epoch   6/100 | Train: 0.050124 | Val: 0.019556 | LR: 1.00e-04 | 1.41s
+Epoch   7/100 | Train: 0.038640 | Val: 0.014733 | LR: 1.00e-04 | 1.26s
+Epoch   8/100 | Train: 0.032949 | Val: 0.015606 | LR: 1.00e-04 | 1.38s
+Epoch   9/100 | Train: 0.027630 | Val: 0.012139 | LR: 1.00e-04 | 1.24s
+Epoch  10/100 | Train: 0.023007 | Val: 0.009197 | LR: 1.00e-04 | 1.28s
+Epoch  11/100 | Train: 0.019613 | Val: 0.007926 | LR: 1.00e-04 | 1.22s
+Epoch  12/100 | Train: 0.017574 | Val: 0.007586 | LR: 1.00e-04 | 1.31s
+Epoch  13/100 | Train: 0.016655 | Val: 0.007215 | LR: 1.00e-04 | 1.21s
+Epoch  14/100 | Train: 0.014674 | Val: 0.005649 | LR: 1.00e-04 | 1.23s
+Epoch  15/100 | Train: 0.013398 | Val: 0.005536 | LR: 1.00e-04 | 1.24s
+Epoch  16/100 | Train: 0.011613 | Val: 0.006046 | LR: 1.00e-04 | 1.28s
+Epoch  17/100 | Train: 0.010876 | Val: 0.005385 | LR: 1.00e-04 | 1.38s
+Epoch  18/100 | Train: 0.010599 | Val: 0.004708 | LR: 1.00e-04 | 1.42s
+Epoch  19/100 | Train: 0.009307 | Val: 0.004188 | LR: 1.00e-04 | 1.26s
+Epoch  20/100 | Train: 0.009355 | Val: 0.004058 | LR: 1.00e-04 | 1.30s
+Epoch  21/100 | Train: 0.008741 | Val: 0.004064 | LR: 1.00e-04 | 1.24s
+Epoch  22/100 | Train: 0.008255 | Val: 0.003727 | LR: 1.00e-04 | 1.20s
+Epoch  23/100 | Train: 0.007797 | Val: 0.003288 | LR: 1.00e-04 | 1.20s
+Epoch  24/100 | Train: 0.007125 | Val: 0.003537 | LR: 1.00e-04 | 1.31s
+Epoch  25/100 | Train: 0.007008 | Val: 0.003091 | LR: 1.00e-04 | 1.19s
+Epoch  26/100 | Train: 0.006473 | Val: 0.002937 | LR: 1.00e-04 | 1.22s
+Epoch  27/100 | Train: 0.006524 | Val: 0.003343 | LR: 1.00e-04 | 1.23s
+Epoch  28/100 | Train: 0.005954 | Val: 0.002934 | LR: 1.00e-04 | 1.38s
+Epoch  29/100 | Train: 0.005534 | Val: 0.002841 | LR: 1.00e-04 | 1.28s
+Epoch  30/100 | Train: 0.005727 | Val: 0.002700 | LR: 1.00e-04 | 1.23s
+Epoch  31/100 | Train: 0.005162 | Val: 0.002569 | LR: 1.00e-04 | 1.14s
+Epoch  32/100 | Train: 0.005417 | Val: 0.002419 | LR: 1.00e-04 | 1.20s
+Epoch  33/100 | Train: 0.005040 | Val: 0.002433 | LR: 1.00e-04 | 1.42s
+Epoch  34/100 | Train: 0.004790 | Val: 0.002327 | LR: 1.00e-04 | 1.20s
+Epoch  35/100 | Train: 0.004741 | Val: 0.002158 | LR: 1.00e-04 | 1.24s
+Epoch  36/100 | Train: 0.004526 | Val: 0.002181 | LR: 1.00e-04 | 1.23s
+Epoch  37/100 | Train: 0.004405 | Val: 0.002222 | LR: 1.00e-04 | 1.35s
+Epoch  38/100 | Train: 0.004165 | Val: 0.002089 | LR: 1.00e-04 | 1.18s
+Epoch  39/100 | Train: 0.004147 | Val: 0.002137 | LR: 1.00e-04 | 1.23s
+Epoch  40/100 | Train: 0.004022 | Val: 0.002021 | LR: 1.00e-04 | 1.19s
+Epoch  41/100 | Train: 0.003748 | Val: 0.001853 | LR: 1.00e-04 | 1.30s
+Epoch  42/100 | Train: 0.004014 | Val: 0.002169 | LR: 1.00e-04 | 1.22s
+Epoch  43/100 | Train: 0.003641 | Val: 0.001892 | LR: 1.00e-04 | 1.44s
+Epoch  44/100 | Train: 0.003530 | Val: 0.001902 | LR: 1.00e-04 | 1.47s
+Epoch  45/100 | Train: 0.003419 | Val: 0.001875 | LR: 1.00e-04 | 1.43s
+Epoch  46/100 | Train: 0.003466 | Val: 0.001820 | LR: 1.00e-04 | 1.38s
+Epoch  47/100 | Train: 0.003439 | Val: 0.001860 | LR: 1.00e-04 | 1.43s
+Epoch  48/100 | Train: 0.003261 | Val: 0.001689 | LR: 1.00e-04 | 1.20s
+Epoch  49/100 | Train: 0.003113 | Val: 0.001599 | LR: 1.00e-04 | 1.37s
+Epoch  50/100 | Train: 0.003051 | Val: 0.001544 | LR: 1.00e-04 | 1.20s
+Epoch  51/100 | Train: 0.003087 | Val: 0.001850 | LR: 1.00e-04 | 1.21s
+Epoch  52/100 | Train: 0.003088 | Val: 0.001612 | LR: 1.00e-04 | 1.19s
+Epoch  53/100 | Train: 0.002759 | Val: 0.001543 | LR: 1.00e-04 | 1.35s
+Epoch  54/100 | Train: 0.002905 | Val: 0.001520 | LR: 1.00e-04 | 1.24s
+Epoch  55/100 | Train: 0.002844 | Val: 0.001517 | LR: 1.00e-04 | 1.23s
+Epoch  56/100 | Train: 0.002717 | Val: 0.001562 | LR: 1.00e-04 | 1.20s
+Epoch  57/100 | Train: 0.002728 | Val: 0.001407 | LR: 1.00e-04 | 1.29s
+Epoch  58/100 | Train: 0.002542 | Val: 0.001402 | LR: 1.00e-04 | 1.28s
+Epoch  59/100 | Train: 0.002526 | Val: 0.001467 | LR: 1.00e-04 | 1.17s
+Epoch  60/100 | Train: 0.002617 | Val: 0.001440 | LR: 1.00e-04 | 1.26s
+Epoch  61/100 | Train: 0.002530 | Val: 0.001418 | LR: 1.00e-04 | 1.19s
+Epoch  62/100 | Train: 0.002437 | Val: 0.001336 | LR: 1.00e-04 | 1.33s
+Epoch  63/100 | Train: 0.002530 | Val: 0.001317 | LR: 1.00e-04 | 1.41s
+Epoch  64/100 | Train: 0.002444 | Val: 0.001356 | LR: 1.00e-04 | 1.28s
+Epoch  65/100 | Train: 0.002370 | Val: 0.001295 | LR: 1.00e-04 | 1.20s
+Epoch  66/100 | Train: 0.002487 | Val: 0.001341 | LR: 1.00e-04 | 1.30s
+Epoch  67/100 | Train: 0.002183 | Val: 0.001272 | LR: 1.00e-04 | 1.24s
+Epoch  68/100 | Train: 0.002352 | Val: 0.001244 | LR: 1.00e-04 | 1.25s
+Epoch  69/100 | Train: 0.002212 | Val: 0.001328 | LR: 1.00e-04 | 1.15s
+Epoch  70/100 | Train: 0.002393 | Val: 0.001195 | LR: 1.00e-04 | 1.37s
+Epoch  71/100 | Train: 0.002196 | Val: 0.001209 | LR: 1.00e-04 | 1.22s
+Epoch  72/100 | Train: 0.002237 | Val: 0.001234 | LR: 1.00e-04 | 1.14s
+Epoch  73/100 | Train: 0.002232 | Val: 0.001230 | LR: 1.00e-04 | 1.22s
+Epoch  74/100 | Train: 0.002139 | Val: 0.001113 | LR: 1.00e-04 | 1.34s
+Epoch  75/100 | Train: 0.002006 | Val: 0.001136 | LR: 1.00e-04 | 1.20s
+Epoch  76/100 | Train: 0.002060 | Val: 0.001154 | LR: 1.00e-04 | 1.37s
+Epoch  77/100 | Train: 0.002034 | Val: 0.001082 | LR: 1.00e-04 | 1.36s
+Epoch  78/100 | Train: 0.002054 | Val: 0.001170 | LR: 1.00e-04 | 1.35s
+Epoch  79/100 | Train: 0.001977 | Val: 0.001080 | LR: 1.00e-04 | 1.16s
+Epoch  80/100 | Train: 0.002067 | Val: 0.001122 | LR: 1.00e-04 | 1.19s
+Epoch  81/100 | Train: 0.002013 | Val: 0.001077 | LR: 1.00e-04 | 1.17s
+Epoch  82/100 | Train: 0.002041 | Val: 0.001031 | LR: 1.00e-04 | 1.19s
+Epoch  83/100 | Train: 0.001850 | Val: 0.000986 | LR: 1.00e-04 | 1.30s
+Epoch  84/100 | Train: 0.001960 | Val: 0.001044 | LR: 1.00e-04 | 1.19s
+Epoch  85/100 | Train: 0.001783 | Val: 0.001032 | LR: 1.00e-04 | 1.21s
+Epoch  86/100 | Train: 0.001890 | Val: 0.001063 | LR: 1.00e-04 | 1.28s
+Epoch  87/100 | Train: 0.001872 | Val: 0.001049 | LR: 1.00e-04 | 1.33s
+Epoch  88/100 | Train: 0.001804 | Val: 0.001007 | LR: 1.00e-04 | 1.20s
+Epoch  89/100 | Train: 0.001771 | Val: 0.000949 | LR: 1.00e-04 | 1.17s
+Epoch  90/100 | Train: 0.001790 | Val: 0.000918 | LR: 1.00e-04 | 1.19s
+Epoch  91/100 | Train: 0.001840 | Val: 0.000991 | LR: 1.00e-04 | 1.30s
+Epoch  92/100 | Train: 0.001695 | Val: 0.000924 | LR: 1.00e-04 | 1.20s
+Epoch  93/100 | Train: 0.001798 | Val: 0.000942 | LR: 1.00e-04 | 1.27s
+Epoch  94/100 | Train: 0.001831 | Val: 0.000935 | LR: 1.00e-04 | 1.22s
+Epoch  95/100 | Train: 0.001621 | Val: 0.001026 | LR: 1.00e-04 | 1.39s
+Epoch  96/100 | Train: 0.001634 | Val: 0.000887 | LR: 1.00e-04 | 1.38s
+Epoch  97/100 | Train: 0.001696 | Val: 0.000943 | LR: 1.00e-04 | 1.27s
+Epoch  98/100 | Train: 0.001665 | Val: 0.000891 | LR: 1.00e-04 | 1.18s
+Epoch  99/100 | Train: 0.001622 | Val: 0.000850 | LR: 1.00e-04 | 1.41s
+Epoch 100/100 | Train: 0.001648 | Val: 0.000916 | LR: 1.00e-04 | 1.17s
+✅ Training completed in 129.24s
+Best validation loss: 0.000850
+Final best model metrics - MSE: 0.000856, MAE: 0.021835, QLIKE: 0.010838, R²: 0.8247
+Results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250718_121859\training_results.pth
+Best model saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250718_121859\best_model.pth
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-07-18 07:20:40
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250718_072040
+Config: config.yaml
+Epochs: 1000, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training data: X[3088, 1, 8, 11], y[3088, 1, 8, 11]
+Validation data: X[772, 1, 8, 11], y[772, 1, 8, 11]
+Using MSE (L2) loss
+Model parameters: 11,905
+Starting training loop...
+Epoch   1/1000 | Train: 4.462605 | Val: 0.843698 | LR: 1.00e-04 | 1.62s
+Epoch   2/1000 | Train: 0.800710 | Val: 0.272577 | LR: 1.00e-04 | 1.47s
+Epoch   3/1000 | Train: 0.331990 | Val: 0.145411 | LR: 1.00e-04 | 1.50s
+Epoch   4/1000 | Train: 0.189190 | Val: 0.091047 | LR: 1.00e-04 | 1.63s
+Epoch   5/1000 | Train: 0.127597 | Val: 0.078263 | LR: 1.00e-04 | 1.68s
+Epoch   6/1000 | Train: 0.095481 | Val: 0.046565 | LR: 1.00e-04 | 2.31s
+Epoch   7/1000 | Train: 0.074014 | Val: 0.037760 | LR: 1.00e-04 | 1.99s
+Epoch   8/1000 | Train: 0.059976 | Val: 0.030382 | LR: 1.00e-04 | 1.59s
+Epoch   9/1000 | Train: 0.052525 | Val: 0.029502 | LR: 1.00e-04 | 1.43s
+Epoch  10/1000 | Train: 0.046900 | Val: 0.028539 | LR: 1.00e-04 | 1.42s
+Epoch  11/1000 | Train: 0.041637 | Val: 0.022138 | LR: 1.00e-04 | 1.39s
+Epoch  12/1000 | Train: 0.036453 | Val: 0.018815 | LR: 1.00e-04 | 1.49s
+Epoch  13/1000 | Train: 0.033008 | Val: 0.019013 | LR: 1.00e-04 | 1.12s
+Epoch  14/1000 | Train: 0.029261 | Val: 0.020364 | LR: 1.00e-04 | 1.13s
+Epoch  15/1000 | Train: 0.027685 | Val: 0.014168 | LR: 1.00e-04 | 1.07s
+Epoch  16/1000 | Train: 0.025308 | Val: 0.016584 | LR: 1.00e-04 | 1.03s
+Epoch  17/1000 | Train: 0.023610 | Val: 0.016471 | LR: 1.00e-04 | 1.23s
+Epoch  18/1000 | Train: 0.022745 | Val: 0.012943 | LR: 1.00e-04 | 1.21s
+Epoch  19/1000 | Train: 0.021267 | Val: 0.012042 | LR: 1.00e-04 | 1.15s
+Epoch  20/1000 | Train: 0.021432 | Val: 0.011859 | LR: 1.00e-04 | 1.14s
+Epoch  21/1000 | Train: 0.018837 | Val: 0.010330 | LR: 1.00e-04 | 1.32s
+Epoch  22/1000 | Train: 0.017652 | Val: 0.010371 | LR: 1.00e-04 | 1.08s
+Epoch  23/1000 | Train: 0.017173 | Val: 0.011416 | LR: 1.00e-04 | 1.06s
+Epoch  24/1000 | Train: 0.015545 | Val: 0.009681 | LR: 1.00e-04 | 1.12s
+Epoch  25/1000 | Train: 0.015054 | Val: 0.010422 | LR: 1.00e-04 | 1.08s
+Epoch  26/1000 | Train: 0.015115 | Val: 0.009336 | LR: 1.00e-04 | 1.45s
+Epoch  27/1000 | Train: 0.014827 | Val: 0.008550 | LR: 1.00e-04 | 1.41s
+Epoch  28/1000 | Train: 0.013753 | Val: 0.007380 | LR: 1.00e-04 | 1.38s
+Epoch  29/1000 | Train: 0.014294 | Val: 0.007673 | LR: 1.00e-04 | 1.55s
+Epoch  30/1000 | Train: 0.012943 | Val: 0.009354 | LR: 1.00e-04 | 1.43s
+Epoch  31/1000 | Train: 0.012291 | Val: 0.006756 | LR: 1.00e-04 | 1.36s
+Epoch  32/1000 | Train: 0.011441 | Val: 0.006210 | LR: 1.00e-04 | 1.39s
+Epoch  33/1000 | Train: 0.012080 | Val: 0.006923 | LR: 1.00e-04 | 1.53s
+Epoch  34/1000 | Train: 0.011208 | Val: 0.005942 | LR: 1.00e-04 | 1.35s
+Epoch  35/1000 | Train: 0.010855 | Val: 0.006078 | LR: 1.00e-04 | 1.33s
+Epoch  36/1000 | Train: 0.009829 | Val: 0.005479 | LR: 1.00e-04 | 1.35s
+Epoch  37/1000 | Train: 0.010239 | Val: 0.005942 | LR: 1.00e-04 | 1.46s
+Epoch  38/1000 | Train: 0.009702 | Val: 0.005360 | LR: 1.00e-04 | 1.32s
+Epoch  39/1000 | Train: 0.009296 | Val: 0.005500 | LR: 1.00e-04 | 1.14s
+Epoch  40/1000 | Train: 0.009271 | Val: 0.005356 | LR: 1.00e-04 | 1.06s
+Epoch  41/1000 | Train: 0.009242 | Val: 0.005783 | LR: 1.00e-04 | 1.20s
+Epoch  42/1000 | Train: 0.008690 | Val: 0.004850 | LR: 1.00e-04 | 1.15s
+Epoch  43/1000 | Train: 0.008850 | Val: 0.005232 | LR: 1.00e-04 | 1.05s
+Epoch  44/1000 | Train: 0.008399 | Val: 0.004621 | LR: 1.00e-04 | 1.05s
+Epoch  45/1000 | Train: 0.008603 | Val: 0.005183 | LR: 1.00e-04 | 1.07s
+Epoch  46/1000 | Train: 0.007891 | Val: 0.004324 | LR: 1.00e-04 | 1.22s
+Epoch  47/1000 | Train: 0.007592 | Val: 0.004001 | LR: 1.00e-04 | 1.08s
+Epoch  48/1000 | Train: 0.007715 | Val: 0.004186 | LR: 1.00e-04 | 1.18s
+Epoch  49/1000 | Train: 0.006766 | Val: 0.004040 | LR: 1.00e-04 | 1.17s
+Epoch  50/1000 | Train: 0.007116 | Val: 0.003579 | LR: 1.00e-04 | 1.18s
+Epoch  51/1000 | Train: 0.007013 | Val: 0.003819 | LR: 1.00e-04 | 1.32s
+Epoch  52/1000 | Train: 0.006657 | Val: 0.003559 | LR: 1.00e-04 | 1.43s
+Epoch  53/1000 | Train: 0.007212 | Val: 0.004008 | LR: 1.00e-04 | 1.50s
+Epoch  54/1000 | Train: 0.006873 | Val: 0.004217 | LR: 1.00e-04 | 1.63s
+Epoch  55/1000 | Train: 0.006147 | Val: 0.003842 | LR: 1.00e-04 | 1.39s
+Epoch  56/1000 | Train: 0.006546 | Val: 0.003449 | LR: 1.00e-04 | 1.24s
+Epoch  57/1000 | Train: 0.006207 | Val: 0.003039 | LR: 1.00e-04 | 1.32s
+Epoch  58/1000 | Train: 0.006252 | Val: 0.003044 | LR: 1.00e-04 | 1.47s
+Epoch  59/1000 | Train: 0.006067 | Val: 0.003124 | LR: 1.00e-04 | 1.29s
+Epoch  60/1000 | Train: 0.005732 | Val: 0.003170 | LR: 1.00e-04 | 1.36s
+Epoch  61/1000 | Train: 0.005651 | Val: 0.003225 | LR: 1.00e-04 | 1.36s
+Epoch  62/1000 | Train: 0.005756 | Val: 0.003096 | LR: 1.00e-04 | 1.78s
+Epoch  63/1000 | Train: 0.005568 | Val: 0.002887 | LR: 1.00e-04 | 1.35s
+Epoch  64/1000 | Train: 0.005269 | Val: 0.002896 | LR: 1.00e-04 | 1.13s
+Epoch  65/1000 | Train: 0.005177 | Val: 0.003931 | LR: 1.00e-04 | 1.06s
+Epoch  66/1000 | Train: 0.005073 | Val: 0.002386 | LR: 1.00e-04 | 1.20s
+Epoch  67/1000 | Train: 0.005204 | Val: 0.002707 | LR: 1.00e-04 | 1.11s
+Epoch  68/1000 | Train: 0.005136 | Val: 0.002493 | LR: 1.00e-04 | 1.06s
+Epoch  69/1000 | Train: 0.004675 | Val: 0.002579 | LR: 1.00e-04 | 1.05s
+Epoch  70/1000 | Train: 0.005076 | Val: 0.002849 | LR: 1.00e-04 | 1.04s
+Epoch  71/1000 | Train: 0.004689 | Val: 0.002893 | LR: 1.00e-04 | 1.29s
+Epoch  72/1000 | Train: 0.004527 | Val: 0.002275 | LR: 1.00e-04 | 1.05s
+Epoch  73/1000 | Train: 0.004699 | Val: 0.002286 | LR: 1.00e-04 | 1.11s
+Epoch  74/1000 | Train: 0.004610 | Val: 0.002480 | LR: 1.00e-04 | 1.05s
+Epoch  75/1000 | Train: 0.004471 | Val: 0.002279 | LR: 1.00e-04 | 1.04s
+Epoch  76/1000 | Train: 0.004500 | Val: 0.002601 | LR: 1.00e-04 | 1.27s
+Epoch  77/1000 | Train: 0.004620 | Val: 0.002864 | LR: 1.00e-04 | 1.36s
+Epoch  78/1000 | Train: 0.004386 | Val: 0.002456 | LR: 5.00e-05 | 1.69s
+Epoch  79/1000 | Train: 0.004042 | Val: 0.002224 | LR: 5.00e-05 | 1.49s
+Epoch  80/1000 | Train: 0.004005 | Val: 0.002086 | LR: 5.00e-05 | 1.45s
+Epoch  81/1000 | Train: 0.004118 | Val: 0.002297 | LR: 5.00e-05 | 1.39s
+Epoch  82/1000 | Train: 0.004346 | Val: 0.002049 | LR: 5.00e-05 | 1.27s
+Epoch  83/1000 | Train: 0.004051 | Val: 0.002119 | LR: 5.00e-05 | 1.27s
+Epoch  84/1000 | Train: 0.003870 | Val: 0.001924 | LR: 5.00e-05 | 1.39s
+Epoch  85/1000 | Train: 0.004173 | Val: 0.002383 | LR: 5.00e-05 | 1.33s
+Epoch  86/1000 | Train: 0.003993 | Val: 0.001967 | LR: 5.00e-05 | 1.32s
+Epoch  87/1000 | Train: 0.003841 | Val: 0.002123 | LR: 5.00e-05 | 1.30s
+Epoch  88/1000 | Train: 0.003882 | Val: 0.001905 | LR: 5.00e-05 | 1.43s
+Epoch  89/1000 | Train: 0.003936 | Val: 0.001937 | LR: 5.00e-05 | 1.28s
+Epoch  90/1000 | Train: 0.003626 | Val: 0.002122 | LR: 5.00e-05 | 1.05s
+Epoch  91/1000 | Train: 0.003867 | Val: 0.001767 | LR: 5.00e-05 | 1.04s
+Epoch  92/1000 | Train: 0.003631 | Val: 0.002027 | LR: 5.00e-05 | 1.07s
+Epoch  93/1000 | Train: 0.003662 | Val: 0.001898 | LR: 5.00e-05 | 1.24s
+Epoch  94/1000 | Train: 0.003928 | Val: 0.001952 | LR: 5.00e-05 | 1.07s
+Epoch  95/1000 | Train: 0.003714 | Val: 0.001826 | LR: 5.00e-05 | 1.08s
+Epoch  96/1000 | Train: 0.003739 | Val: 0.002030 | LR: 5.00e-05 | 1.06s
+Epoch  97/1000 | Train: 0.003592 | Val: 0.002252 | LR: 2.50e-05 | 1.06s
+Epoch  98/1000 | Train: 0.003668 | Val: 0.001974 | LR: 2.50e-05 | 1.07s
+Epoch  99/1000 | Train: 0.003642 | Val: 0.002206 | LR: 2.50e-05 | 1.06s
+Epoch 100/1000 | Train: 0.003607 | Val: 0.001892 | LR: 2.50e-05 | 1.03s
+Epoch 101/1000 | Train: 0.003440 | Val: 0.001749 | LR: 2.50e-05 | 1.10s
+Epoch 102/1000 | Train: 0.003445 | Val: 0.002115 | LR: 2.50e-05 | 1.06s
+Epoch 103/1000 | Train: 0.003517 | Val: 0.001959 | LR: 2.50e-05 | 1.46s
+Epoch 104/1000 | Train: 0.003189 | Val: 0.001642 | LR: 2.50e-05 | 1.35s
+Epoch 105/1000 | Train: 0.003526 | Val: 0.001746 | LR: 2.50e-05 | 1.27s
+Epoch 106/1000 | Train: 0.003495 | Val: 0.001743 | LR: 2.50e-05 | 1.41s
+Epoch 107/1000 | Train: 0.003413 | Val: 0.001776 | LR: 2.50e-05 | 1.30s
+Epoch 108/1000 | Train: 0.003317 | Val: 0.001800 | LR: 2.50e-05 | 1.27s
+Epoch 109/1000 | Train: 0.003620 | Val: 0.002530 | LR: 2.50e-05 | 1.31s
+Epoch 110/1000 | Train: 0.003432 | Val: 0.001620 | LR: 2.50e-05 | 1.37s
+Epoch 111/1000 | Train: 0.003197 | Val: 0.001751 | LR: 2.50e-05 | 1.39s
+Epoch 112/1000 | Train: 0.003311 | Val: 0.001697 | LR: 2.50e-05 | 1.47s
+Epoch 113/1000 | Train: 0.003442 | Val: 0.001849 | LR: 2.50e-05 | 1.35s
+Epoch 114/1000 | Train: 0.003348 | Val: 0.001623 | LR: 2.50e-05 | 1.32s
+Epoch 115/1000 | Train: 0.003434 | Val: 0.001624 | LR: 2.50e-05 | 1.15s
+Epoch 116/1000 | Train: 0.003312 | Val: 0.001874 | LR: 1.25e-05 | 1.06s
+Epoch 117/1000 | Train: 0.003233 | Val: 0.001671 | LR: 1.25e-05 | 1.06s
+Epoch 118/1000 | Train: 0.003419 | Val: 0.001859 | LR: 1.25e-05 | 1.08s
+Epoch 119/1000 | Train: 0.003395 | Val: 0.001819 | LR: 1.25e-05 | 1.06s
+Early stopping triggered at epoch 119
+✅ Training completed in 156.35s
+Best validation loss: 0.001620
+Final best model metrics - MSE: 0.001617, MAE: 0.030839, QLIKE: 0.023117, R²: 0.6688
+Results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250718_072040\training_results.pth
+Best model saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250718_072040\best_model.pth
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-07-17 23:39:59
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250717_233959
+Config: config.yaml
+Epochs: 15, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training data: X[3088, 1, 8, 11], y[3088, 1, 8, 11]
+Validation data: X[772, 1, 8, 11], y[772, 1, 8, 11]
+Using MSE (L2) loss
+Model parameters: 11,905
+Starting training loop...
+Epoch   1/15 | Train: 4.203673 | Val: 0.911011 | LR: 1.00e-04 | 1.43s
+Epoch   2/15 | Train: 0.931144 | Val: 0.316340 | LR: 1.00e-04 | 1.51s
+Epoch   3/15 | Train: 0.421385 | Val: 0.154935 | LR: 1.00e-04 | 1.32s
+Epoch   4/15 | Train: 0.232889 | Val: 0.099335 | LR: 1.00e-04 | 1.51s
+Epoch   5/15 | Train: 0.151420 | Val: 0.060314 | LR: 1.00e-04 | 1.29s
+Epoch   6/15 | Train: 0.106963 | Val: 0.047314 | LR: 1.00e-04 | 1.28s
+Epoch   7/15 | Train: 0.077734 | Val: 0.036368 | LR: 1.00e-04 | 1.19s
+Epoch   8/15 | Train: 0.062700 | Val: 0.025849 | LR: 1.00e-04 | 1.36s
+Epoch   9/15 | Train: 0.050650 | Val: 0.021297 | LR: 1.00e-04 | 1.22s
+Epoch  10/15 | Train: 0.041641 | Val: 0.017920 | LR: 1.00e-04 | 1.20s
+Epoch  11/15 | Train: 0.036259 | Val: 0.015022 | LR: 1.00e-04 | 1.27s
+Epoch  12/15 | Train: 0.032586 | Val: 0.013243 | LR: 1.00e-04 | 1.37s
+Epoch  13/15 | Train: 0.030651 | Val: 0.012931 | LR: 1.00e-04 | 1.24s
+Epoch  14/15 | Train: 0.025802 | Val: 0.010226 | LR: 1.00e-04 | 1.21s
+Epoch  15/15 | Train: 0.022831 | Val: 0.008867 | LR: 1.00e-04 | 1.22s
+✅ Training completed in 21.74s
+Best validation loss: 0.008867
+Final best model metrics - MSE: 0.008469, MAE: 0.066591, QLIKE: 212006.015625, R²: -0.7348
+Results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250717_233959\training_results.pth
+Best model saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250717_233959\best_model.pth
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-07-17 23:34:32
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250717_233432
+Config: config.yaml
+Epochs: 100, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training data: X[3088, 1, 8, 11], y[3088, 1, 8, 11]
+Validation data: X[772, 1, 8, 11], y[772, 1, 8, 11]
+Using MSE (L2) loss
+Model parameters: 11,905
+Starting training loop...
+Epoch   1/100 | Train: 5.729292 | Val: 1.448118 | LR: 1.00e-04 | 1.34s
+Epoch   2/100 | Train: 1.112892 | Val: 0.404070 | LR: 1.00e-04 | 1.33s
+Epoch   3/100 | Train: 0.455406 | Val: 0.194925 | LR: 1.00e-04 | 1.31s
+Epoch   4/100 | Train: 0.238569 | Val: 0.093252 | LR: 1.00e-04 | 1.46s
+Epoch   5/100 | Train: 0.149317 | Val: 0.070808 | LR: 1.00e-04 | 1.22s
+Epoch   6/100 | Train: 0.101741 | Val: 0.041217 | LR: 1.00e-04 | 1.44s
+Epoch   7/100 | Train: 0.072496 | Val: 0.030337 | LR: 1.00e-04 | 1.61s
+Epoch   8/100 | Train: 0.055530 | Val: 0.023480 | LR: 1.00e-04 | 1.24s
+Epoch   9/100 | Train: 0.045935 | Val: 0.018834 | LR: 1.00e-04 | 1.30s
+Epoch  10/100 | Train: 0.037004 | Val: 0.015917 | LR: 1.00e-04 | 1.62s
+Epoch  11/100 | Train: 0.032486 | Val: 0.013306 | LR: 1.00e-04 | 1.56s
+Epoch  12/100 | Train: 0.028021 | Val: 0.012611 | LR: 1.00e-04 | 1.29s
+Epoch  13/100 | Train: 0.024703 | Val: 0.011707 | LR: 1.00e-04 | 1.39s
+Epoch  14/100 | Train: 0.022366 | Val: 0.009882 | LR: 1.00e-04 | 2.13s
+Epoch  15/100 | Train: 0.020276 | Val: 0.008813 | LR: 1.00e-04 | 1.22s
+Epoch  16/100 | Train: 0.019083 | Val: 0.008805 | LR: 1.00e-04 | 1.38s
+Epoch  17/100 | Train: 0.017203 | Val: 0.007971 | LR: 1.00e-04 | 1.60s
+Epoch  18/100 | Train: 0.015908 | Val: 0.008111 | LR: 1.00e-04 | 1.59s
+Epoch  19/100 | Train: 0.014518 | Val: 0.006784 | LR: 1.00e-04 | 1.35s
+Epoch  20/100 | Train: 0.013770 | Val: 0.006044 | LR: 1.00e-04 | 1.33s
+Epoch  21/100 | Train: 0.013180 | Val: 0.006170 | LR: 1.00e-04 | 1.28s
+Epoch  22/100 | Train: 0.012040 | Val: 0.005879 | LR: 1.00e-04 | 1.43s
+Epoch  23/100 | Train: 0.011396 | Val: 0.004958 | LR: 1.00e-04 | 1.37s
+Epoch  24/100 | Train: 0.010726 | Val: 0.004835 | LR: 1.00e-04 | 1.29s
+Epoch  25/100 | Train: 0.010093 | Val: 0.004766 | LR: 1.00e-04 | 1.35s
+Epoch  26/100 | Train: 0.009769 | Val: 0.004502 | LR: 1.00e-04 | 1.51s
+Epoch  27/100 | Train: 0.008947 | Val: 0.004055 | LR: 1.00e-04 | 1.39s
+Epoch  28/100 | Train: 0.008505 | Val: 0.004236 | LR: 1.00e-04 | 1.35s
+Epoch  29/100 | Train: 0.008157 | Val: 0.003747 | LR: 1.00e-04 | 1.48s
+Epoch  30/100 | Train: 0.007690 | Val: 0.003726 | LR: 1.00e-04 | 1.34s
+Epoch  31/100 | Train: 0.007544 | Val: 0.003414 | LR: 1.00e-04 | 1.38s
+Epoch  32/100 | Train: 0.006951 | Val: 0.003310 | LR: 1.00e-04 | 1.38s
+Epoch  33/100 | Train: 0.006673 | Val: 0.003062 | LR: 1.00e-04 | 1.50s
+Epoch  34/100 | Train: 0.006307 | Val: 0.003010 | LR: 1.00e-04 | 1.36s
+Epoch  35/100 | Train: 0.006177 | Val: 0.003059 | LR: 1.00e-04 | 1.30s
+Epoch  36/100 | Train: 0.005893 | Val: 0.002798 | LR: 1.00e-04 | 1.28s
+Epoch  37/100 | Train: 0.005709 | Val: 0.002819 | LR: 1.00e-04 | 1.77s
+Epoch  38/100 | Train: 0.005336 | Val: 0.002755 | LR: 1.00e-04 | 1.20s
+Epoch  39/100 | Train: 0.005105 | Val: 0.002257 | LR: 1.00e-04 | 1.22s
+Epoch  40/100 | Train: 0.004968 | Val: 0.002375 | LR: 1.00e-04 | 1.29s
+Epoch  41/100 | Train: 0.004943 | Val: 0.002242 | LR: 1.00e-04 | 1.54s
+Epoch  42/100 | Train: 0.004516 | Val: 0.002101 | LR: 1.00e-04 | 1.28s
+Epoch  43/100 | Train: 0.004424 | Val: 0.002031 | LR: 1.00e-04 | 1.45s
+Epoch  44/100 | Train: 0.004375 | Val: 0.001934 | LR: 1.00e-04 | 1.50s
+Epoch  45/100 | Train: 0.004127 | Val: 0.001860 | LR: 1.00e-04 | 1.26s
+Epoch  46/100 | Train: 0.003893 | Val: 0.001774 | LR: 1.00e-04 | 1.47s
+Epoch  47/100 | Train: 0.003872 | Val: 0.001814 | LR: 1.00e-04 | 1.41s
+Epoch  48/100 | Train: 0.003775 | Val: 0.001740 | LR: 1.00e-04 | 1.40s
+Epoch  49/100 | Train: 0.003577 | Val: 0.001497 | LR: 1.00e-04 | 1.29s
+Epoch  50/100 | Train: 0.003493 | Val: 0.001559 | LR: 1.00e-04 | 1.31s
+Epoch  51/100 | Train: 0.003341 | Val: 0.001474 | LR: 1.00e-04 | 1.15s
+Epoch  52/100 | Train: 0.003316 | Val: 0.001416 | LR: 1.00e-04 | 1.29s
+Epoch  53/100 | Train: 0.003293 | Val: 0.001387 | LR: 1.00e-04 | 1.12s
+Epoch  54/100 | Train: 0.003076 | Val: 0.001390 | LR: 1.00e-04 | 1.08s
+Epoch  55/100 | Train: 0.003042 | Val: 0.001326 | LR: 1.00e-04 | 1.11s
+Epoch  56/100 | Train: 0.002922 | Val: 0.001314 | LR: 1.00e-04 | 1.11s
+Epoch  57/100 | Train: 0.002934 | Val: 0.001194 | LR: 1.00e-04 | 1.27s
+Epoch  58/100 | Train: 0.002865 | Val: 0.001141 | LR: 1.00e-04 | 1.83s
+Epoch  59/100 | Train: 0.002762 | Val: 0.001222 | LR: 1.00e-04 | 1.13s
+Epoch  60/100 | Train: 0.002649 | Val: 0.001097 | LR: 1.00e-04 | 1.17s
+Epoch  61/100 | Train: 0.002567 | Val: 0.001105 | LR: 1.00e-04 | 1.28s
+Epoch  62/100 | Train: 0.002498 | Val: 0.000993 | LR: 1.00e-04 | 1.09s
+Epoch  63/100 | Train: 0.002487 | Val: 0.001024 | LR: 1.00e-04 | 1.12s
+Epoch  64/100 | Train: 0.002393 | Val: 0.000923 | LR: 1.00e-04 | 1.14s
+Epoch  65/100 | Train: 0.002367 | Val: 0.000966 | LR: 1.00e-04 | 1.25s
+Epoch  66/100 | Train: 0.002302 | Val: 0.000970 | LR: 1.00e-04 | 1.15s
+Epoch  67/100 | Train: 0.002222 | Val: 0.000852 | LR: 1.00e-04 | 1.28s
+Epoch  68/100 | Train: 0.002168 | Val: 0.000922 | LR: 1.00e-04 | 1.41s
+Epoch  69/100 | Train: 0.002173 | Val: 0.000923 | LR: 1.00e-04 | 2.27s
+Epoch  70/100 | Train: 0.002126 | Val: 0.000829 | LR: 1.00e-04 | 1.18s
+Epoch  71/100 | Train: 0.002018 | Val: 0.000823 | LR: 1.00e-04 | 1.20s
+Epoch  72/100 | Train: 0.002014 | Val: 0.000795 | LR: 1.00e-04 | 1.44s
+Epoch  73/100 | Train: 0.002003 | Val: 0.000756 | LR: 1.00e-04 | 1.47s
+Epoch  74/100 | Train: 0.001941 | Val: 0.000781 | LR: 1.00e-04 | 1.35s
+Epoch  75/100 | Train: 0.001855 | Val: 0.000705 | LR: 1.00e-04 | 1.37s
+Epoch  76/100 | Train: 0.001811 | Val: 0.000743 | LR: 1.00e-04 | 1.36s
+Epoch  77/100 | Train: 0.001804 | Val: 0.000672 | LR: 1.00e-04 | 1.48s
+Epoch  78/100 | Train: 0.001803 | Val: 0.000646 | LR: 1.00e-04 | 1.36s
+Epoch  79/100 | Train: 0.001735 | Val: 0.000642 | LR: 1.00e-04 | 1.32s
+Epoch  80/100 | Train: 0.001755 | Val: 0.000716 | LR: 1.00e-04 | 1.35s
+Epoch  81/100 | Train: 0.001754 | Val: 0.000669 | LR: 1.00e-04 | 1.50s
+Epoch  82/100 | Train: 0.001732 | Val: 0.000617 | LR: 1.00e-04 | 1.37s
+Epoch  83/100 | Train: 0.001609 | Val: 0.000613 | LR: 1.00e-04 | 1.29s
+Epoch  84/100 | Train: 0.001641 | Val: 0.000622 | LR: 1.00e-04 | 1.46s
+Epoch  85/100 | Train: 0.001606 | Val: 0.000587 | LR: 1.00e-04 | 1.37s
+Epoch  86/100 | Train: 0.001584 | Val: 0.000585 | LR: 1.00e-04 | 1.29s
+Epoch  87/100 | Train: 0.001563 | Val: 0.000604 | LR: 1.00e-04 | 1.32s
+Epoch  88/100 | Train: 0.001549 | Val: 0.000597 | LR: 1.00e-04 | 1.45s
+Epoch  89/100 | Train: 0.001449 | Val: 0.000585 | LR: 1.00e-04 | 1.40s
+Epoch  90/100 | Train: 0.001524 | Val: 0.000546 | LR: 1.00e-04 | 1.36s
+Epoch  91/100 | Train: 0.001476 | Val: 0.000527 | LR: 1.00e-04 | 1.20s
+Epoch  92/100 | Train: 0.001453 | Val: 0.000517 | LR: 1.00e-04 | 1.35s
+Epoch  93/100 | Train: 0.001455 | Val: 0.000496 | LR: 1.00e-04 | 1.29s
+Epoch  94/100 | Train: 0.001419 | Val: 0.000578 | LR: 1.00e-04 | 1.24s
+Epoch  95/100 | Train: 0.001413 | Val: 0.000524 | LR: 1.00e-04 | 1.18s
+Epoch  96/100 | Train: 0.001355 | Val: 0.000535 | LR: 1.00e-04 | 1.31s
+Epoch  97/100 | Train: 0.001385 | Val: 0.000502 | LR: 1.00e-04 | 1.24s
+Epoch  98/100 | Train: 0.001375 | Val: 0.000471 | LR: 1.00e-04 | 1.28s
+Epoch  99/100 | Train: 0.001385 | Val: 0.000465 | LR: 1.00e-04 | 1.34s
+Epoch 100/100 | Train: 0.001352 | Val: 0.000478 | LR: 1.00e-04 | 1.88s
+✅ Training completed in 138.62s
+Best validation loss: 0.000465
+Final best model metrics - MSE: 0.000467, MAE: 0.016139, QLIKE: 0.005086, R²: 0.9044
+Results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250717_233432\training_results.pth
+Best model saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250717_233432\best_model.pth
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-07-17 23:32:17
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250717_233217
+Config: config.yaml
+Epochs: 20, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training data: X[3088, 1, 8, 11], y[3088, 1, 8, 11]
+Validation data: X[772, 1, 8, 11], y[772, 1, 8, 11]
+Using MSE (L2) loss
+Model parameters: 11,905
+Starting training loop...
+Epoch   1/20 | Train: 3.317347 | Val: 0.934720 | LR: 1.00e-04 | 1.47s
+Epoch   2/20 | Train: 0.600358 | Val: 0.225506 | LR: 1.00e-04 | 1.39s
+Epoch   3/20 | Train: 0.208340 | Val: 0.109595 | LR: 1.00e-04 | 1.32s
+Epoch   4/20 | Train: 0.107286 | Val: 0.056531 | LR: 1.00e-04 | 1.18s
+Epoch   5/20 | Train: 0.066650 | Val: 0.040285 | LR: 1.00e-04 | 1.23s
+Epoch   6/20 | Train: 0.050101 | Val: 0.028509 | LR: 1.00e-04 | 1.20s
+Epoch   7/20 | Train: 0.037487 | Val: 0.021957 | LR: 1.00e-04 | 1.38s
+Epoch   8/20 | Train: 0.030122 | Val: 0.016904 | LR: 1.00e-04 | 1.21s
+Epoch   9/20 | Train: 0.026010 | Val: 0.014923 | LR: 1.00e-04 | 1.26s
+Epoch  10/20 | Train: 0.022042 | Val: 0.012053 | LR: 1.00e-04 | 1.20s
+Epoch  11/20 | Train: 0.019520 | Val: 0.010725 | LR: 1.00e-04 | 1.35s
+Epoch  12/20 | Train: 0.017676 | Val: 0.009125 | LR: 1.00e-04 | 1.21s
+Epoch  13/20 | Train: 0.015718 | Val: 0.008261 | LR: 1.00e-04 | 1.22s
+Epoch  14/20 | Train: 0.014192 | Val: 0.007076 | LR: 1.00e-04 | 1.24s
+Epoch  15/20 | Train: 0.013046 | Val: 0.006677 | LR: 1.00e-04 | 1.34s
+Epoch  16/20 | Train: 0.011808 | Val: 0.006024 | LR: 1.00e-04 | 1.26s
+Epoch  17/20 | Train: 0.010891 | Val: 0.005767 | LR: 1.00e-04 | 1.26s
+Epoch  18/20 | Train: 0.010130 | Val: 0.005153 | LR: 1.00e-04 | 1.23s
+Epoch  19/20 | Train: 0.009427 | Val: 0.004675 | LR: 1.00e-04 | 1.30s
+Epoch  20/20 | Train: 0.008885 | Val: 0.004703 | LR: 1.00e-04 | 1.19s
+✅ Training completed in 32.01s
+Best validation loss: 0.004675
+Final best model metrics - MSE: 0.004668, MAE: 0.051186, QLIKE: 31054.154297, R²: 0.0438
+Results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250717_233217\training_results.pth
+Best model saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250717_233217\best_model.pth
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-07-17 23:13:36
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250717_231336
+Config: config.yaml
+Epochs: 20, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training data: X[3088, 1, 8, 11], y[3088, 1, 8, 11]
+Validation data: X[772, 1, 8, 11], y[772, 1, 8, 11]
+Using MSE (L2) loss
+Model parameters: 11,905
+Starting training loop...
+Epoch   1/20 | Train: 4.975286 | Val: 1.421080 | LR: 1.00e-04 | 2.11s
+Epoch   2/20 | Train: 0.843250 | Val: 0.341060 | LR: 1.00e-04 | 1.69s
+Epoch   3/20 | Train: 0.295865 | Val: 0.122764 | LR: 1.00e-04 | 1.38s
+Epoch   4/20 | Train: 0.162154 | Val: 0.078680 | LR: 1.00e-04 | 1.33s
+Epoch   5/20 | Train: 0.102541 | Val: 0.055402 | LR: 1.00e-04 | 1.29s
+Epoch   6/20 | Train: 0.073256 | Val: 0.027934 | LR: 1.00e-04 | 1.40s
+Epoch   7/20 | Train: 0.055612 | Val: 0.025375 | LR: 1.00e-04 | 2.16s
+Epoch   8/20 | Train: 0.044777 | Val: 0.018723 | LR: 1.00e-04 | 1.35s
+Epoch   9/20 | Train: 0.036426 | Val: 0.015388 | LR: 1.00e-04 | 1.34s
+Epoch  10/20 | Train: 0.030913 | Val: 0.013690 | LR: 1.00e-04 | 1.21s
+Epoch  11/20 | Train: 0.026676 | Val: 0.013746 | LR: 1.00e-04 | 1.20s
+Epoch  12/20 | Train: 0.023750 | Val: 0.010133 | LR: 1.00e-04 | 1.30s
+Epoch  13/20 | Train: 0.021407 | Val: 0.009220 | LR: 1.00e-04 | 1.26s
+Epoch  14/20 | Train: 0.019526 | Val: 0.008181 | LR: 1.00e-04 | 1.32s
+Epoch  15/20 | Train: 0.017302 | Val: 0.008506 | LR: 1.00e-04 | 1.26s
+Epoch  16/20 | Train: 0.016604 | Val: 0.008036 | LR: 1.00e-04 | 1.22s
+Epoch  17/20 | Train: 0.014794 | Val: 0.006008 | LR: 1.00e-04 | 1.19s
+Epoch  18/20 | Train: 0.013857 | Val: 0.006354 | LR: 1.00e-04 | 1.31s
+Epoch  19/20 | Train: 0.013129 | Val: 0.005235 | LR: 1.00e-04 | 1.26s
+Epoch  20/20 | Train: 0.012210 | Val: 0.005389 | LR: 1.00e-04 | 1.19s
+✅ Training completed in 31.33s
+Best validation loss: 0.005235
+Final best model metrics - MSE: 0.005242, MAE: 0.055569, QLIKE: 150656.234375, R²: 1.9797
+Results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250717_231336\training_results.pth
+Best model saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250717_231336\best_model.pth
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-07-17 23:05:22
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250717_230522
+Config: config.yaml
+Epochs: 20, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training data: X[3088, 1, 8, 11], y[3088, 1, 8, 11]
+Validation data: X[772, 1, 8, 11], y[772, 1, 8, 11]
+Using MSE (L2) loss
+Model parameters: 11,905
+Starting training loop...
+Epoch   1/20 | Train: 3.654941 | Val: 0.976410 | LR: 1.00e-04 | 1.48s
+Epoch   2/20 | Train: 0.644344 | Val: 0.222524 | LR: 1.00e-04 | 1.30s
+Epoch   3/20 | Train: 0.225139 | Val: 0.085391 | LR: 1.00e-04 | 1.38s
+Epoch   4/20 | Train: 0.110212 | Val: 0.048514 | LR: 1.00e-04 | 1.26s
+Epoch   5/20 | Train: 0.066343 | Val: 0.031436 | LR: 1.00e-04 | 1.24s
+Epoch   6/20 | Train: 0.045849 | Val: 0.022587 | LR: 1.00e-04 | 1.27s
+Epoch   7/20 | Train: 0.034666 | Val: 0.018137 | LR: 1.00e-04 | 1.52s
+Epoch   8/20 | Train: 0.028304 | Val: 0.014960 | LR: 1.00e-04 | 1.42s
+Epoch   9/20 | Train: 0.024143 | Val: 0.013049 | LR: 1.00e-04 | 1.28s
+Epoch  10/20 | Train: 0.021006 | Val: 0.010517 | LR: 1.00e-04 | 1.31s
+Epoch  11/20 | Train: 0.017847 | Val: 0.008947 | LR: 1.00e-04 | 1.29s
+Epoch  12/20 | Train: 0.016157 | Val: 0.008555 | LR: 1.00e-04 | 1.25s
+Epoch  13/20 | Train: 0.014434 | Val: 0.007499 | LR: 1.00e-04 | 1.24s
+Epoch  14/20 | Train: 0.013431 | Val: 0.006665 | LR: 1.00e-04 | 1.40s
+Epoch  15/20 | Train: 0.011811 | Val: 0.005633 | LR: 1.00e-04 | 1.92s
+Epoch  16/20 | Train: 0.011344 | Val: 0.005398 | LR: 1.00e-04 | 1.23s
+Epoch  17/20 | Train: 0.010430 | Val: 0.005336 | LR: 1.00e-04 | 1.22s
+Epoch  18/20 | Train: 0.009756 | Val: 0.004562 | LR: 1.00e-04 | 1.23s
+Epoch  19/20 | Train: 0.008954 | Val: 0.004824 | LR: 1.00e-04 | 1.57s
+Epoch  20/20 | Train: 0.008284 | Val: 0.004144 | LR: 1.00e-04 | 1.27s
+✅ Training completed in 31.14s
+Best validation loss: 0.004144
+Final best model metrics - MSE: 0.004116, MAE: 0.049277, QLIKE: 32974.644531, R²: 1.7056
+Results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250717_230522\training_results.pth
+Best model saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250717_230522\best_model.pth
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-07-17 22:34:11
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250717_223411
+Config: config.yaml
+Epochs: 20, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training data: X[3088, 1, 8, 11], y[3088, 1, 8, 11]
+Validation data: X[772, 1, 8, 11], y[772, 1, 8, 11]
+Using MSE (L2) loss
+Model parameters: 11,905
+Starting training loop...
+Epoch   1/20 | Train: 4.903915 | Val: 0.860254 | LR: 1.00e-04 | 1.55s
+Epoch   2/20 | Train: 0.622012 | Val: 0.204727 | LR: 1.00e-04 | 1.36s
+Epoch   3/20 | Train: 0.221062 | Val: 0.079142 | LR: 1.00e-04 | 1.28s
+Epoch   4/20 | Train: 0.110642 | Val: 0.042077 | LR: 1.00e-04 | 1.51s
+Epoch   5/20 | Train: 0.070602 | Val: 0.028840 | LR: 1.00e-04 | 1.32s
+Epoch   6/20 | Train: 0.049435 | Val: 0.022680 | LR: 1.00e-04 | 1.30s
+Epoch   7/20 | Train: 0.037864 | Val: 0.016035 | LR: 1.00e-04 | 1.36s
+Epoch   8/20 | Train: 0.030933 | Val: 0.013259 | LR: 1.00e-04 | 1.40s
+Epoch   9/20 | Train: 0.025958 | Val: 0.010538 | LR: 1.00e-04 | 1.19s
+Epoch  10/20 | Train: 0.022779 | Val: 0.010919 | LR: 1.00e-04 | 1.26s
+Epoch  11/20 | Train: 0.019957 | Val: 0.008214 | LR: 1.00e-04 | 1.32s
+Epoch  12/20 | Train: 0.017950 | Val: 0.007752 | LR: 1.00e-04 | 1.32s
+Epoch  13/20 | Train: 0.015727 | Val: 0.007024 | LR: 1.00e-04 | 1.28s
+Epoch  14/20 | Train: 0.014387 | Val: 0.006001 | LR: 1.00e-04 | 1.20s
+Epoch  15/20 | Train: 0.013644 | Val: 0.006022 | LR: 1.00e-04 | 1.32s
+Epoch  16/20 | Train: 0.012244 | Val: 0.005162 | LR: 1.00e-04 | 1.23s
+Epoch  17/20 | Train: 0.011569 | Val: 0.004966 | LR: 1.00e-04 | 1.22s
+Epoch  18/20 | Train: 0.010567 | Val: 0.004462 | LR: 1.00e-04 | 1.84s
+Epoch  19/20 | Train: 0.009878 | Val: 0.004284 | LR: 1.00e-04 | 1.35s
+Epoch  20/20 | Train: 0.009462 | Val: 0.004029 | LR: 1.00e-04 | 1.26s
+✅ Training completed in 29.11s
+Best validation loss: 0.004029
+Results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250717_223411\training_results.pth
+Best model saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250717_223411\best_model.pth
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-07-17 22:29:07
+Model folder: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\Results\models\20250717_222907
+Config: config.yaml
+Epochs: 20, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training data: X[3088, 1, 8, 11], y[3088, 1, 8, 11]
+Validation data: X[772, 1, 8, 11], y[772, 1, 8, 11]
+Using MSE (L2) loss
+Model parameters: 11,905
+Starting training loop...
+Epoch   1/20 | Train: 7.279608 | Val: 1.863485 | LR: 1.00e-04 | 1.60s
+Epoch   2/20 | Train: 1.111616 | Val: 0.437900 | LR: 1.00e-04 | 1.40s
+Epoch   3/20 | Train: 0.395354 | Val: 0.176857 | LR: 1.00e-04 | 1.81s
+Epoch   4/20 | Train: 0.202724 | Val: 0.098247 | LR: 1.00e-04 | 1.21s
+Epoch   5/20 | Train: 0.123704 | Val: 0.062345 | LR: 1.00e-04 | 1.37s
+Epoch   6/20 | Train: 0.082413 | Val: 0.039938 | LR: 1.00e-04 | 1.33s
+Epoch   7/20 | Train: 0.059936 | Val: 0.032392 | LR: 1.00e-04 | 1.51s
+Epoch   8/20 | Train: 0.047491 | Val: 0.025286 | LR: 1.00e-04 | 1.34s
+Epoch   9/20 | Train: 0.040008 | Val: 0.020507 | LR: 1.00e-04 | 1.36s
+Epoch  10/20 | Train: 0.033391 | Val: 0.016912 | LR: 1.00e-04 | 1.35s
+Epoch  11/20 | Train: 0.028651 | Val: 0.015499 | LR: 1.00e-04 | 1.36s
+Epoch  12/20 | Train: 0.024295 | Val: 0.013200 | LR: 1.00e-04 | 1.24s
+Epoch  13/20 | Train: 0.022325 | Val: 0.011890 | LR: 1.00e-04 | 1.23s
+Epoch  14/20 | Train: 0.020422 | Val: 0.011013 | LR: 1.00e-04 | 1.40s
+Epoch  15/20 | Train: 0.018041 | Val: 0.009315 | LR: 1.00e-04 | 1.34s
+Epoch  16/20 | Train: 0.016787 | Val: 0.008209 | LR: 1.00e-04 | 1.27s
+Epoch  17/20 | Train: 0.015444 | Val: 0.007673 | LR: 1.00e-04 | 1.25s
+Epoch  18/20 | Train: 0.014239 | Val: 0.006314 | LR: 1.00e-04 | 1.23s
+Epoch  19/20 | Train: 0.013096 | Val: 0.006288 | LR: 1.00e-04 | 2.10s
+Epoch  20/20 | Train: 0.012257 | Val: 0.005434 | LR: 1.00e-04 | 1.24s
+✅ Training completed in 30.76s
+Best validation loss: 0.005434
+Results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\Results\models\20250717_222907\training_results.pth
+Best model saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\Results\models\20250717_222907\best_model.pth
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-07-17 21:44:21
+Config: config.yaml
+Epochs: 100, Batch size: 32, LR: 0.0001
+Gradient clipping: 1.0
+Weight initialization: kaiming_uniform (gain: 1.0)
+Device: cpu
+Loading pre-split data...
+Training data: X[3088, 1, 8, 11], y[3088, 1, 8, 11]
+Validation data: X[772, 1, 8, 11], y[772, 1, 8, 11]
+Using MSE (L2) loss
+Model parameters: 11,905
+Starting training loop...
+Epoch   1/100 | Train: 4.792160 | Val: 1.246604 | LR: 1.00e-04 | 1.85s
+Epoch   2/100 | Train: 1.058908 | Val: 0.498064 | LR: 1.00e-04 | 1.93s
+Epoch   3/100 | Train: 0.424905 | Val: 0.226676 | LR: 1.00e-04 | 1.21s
+Epoch   4/100 | Train: 0.221830 | Val: 0.122604 | LR: 1.00e-04 | 1.30s
+Epoch   5/100 | Train: 0.135228 | Val: 0.083189 | LR: 1.00e-04 | 1.20s
+Epoch   6/100 | Train: 0.095379 | Val: 0.056113 | LR: 1.00e-04 | 1.32s
+Epoch   7/100 | Train: 0.071737 | Val: 0.045350 | LR: 1.00e-04 | 1.21s
+Epoch   8/100 | Train: 0.057584 | Val: 0.034793 | LR: 1.00e-04 | 1.20s
+Epoch   9/100 | Train: 0.048356 | Val: 0.028791 | LR: 1.00e-04 | 1.18s
+Epoch  10/100 | Train: 0.040688 | Val: 0.028422 | LR: 1.00e-04 | 1.13s
+Epoch  11/100 | Train: 0.035163 | Val: 0.022397 | LR: 1.00e-04 | 1.31s
+Epoch  12/100 | Train: 0.031039 | Val: 0.022213 | LR: 1.00e-04 | 1.24s
+Epoch  13/100 | Train: 0.027446 | Val: 0.016766 | LR: 1.00e-04 | 1.20s
+Epoch  14/100 | Train: 0.025072 | Val: 0.016053 | LR: 1.00e-04 | 1.29s
+Epoch  15/100 | Train: 0.022789 | Val: 0.014020 | LR: 1.00e-04 | 1.33s
+Epoch  16/100 | Train: 0.020982 | Val: 0.013889 | LR: 1.00e-04 | 1.17s
+Epoch  17/100 | Train: 0.019291 | Val: 0.011351 | LR: 1.00e-04 | 1.19s
+Epoch  18/100 | Train: 0.018400 | Val: 0.011220 | LR: 1.00e-04 | 1.21s
+Epoch  19/100 | Train: 0.016412 | Val: 0.009790 | LR: 1.00e-04 | 1.30s
+Epoch  20/100 | Train: 0.015602 | Val: 0.009829 | LR: 1.00e-04 | 1.24s
+Epoch  21/100 | Train: 0.014519 | Val: 0.009170 | LR: 1.00e-04 | 1.18s
+Epoch  22/100 | Train: 0.013904 | Val: 0.008880 | LR: 1.00e-04 | 1.17s
+Epoch  23/100 | Train: 0.012810 | Val: 0.008377 | LR: 1.00e-04 | 1.29s
+Epoch  24/100 | Train: 0.012298 | Val: 0.008158 | LR: 1.00e-04 | 1.23s
+Epoch  25/100 | Train: 0.011884 | Val: 0.007280 | LR: 1.00e-04 | 1.22s
+Epoch  26/100 | Train: 0.010963 | Val: 0.006657 | LR: 1.00e-04 | 1.22s
+Epoch  27/100 | Train: 0.010673 | Val: 0.006178 | LR: 1.00e-04 | 1.28s
+Epoch  28/100 | Train: 0.010384 | Val: 0.006199 | LR: 1.00e-04 | 1.26s
+Epoch  29/100 | Train: 0.009610 | Val: 0.005589 | LR: 1.00e-04 | 1.20s
+Epoch  30/100 | Train: 0.008999 | Val: 0.005597 | LR: 1.00e-04 | 1.18s
+Epoch  31/100 | Train: 0.008665 | Val: 0.005260 | LR: 1.00e-04 | 1.16s
+Epoch  32/100 | Train: 0.008450 | Val: 0.004576 | LR: 1.00e-04 | 1.28s
+Epoch  33/100 | Train: 0.007988 | Val: 0.004896 | LR: 1.00e-04 | 1.20s
+Epoch  34/100 | Train: 0.007718 | Val: 0.004349 | LR: 1.00e-04 | 1.11s
+Epoch  35/100 | Train: 0.007333 | Val: 0.004346 | LR: 1.00e-04 | 1.19s
+Epoch  36/100 | Train: 0.007136 | Val: 0.004182 | LR: 1.00e-04 | 1.28s
+Epoch  37/100 | Train: 0.006813 | Val: 0.003772 | LR: 1.00e-04 | 1.21s
+Epoch  38/100 | Train: 0.006464 | Val: 0.003733 | LR: 1.00e-04 | 1.15s
+Epoch  39/100 | Train: 0.006307 | Val: 0.003618 | LR: 1.00e-04 | 1.17s
+Epoch  40/100 | Train: 0.005993 | Val: 0.003371 | LR: 1.00e-04 | 1.22s
+Epoch  41/100 | Train: 0.005766 | Val: 0.003340 | LR: 1.00e-04 | 1.23s
+Epoch  42/100 | Train: 0.005658 | Val: 0.002714 | LR: 1.00e-04 | 1.20s
+Epoch  43/100 | Train: 0.005521 | Val: 0.003133 | LR: 1.00e-04 | 1.19s
+Epoch  44/100 | Train: 0.005445 | Val: 0.002631 | LR: 1.00e-04 | 1.23s
+Epoch  45/100 | Train: 0.005105 | Val: 0.002499 | LR: 1.00e-04 | 1.38s
+Epoch  46/100 | Train: 0.004938 | Val: 0.002681 | LR: 1.00e-04 | 1.16s
+Epoch  47/100 | Train: 0.004795 | Val: 0.002436 | LR: 1.00e-04 | 1.13s
+Epoch  48/100 | Train: 0.004743 | Val: 0.002358 | LR: 1.00e-04 | 1.22s
+Epoch  49/100 | Train: 0.004375 | Val: 0.002322 | LR: 1.00e-04 | 1.34s
+Epoch  50/100 | Train: 0.004419 | Val: 0.002153 | LR: 1.00e-04 | 1.21s
+Epoch  51/100 | Train: 0.004306 | Val: 0.002209 | LR: 1.00e-04 | 2.01s
+Epoch  52/100 | Train: 0.004066 | Val: 0.001940 | LR: 1.00e-04 | 1.70s
+Epoch  53/100 | Train: 0.004142 | Val: 0.001944 | LR: 1.00e-04 | 1.33s
+Epoch  54/100 | Train: 0.004008 | Val: 0.002049 | LR: 1.00e-04 | 1.17s
+Epoch  55/100 | Train: 0.003816 | Val: 0.001945 | LR: 1.00e-04 | 1.22s
+Epoch  56/100 | Train: 0.003641 | Val: 0.001766 | LR: 1.00e-04 | 1.21s
+Epoch  57/100 | Train: 0.003626 | Val: 0.001823 | LR: 1.00e-04 | 1.29s
+Epoch  58/100 | Train: 0.003490 | Val: 0.001593 | LR: 1.00e-04 | 1.23s
+Epoch  59/100 | Train: 0.003514 | Val: 0.001621 | LR: 1.00e-04 | 1.20s
+Epoch  60/100 | Train: 0.003308 | Val: 0.001634 | LR: 1.00e-04 | 1.17s
+Epoch  61/100 | Train: 0.003329 | Val: 0.001620 | LR: 1.00e-04 | 1.31s
+Epoch  62/100 | Train: 0.003203 | Val: 0.001550 | LR: 1.00e-04 | 1.22s
+Epoch  63/100 | Train: 0.003179 | Val: 0.001724 | LR: 1.00e-04 | 1.17s
+Epoch  64/100 | Train: 0.002986 | Val: 0.001645 | LR: 1.00e-04 | 1.16s
+Epoch  65/100 | Train: 0.002969 | Val: 0.001559 | LR: 1.00e-04 | 1.26s
+Epoch  66/100 | Train: 0.002884 | Val: 0.001442 | LR: 1.00e-04 | 1.18s
+Epoch  67/100 | Train: 0.002798 | Val: 0.001515 | LR: 1.00e-04 | 1.19s
+Epoch  68/100 | Train: 0.002799 | Val: 0.001426 | LR: 1.00e-04 | 1.18s
+Epoch  69/100 | Train: 0.002781 | Val: 0.001345 | LR: 1.00e-04 | 1.52s
+Epoch  70/100 | Train: 0.002610 | Val: 0.001331 | LR: 1.00e-04 | 1.19s
+Epoch  71/100 | Train: 0.002646 | Val: 0.001355 | LR: 1.00e-04 | 1.17s
+Epoch  72/100 | Train: 0.002605 | Val: 0.001255 | LR: 1.00e-04 | 1.18s
+Epoch  73/100 | Train: 0.002533 | Val: 0.001195 | LR: 1.00e-04 | 1.19s
+Epoch  74/100 | Train: 0.002478 | Val: 0.001131 | LR: 1.00e-04 | 1.31s
+Epoch  75/100 | Train: 0.002547 | Val: 0.001228 | LR: 1.00e-04 | 1.25s
+Epoch  76/100 | Train: 0.002336 | Val: 0.001223 | LR: 1.00e-04 | 1.19s
+Epoch  77/100 | Train: 0.002291 | Val: 0.001237 | LR: 1.00e-04 | 1.19s
+Epoch  78/100 | Train: 0.002420 | Val: 0.001286 | LR: 1.00e-04 | 1.31s
+Epoch  79/100 | Train: 0.002314 | Val: 0.001075 | LR: 1.00e-04 | 1.19s
+Epoch  80/100 | Train: 0.002267 | Val: 0.001032 | LR: 1.00e-04 | 1.23s
+Epoch  81/100 | Train: 0.002224 | Val: 0.001041 | LR: 1.00e-04 | 1.21s
+Epoch  82/100 | Train: 0.002202 | Val: 0.001025 | LR: 1.00e-04 | 1.31s
+Epoch  83/100 | Train: 0.002125 | Val: 0.000933 | LR: 1.00e-04 | 1.19s
+Epoch  84/100 | Train: 0.002076 | Val: 0.001010 | LR: 1.00e-04 | 1.17s
+Epoch  85/100 | Train: 0.002073 | Val: 0.000940 | LR: 1.00e-04 | 1.15s
+Epoch  86/100 | Train: 0.002032 | Val: 0.000983 | LR: 1.00e-04 | 1.26s
+Epoch  87/100 | Train: 0.002016 | Val: 0.000916 | LR: 1.00e-04 | 1.22s
+Epoch  88/100 | Train: 0.002012 | Val: 0.001025 | LR: 1.00e-04 | 1.20s
+Epoch  89/100 | Train: 0.001985 | Val: 0.000937 | LR: 1.00e-04 | 1.14s
+Epoch  90/100 | Train: 0.001875 | Val: 0.000824 | LR: 1.00e-04 | 1.18s
+Epoch  91/100 | Train: 0.001866 | Val: 0.000863 | LR: 1.00e-04 | 1.29s
+Epoch  92/100 | Train: 0.001860 | Val: 0.000799 | LR: 1.00e-04 | 1.21s
+Epoch  93/100 | Train: 0.001832 | Val: 0.000897 | LR: 1.00e-04 | 1.20s
+Epoch  94/100 | Train: 0.001849 | Val: 0.000823 | LR: 1.00e-04 | 1.14s
+Epoch  95/100 | Train: 0.001796 | Val: 0.000795 | LR: 1.00e-04 | 1.27s
+Epoch  96/100 | Train: 0.001792 | Val: 0.000726 | LR: 1.00e-04 | 1.23s
+Epoch  97/100 | Train: 0.001730 | Val: 0.000766 | LR: 1.00e-04 | 1.18s
+Epoch  98/100 | Train: 0.001726 | Val: 0.000785 | LR: 1.00e-04 | 1.18s
+Epoch  99/100 | Train: 0.001714 | Val: 0.000811 | LR: 1.00e-04 | 1.91s
+Epoch 100/100 | Train: 0.001705 | Val: 0.000743 | LR: 1.00e-04 | 1.23s
+✅ Training completed in 128.91s
+Best validation loss: 0.000726
+Results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\training_results.pth
+Best model saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\best_model.pth
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-07-17 21:05:56
+Config: config.yaml
+Epochs: 100, Batch size: 32, LR: 0.001
+Device: cpu
+Loading pre-split data...
+Training data: X[3088, 1, 8, 11], y[3088, 1, 8, 11]
+Validation data: X[772, 1, 8, 11], y[772, 1, 8, 11]
+Using MSE (L2) loss
+Model parameters: 11,905
+Starting training loop...
+Epoch   1/100 | Train: 0.021983 | Val: 0.002028 | LR: 1.00e-03 | 1.40s
+Epoch   2/100 | Train: 0.002269 | Val: 0.000826 | LR: 1.00e-03 | 1.29s
+Epoch   3/100 | Train: 0.001732 | Val: 0.000602 | LR: 1.00e-03 | 1.19s
+Epoch   4/100 | Train: 0.001379 | Val: 0.000493 | LR: 1.00e-03 | 1.09s
+Epoch   5/100 | Train: 0.001392 | Val: 0.000627 | LR: 1.00e-03 | 1.16s
+Epoch   6/100 | Train: 0.001387 | Val: 0.000490 | LR: 1.00e-03 | 1.14s
+Epoch   7/100 | Train: 0.001273 | Val: 0.000561 | LR: 1.00e-03 | 1.25s
+Epoch   8/100 | Train: 0.001151 | Val: 0.000359 | LR: 1.00e-03 | 1.19s
+Epoch   9/100 | Train: 0.001051 | Val: 0.000457 | LR: 1.00e-03 | 1.10s
+Epoch  10/100 | Train: 0.001106 | Val: 0.000318 | LR: 1.00e-03 | 1.14s
+Epoch  11/100 | Train: 0.001098 | Val: 0.000662 | LR: 1.00e-03 | 1.26s
+Epoch  12/100 | Train: 0.001017 | Val: 0.000296 | LR: 1.00e-03 | 1.16s
+Epoch  13/100 | Train: 0.001029 | Val: 0.000334 | LR: 1.00e-03 | 1.09s
+Epoch  14/100 | Train: 0.001064 | Val: 0.000537 | LR: 1.00e-03 | 1.10s
+Epoch  15/100 | Train: 0.000968 | Val: 0.000275 | LR: 1.00e-03 | 1.12s
+Epoch  16/100 | Train: 0.000992 | Val: 0.000404 | LR: 1.00e-03 | 1.27s
+Epoch  17/100 | Train: 0.000955 | Val: 0.000320 | LR: 1.00e-03 | 1.11s
+Early stopping triggered at epoch 17
+✅ Training completed in 23.74s
+Best validation loss: 0.000275
+Results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\training_results.pth
+Best model saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\best_model.pth
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-07-17 16:30:07
+Config: config.yaml
+Epochs: 100, Batch size: 16, LR: 0.001
+Device: cpu
+Loading pre-split data...
+Training data: X[3088, 1, 8, 11], y[3088, 1, 8, 11]
+Validation data: X[772, 1, 8, 11], y[772, 1, 8, 11]
+Using MSE (L2) loss
+Model parameters: 11,905
+Starting training loop...
+Epoch   1/100 | Train: 0.011521 | Val: 0.000933 | LR: 1.00e-03 | 2.04s
+Epoch   2/100 | Train: 0.001701 | Val: 0.000532 | LR: 1.00e-03 | 2.00s
+Epoch   3/100 | Train: 0.001365 | Val: 0.000498 | LR: 1.00e-03 | 1.97s
+Epoch   4/100 | Train: 0.001249 | Val: 0.000435 | LR: 1.00e-03 | 2.63s
+Epoch   5/100 | Train: 0.001107 | Val: 0.000381 | LR: 1.00e-03 | 1.98s
+Epoch   6/100 | Train: 0.001161 | Val: 0.000316 | LR: 1.00e-03 | 1.87s
+Epoch   7/100 | Train: 0.001071 | Val: 0.000312 | LR: 1.00e-03 | 2.02s
+Epoch   8/100 | Train: 0.001004 | Val: 0.000263 | LR: 1.00e-03 | 1.96s
+Epoch   9/100 | Train: 0.001072 | Val: 0.000288 | LR: 1.00e-03 | 1.90s
+Epoch  10/100 | Train: 0.000988 | Val: 0.000356 | LR: 1.00e-03 | 1.98s
+Epoch  11/100 | Train: 0.000959 | Val: 0.000456 | LR: 1.00e-03 | 1.91s
+Early stopping triggered at epoch 11
+✅ Training completed in 24.90s
+Best validation loss: 0.000263
+Results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\training_results.pth
+Best model saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\best_model.pth
+________________________________________________________________________
+🚀 STARTING IV FORECASTING MODEL TRAINING
+Training started: 2025-07-17 16:25:13
+Config: config.yaml
+Epochs: 100, Batch size: 16, LR: 0.001
+Device: cpu
+Loading pre-split data...
+Training data: X[3088, 1, 8, 11], y[3088, 1, 8, 11]
+Validation data: X[772, 1, 8, 11], y[772, 1, 8, 11]
+Using MSE (L2) loss
+Model parameters: 11,905
+Starting training loop...
+Epoch   1/100 | Train: 0.016230 | Val: 0.000906 | LR: 1.00e-03 | 2.00s
+Epoch   2/100 | Train: 0.001825 | Val: 0.000446 | LR: 1.00e-03 | 2.13s
+Epoch   3/100 | Train: 0.001446 | Val: 0.000464 | LR: 1.00e-03 | 1.79s
+Epoch   4/100 | Train: 0.001309 | Val: 0.000311 | LR: 1.00e-03 | 1.78s
+Epoch   5/100 | Train: 0.001206 | Val: 0.000299 | LR: 1.00e-03 | 1.85s
+Epoch   6/100 | Train: 0.001133 | Val: 0.000381 | LR: 1.00e-03 | 1.86s
+Epoch   7/100 | Train: 0.001147 | Val: 0.000301 | LR: 1.00e-03 | 1.76s
+Epoch   8/100 | Train: 0.001055 | Val: 0.000383 | LR: 1.00e-03 | 1.95s
+Epoch   9/100 | Train: 0.000985 | Val: 0.000259 | LR: 1.00e-03 | 1.92s
+Epoch  10/100 | Train: 0.000993 | Val: 0.000290 | LR: 1.00e-03 | 2.09s
+Epoch  11/100 | Train: 0.000939 | Val: 0.000279 | LR: 1.00e-03 | 2.78s
+Early stopping triggered at epoch 11
+✅ Training completed in 24.56s
+Best validation loss: 0.000259
+Best model saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\best_model.pth
+Results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\training_results.pth
+________________________________________________________________________

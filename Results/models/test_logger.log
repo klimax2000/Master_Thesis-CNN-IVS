@@ -1,0 +1,1998 @@
+Test results saved to: C:/Users/Masterarbeit/Results/models\20250905_003910\test_results.pth
+Test results saved to: C:/Users/Masterarbeit/Results/models\20250905_003904\test_results.pth
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-09-05 00:48:55
+Config: tmp_test_har_NAN_nearest_neighbor_v17_iv_tensor.pt.yaml
+Device: cpu
+Selected model folder: 20250905_003910
+Using model file: best_model.pth
+Model type detected: HAR Vectorized
+Loading test data...
+Test data: X[1654, 264], y[1654, 88]
+Loading trained model...
+Initialized HAR Vectorized model from checkpoint
+HAR model was retrained on 3859 combined samples
+HAR model coefficients: 352 total
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000061
+MSE: 0.000061
+MAE: 0.004915
+QLIKE: 0.001007
+R²: 0.9796
+Test results saved to: C:/Users/Masterarbeit/Results/models\20250905_003910\test_results.pth
+✅ Testing completed in 0.13s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-09-05 00:48:48
+Config: tmp_test_har_NAN_global_median_v17_iv_tensor.pt.yaml
+Device: cpu
+Selected model folder: 20250905_003904
+Using model file: best_model.pth
+Model type detected: HAR Vectorized
+Loading test data...
+Test data: X[1654, 264], y[1654, 88]
+Loading trained model...
+Initialized HAR Vectorized model from checkpoint
+HAR model was retrained on 3859 combined samples
+HAR model coefficients: 352 total
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000057
+MSE: 0.000057
+MAE: 0.004722
+QLIKE: 0.000942
+R²: 0.9808
+Test results saved to: C:/Users/Masterarbeit/Results/models\20250905_003904\test_results.pth
+✅ Testing completed in 0.14s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-09-05 00:48:42
+Config: tmp_test_har_NAN_global_mean_v17_iv_tensor.pt.yaml
+Device: cpu
+Selected model folder: 20250905_003858
+Using model file: best_model.pth
+Model type detected: HAR Vectorized
+Loading test data...
+Test data: X[1654, 264], y[1654, 88]
+Loading trained model...
+Initialized HAR Vectorized model from checkpoint
+HAR model was retrained on 3859 combined samples
+HAR model coefficients: 352 total
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000057
+MSE: 0.000057
+MAE: 0.004716
+QLIKE: 0.000941
+R²: 0.9808
+Test results saved to: C:/Users/Masterarbeit/Results/models\20250905_003858\test_results.pth
+✅ Testing completed in 0.15s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-09-05 00:48:35
+Config: tmp_test_har_NAN_delta_median_v17_iv_tensor.pt.yaml
+Device: cpu
+Selected model folder: 20250905_003851
+Using model file: best_model.pth
+Model type detected: HAR Vectorized
+Loading test data...
+Test data: X[1654, 264], y[1654, 88]
+Loading trained model...
+Initialized HAR Vectorized model from checkpoint
+HAR model was retrained on 3859 combined samples
+HAR model coefficients: 352 total
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000061
+MSE: 0.000061
+MAE: 0.004915
+QLIKE: 0.001007
+R²: 0.9796
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250905_003851\test_results.pth
+✅ Testing completed in 0.14s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-09-05 00:48:29
+Config: tmp_test_har_NAN_delta_mean_v17_iv_tensor.pt.yaml
+Device: cpu
+Selected model folder: 20250905_003845
+Using model file: best_model.pth
+Model type detected: HAR Vectorized
+Loading test data...
+Test data: X[1654, 264], y[1654, 88]
+Loading trained model...
+Initialized HAR Vectorized model from checkpoint
+HAR model was retrained on 3859 combined samples
+HAR model coefficients: 352 total
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000061
+MSE: 0.000061
+MAE: 0.004915
+QLIKE: 0.001007
+R²: 0.9796
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250905_003845\test_results.pth
+✅ Testing completed in 0.15s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-09-05 00:48:21
+Config: tmp_test_har_NAN_custom_value_100_v17_iv_tensor.pt.yaml
+Device: cpu
+Selected model folder: 20250905_003839
+Using model file: best_model.pth
+Model type detected: HAR Vectorized
+Loading test data...
+Test data: X[1654, 264], y[1654, 88]
+Loading trained model...
+Initialized HAR Vectorized model from checkpoint
+HAR model was retrained on 3859 combined samples
+HAR model coefficients: 352 total
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.163932
+MSE: 0.163932
+MAE: 0.233889
+QLIKE: 0.288428
+R²: -54.2689
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250905_003839\test_results.pth
+✅ Testing completed in 0.29s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-09-03 01:17:57
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250903_011741
+Using model file: best_model.pth
+Model type detected: HAR Vectorized
+Loading test data...
+Test data: X[1654, 264], y[1654, 88]
+Loading trained model...
+Initialized HAR Vectorized model from checkpoint
+HAR model was retrained on 3859 combined samples
+HAR model coefficients: 352 total
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000066
+MSE: 0.000066
+MAE: 0.005312
+QLIKE: 0.001112
+R²: 0.9779
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250903_011741\test_results.pth
+✅ Testing completed in 4.53s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-09-03 00:44:23
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250903_004402
+Using model file: best_model.pth
+Model type detected: HAR Vectorized
+Loading test data...
+Test data: X[1654, 264], y[1654, 88]
+Loading trained model...
+Initialized HAR Vectorized model from checkpoint
+HAR model was retrained on 3859 combined samples
+HAR model coefficients: 352 total
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000066
+MSE: 0.000066
+MAE: 0.005312
+QLIKE: 0.001112
+R²: 0.9779
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250903_004402\test_results.pth
+✅ Testing completed in 4.97s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-09-03 00:38:21
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250903_003752
+Using model file: best_model.pth
+Model type detected: HAR Vectorized
+Loading test data...
+Test data: X[1654, 264], y[1654, 88]
+Loading trained model...
+Initialized HAR Vectorized model from checkpoint
+HAR model was retrained on 3859 combined samples
+HAR model coefficients: 352 total
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000066
+MSE: 0.000066
+MAE: 0.005312
+QLIKE: 0.001112
+R²: 0.9779
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250903_003752\test_results.pth
+✅ Testing completed in 10.35s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-09-02 22:18:43
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250830_231053
+Using model file: best_model.pth
+Model type detected from checkpoint: CNN2
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN2 model
+Model trained for 2 epochs
+Best validation loss: 0.014959
+Model parameters: 19,729
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.013770
+MSE: 0.013770
+MAE: 0.102944
+QLIKE: 255.831879
+R²: -3.6502
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250830_231053\test_results.pth
+✅ Testing completed in 1.41s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-09-02 22:18:28
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250830_230916
+Using model file: best_model.pth
+Model type detected from checkpoint: CNN
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN model
+Model trained for 14 epochs
+Best validation loss: 0.011465
+Model parameters: 305
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.009920
+MSE: 0.009920
+MAE: 0.089033
+QLIKE: 0.140978
+R²: -2.3501
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250830_230916\test_results.pth
+✅ Testing completed in 1.97s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-09-02 22:16:39
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250902_205619
+Using model file: best_model.pth
+Model type detected from checkpoint: CNN2
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN2 model
+Model trained for 18 epochs
+Best validation loss: 0.000236
+Model parameters: 19,729
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000135
+MSE: 0.000135
+MAE: 0.008268
+QLIKE: 0.002914
+R²: 0.9544
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250902_205619\test_results.pth
+✅ Testing completed in 20.60s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-09-02 22:15:41
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250902_210909
+Using model file: best_model.pth
+Model type detected: HAR Vectorized
+Loading test data...
+Test data: X[1654, 264], y[1654, 88]
+Loading trained model...
+Initialized HAR Vectorized model from checkpoint
+HAR model was retrained on 3859 combined samples
+HAR model coefficients: 352 total
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000066
+MSE: 0.000066
+MAE: 0.005312
+QLIKE: 0.001112
+R²: 0.9779
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250902_210909\test_results.pth
+✅ Testing completed in 6.54s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-09-02 21:42:57
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250902_211038
+Using model file: best_model.pth
+Model type detected from checkpoint: CNN
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN model
+Model trained for 40 epochs
+Best validation loss: 0.000270
+Model parameters: 305
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000146
+MSE: 0.000146
+MAE: 0.008452
+QLIKE: 0.002793
+R²: 0.9506
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250902_211038\test_results.pth
+✅ Testing completed in 5.95s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-09-02 21:40:35
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250902_211158
+Using model file: best_model.pth
+Model type detected from checkpoint: CNN2
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN2 model
+Model trained for 18 epochs
+Best validation loss: 0.000236
+Model parameters: 19,729
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000135
+MSE: 0.000135
+MAE: 0.008268
+QLIKE: 0.002914
+R²: 0.9544
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250902_211158\test_results.pth
+✅ Testing completed in 134.04s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-09-02 21:39:46
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250830_231053
+Using model file: best_model.pth
+Model type detected from checkpoint: CNN2
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN2 model
+Model trained for 2 epochs
+Best validation loss: 0.014959
+Model parameters: 19,729
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.013770
+MSE: 0.013770
+MAE: 0.102944
+QLIKE: 255.831879
+R²: -3.6502
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250830_231053\test_results.pth
+✅ Testing completed in 8.26s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-09-02 21:28:54
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250902_211038
+Using model file: best_model.pth
+Model type detected from checkpoint: CNN
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN model
+Model trained for 40 epochs
+Best validation loss: 0.000270
+Model parameters: 305
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000146
+MSE: 0.000146
+MAE: 0.008452
+QLIKE: 0.002793
+R²: 0.9506
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250902_211038\test_results.pth
+✅ Testing completed in 3.64s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-09-02 21:28:37
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250902_211158
+Using model file: best_model.pth
+Model type detected from checkpoint: CNN2
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN2 model
+Model trained for 18 epochs
+Best validation loss: 0.000236
+Model parameters: 19,729
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000135
+MSE: 0.000135
+MAE: 0.008268
+QLIKE: 0.002914
+R²: 0.9544
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250902_211158\test_results.pth
+✅ Testing completed in 5.05s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-09-02 21:22:59
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250902_211038
+Using model file: best_model.pth
+Model type detected from checkpoint: CNN
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN model
+Model trained for 40 epochs
+Best validation loss: 0.000270
+Model parameters: 305
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000146
+MSE: 0.000146
+MAE: 0.008452
+QLIKE: 0.002793
+R²: 0.9506
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250902_211038\test_results.pth
+✅ Testing completed in 3.83s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-09-01 19:32:12
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250901_193016
+Using model file: best_model.pth
+Model type from checkpoint config: CNN
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN model
+Model trained for 41 epochs
+Model parameters: 305
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000146
+MSE: 0.000146
+MAE: 0.008452
+QLIKE: 0.002793
+R²: 0.9506
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250901_193016\test_results.pth
+✅ Testing completed in 5.84s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-09-01 19:12:43
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250901_190135
+Using model file: best_model.pth
+Model type from checkpoint content: HAR Analytical (OLS)
+Model was retrained on 339680 combined train+val samples
+Model type from checkpoint content: HAR Analytical (OLS)
+Loading HAR test DataFrames...
+Reconstructing HAR models from checkpoint...
+Running HAR evaluation on test data...
+📊 TEST RESULTS:
+MSE: 0.004432
+MAE: 0.060969
+QLIKE: 0.070102
+R²: -0.4939
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250901_190135\test_results.pth
+✅ Testing completed in 829.75s
+________________________________________________________________________ # Start for zero NaN Treatment
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-09-01 18:01:17
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250901_175758
+Using model file: best_model.pth
+Model type from checkpoint config: CNN2
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN2 model
+Model trained for 19 epochs
+Model parameters: 19,729
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000135
+MSE: 0.000135
+MAE: 0.008268
+QLIKE: 0.002914
+R²: 0.9544
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250901_175758\test_results.pth
+✅ Testing completed in 2.77s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-09-01 18:01:03
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250901_175645
+Using model file: best_model.pth
+Model type from checkpoint config: CNN
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN model
+Model trained for 41 epochs
+Model parameters: 305
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000146
+MSE: 0.000146
+MAE: 0.008452
+QLIKE: 0.002793
+R²: 0.9506
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250901_175645\test_results.pth
+✅ Testing completed in 5.27s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-09-01 16:59:28
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250901_144518
+Using model file: best_model.pth
+Model type from checkpoint content: HAR Analytical (OLS)
+Model was retrained on 339680 combined train+val samples
+Model type from checkpoint content: HAR Analytical (OLS)
+Loading HAR test DataFrames...
+Reconstructing HAR models from checkpoint...
+Running HAR evaluation on test data...
+HAR method: Analytical (OLS)
+📊 TEST RESULTS:
+MSE: 0.039611
+MAE: 0.195404
+QLIKE: 0.291395
+R²: -12.3525
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250901_144518\test_results.pth
+✅ Testing completed in 732.63s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-09-01 00:58:43
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250831_181402
+Using model file: best_model.pth
+Model type from checkpoint content: HAR Analytical (OLS)
+Loading HAR test DataFrames...
+Reconstructing HAR models from checkpoint...
+Running HAR evaluation on test data...
+HAR method: Analytical (OLS)
+📊 TEST RESULTS:
+MSE: 0.006206
+MAE: 0.071858
+QLIKE: 0.085390
+R²: -1.0920
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250831_181402\test_results.pth
+✅ Testing completed in 777.11s
+________________________________________________________________________ # START for DATA Transfer (ignore HAR ols bc old recursive version)
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-09-01 00:45:09
+Config: tmp_test_har_ols_NAN_nearest_neighbor_v17_iv_tensor.pt.yaml
+Device: cpu
+Selected model folder: 20250830_234943
+Using model file: best_model.pth
+Model type from checkpoint content: HAR Analytical (OLS)
+Model was retrained on 339680 combined train+val samples
+Model type from checkpoint content: HAR Analytical (OLS)
+Loading HAR test DataFrames...
+Reconstructing HAR models from checkpoint...
+Running HAR evaluation on test data...
+HAR method: Analytical (OLS)
+📊 TEST RESULTS:
+MSE: 0.006676
+MAE: 0.075266
+QLIKE: 0.089724
+R²: -1.2503
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250830_234943\test_results.pth
+✅ Testing completed in 769.08s
+________________________________________________________________________ checked
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-09-01 00:45:02
+Config: tmp_test_cnn2_NAN_nearest_neighbor_v17_iv_tensor.pt.yaml
+Device: cpu
+Selected model folder: 20250830_234848
+Using model file: best_model.pth
+Model type from checkpoint config: CNN2
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN2 model
+Model trained for 18 epochs
+Model parameters: 19,729
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000107
+MSE: 0.000107
+MAE: 0.007448
+QLIKE: 0.002209
+R²: 0.9637
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250830_234848\test_results.pth
+✅ Testing completed in 0.32s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-09-01 00:44:56
+Config: tmp_test_cnn_NAN_nearest_neighbor_v17_iv_tensor.pt.yaml
+Device: cpu
+Selected model folder: 20250830_234817
+Using model file: best_model.pth
+Model type from checkpoint config: CNN
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN model
+Model trained for 34 epochs
+Model parameters: 305
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000187
+MSE: 0.000187
+MAE: 0.010302
+QLIKE: 0.003832
+R²: 0.9368
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250830_234817\test_results.pth
+✅ Testing completed in 0.21s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-09-01 00:33:18
+Config: tmp_test_har_ols_NAN_global_median_v17_iv_tensor.pt.yaml
+Device: cpu
+Selected model folder: 20250830_234232
+Using model file: best_model.pth
+Model type from checkpoint content: HAR Analytical (OLS)
+Model was retrained on 339680 combined train+val samples
+Model type from checkpoint content: HAR Analytical (OLS)
+Loading HAR test DataFrames...
+Reconstructing HAR models from checkpoint...
+Running HAR evaluation on test data...
+HAR method: Analytical (OLS)
+📊 TEST RESULTS:
+MSE: 0.006650
+MAE: 0.075119
+QLIKE: 0.089572
+R²: -1.2415
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250830_234232\test_results.pth
+✅ Testing completed in 691.64s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-09-01 00:33:12
+Config: tmp_test_cnn2_NAN_global_median_v17_iv_tensor.pt.yaml
+Device: cpu
+Selected model folder: 20250830_234149
+Using model file: best_model.pth
+Model type from checkpoint config: CNN2
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN2 model
+Model trained for 10 epochs
+Model parameters: 19,729
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000159
+MSE: 0.000159
+MAE: 0.009326
+QLIKE: 0.003494
+R²: 0.9461
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250830_234149\test_results.pth
+✅ Testing completed in 0.31s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-09-01 00:33:07
+Config: tmp_test_cnn_NAN_global_median_v17_iv_tensor.pt.yaml
+Device: cpu
+Selected model folder: 20250830_234117
+Using model file: best_model.pth
+Model type from checkpoint config: CNN
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN model
+Model trained for 36 epochs
+Model parameters: 305
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000158
+MSE: 0.000158
+MAE: 0.008740
+QLIKE: 0.003467
+R²: 0.9466
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250830_234117\test_results.pth
+✅ Testing completed in 0.16s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-09-01 00:21:58
+Config: tmp_test_har_ols_NAN_global_mean_v17_iv_tensor.pt.yaml
+Device: cpu
+Selected model folder: 20250830_233531
+Using model file: best_model.pth
+Model type from checkpoint content: HAR Analytical (OLS)
+Model was retrained on 339680 combined train+val samples
+Model type from checkpoint content: HAR Analytical (OLS)
+Loading HAR test DataFrames...
+Reconstructing HAR models from checkpoint...
+Running HAR evaluation on test data...
+HAR method: Analytical (OLS)
+📊 TEST RESULTS:
+MSE: 0.006665
+MAE: 0.075232
+QLIKE: 0.089711
+R²: -1.2466
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250830_233531\test_results.pth
+✅ Testing completed in 663.39s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-09-01 00:21:53
+Config: tmp_test_cnn2_NAN_global_mean_v17_iv_tensor.pt.yaml
+Device: cpu
+Selected model folder: 20250830_233444
+Using model file: best_model.pth
+Model type from checkpoint config: CNN2
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN2 model
+Model trained for 11 epochs
+Model parameters: 19,729
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000150
+MSE: 0.000150
+MAE: 0.008894
+QLIKE: 0.003232
+R²: 0.9494
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250830_233444\test_results.pth
+✅ Testing completed in 0.33s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-09-01 00:21:47
+Config: tmp_test_cnn_NAN_global_mean_v17_iv_tensor.pt.yaml
+Device: cpu
+Selected model folder: 20250830_233412
+Using model file: best_model.pth
+Model type from checkpoint config: CNN
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN model
+Model trained for 36 epochs
+Model parameters: 305
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000162
+MSE: 0.000162
+MAE: 0.008916
+QLIKE: 0.003626
+R²: 0.9454
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250830_233412\test_results.pth
+✅ Testing completed in 0.26s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-09-01 00:10:36
+Config: tmp_test_har_ols_NAN_delta_median_v17_iv_tensor.pt.yaml
+Device: cpu
+Selected model folder: 20250830_232814
+Using model file: best_model.pth
+Model type from checkpoint content: HAR Analytical (OLS)
+Model was retrained on 339680 combined train+val samples
+Model type from checkpoint content: HAR Analytical (OLS)
+Loading HAR test DataFrames...
+Reconstructing HAR models from checkpoint...
+Running HAR evaluation on test data...
+HAR method: Analytical (OLS)
+📊 TEST RESULTS:
+MSE: 0.006676
+MAE: 0.075269
+QLIKE: 0.089721
+R²: -1.2504
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250830_232814\test_results.pth
+✅ Testing completed in 664.60s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-09-01 00:10:30
+Config: tmp_test_cnn2_NAN_delta_median_v17_iv_tensor.pt.yaml
+Device: cpu
+Selected model folder: 20250830_232718
+Using model file: best_model.pth
+Model type from checkpoint config: CNN2
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN2 model
+Model trained for 18 epochs
+Model parameters: 19,729
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000107
+MSE: 0.000107
+MAE: 0.007421
+QLIKE: 0.002186
+R²: 0.9640
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250830_232718\test_results.pth
+✅ Testing completed in 0.31s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-09-01 00:10:25
+Config: tmp_test_cnn_NAN_delta_median_v17_iv_tensor.pt.yaml
+Device: cpu
+Selected model folder: 20250830_232648
+Using model file: best_model.pth
+Model type from checkpoint config: CNN
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN model
+Model trained for 34 epochs
+Model parameters: 305
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000187
+MSE: 0.000187
+MAE: 0.010282
+QLIKE: 0.003825
+R²: 0.9370
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250830_232648\test_results.pth
+✅ Testing completed in 0.33s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-31 23:56:33
+Config: tmp_test_har_ols_NAN_delta_mean_v17_iv_tensor.pt.yaml
+Device: cpu
+Selected model folder: 20250830_232033
+Using model file: best_model.pth
+Model type from checkpoint content: HAR Analytical (OLS)
+Model was retrained on 339680 combined train+val samples
+Model type from checkpoint content: HAR Analytical (OLS)
+Loading HAR test DataFrames...
+Reconstructing HAR models from checkpoint...
+Running HAR evaluation on test data...
+HAR method: Analytical (OLS)
+📊 TEST RESULTS:
+MSE: 0.006676
+MAE: 0.075269
+QLIKE: 0.089721
+R²: -1.2504
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250830_232033\test_results.pth
+✅ Testing completed in 810.63s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-31 23:56:27
+Config: tmp_test_cnn2_NAN_delta_mean_v17_iv_tensor.pt.yaml
+Device: cpu
+Selected model folder: 20250830_231926
+Using model file: best_model.pth
+Model type from checkpoint config: CNN2
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN2 model
+Model trained for 18 epochs
+Model parameters: 19,729
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000107
+MSE: 0.000107
+MAE: 0.007421
+QLIKE: 0.002186
+R²: 0.9640
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250830_231926\test_results.pth
+✅ Testing completed in 0.32s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-31 23:56:21
+Config: tmp_test_cnn_NAN_delta_mean_v17_iv_tensor.pt.yaml
+Device: cpu
+Selected model folder: 20250830_231845
+Using model file: best_model.pth
+Model type from checkpoint config: CNN
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN model
+Model trained for 34 epochs
+Model parameters: 305
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000187
+MSE: 0.000187
+MAE: 0.010282
+QLIKE: 0.003825
+R²: 0.9370
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250830_231845\test_results.pth
+✅ Testing completed in 0.32s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-31 23:41:39
+Config: tmp_test_har_ols_NAN_custom_value_100_v17_iv_tensor.pt.yaml
+Device: cpu
+Selected model folder: 20250830_231143
+Using model file: best_model.pth
+Model type from checkpoint content: HAR Analytical (OLS)
+Model was retrained on 339680 combined train+val samples
+Model type from checkpoint content: HAR Analytical (OLS)
+Loading HAR test DataFrames...
+Reconstructing HAR models from checkpoint...
+Running HAR evaluation on test data...
+HAR method: Analytical (OLS)
+📊 TEST RESULTS:
+MSE: 21.620144
+MAE: 1.552620
+QLIKE: 0.810103
+R²: -7286.8516
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250830_231143\test_results.pth
+✅ Testing completed in 874.95s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-31 23:41:34
+Config: tmp_test_cnn2_NAN_custom_value_100_v17_iv_tensor.pt.yaml
+Device: cpu
+Selected model folder: 20250830_231053
+Using model file: best_model.pth
+Model type from checkpoint config: CNN2
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN2 model
+Model trained for 3 epochs
+Model parameters: 19,729
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.013770
+MSE: 0.013770
+MAE: 0.102944
+QLIKE: 255.831879
+R²: -3.6502
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250830_231053\test_results.pth
+✅ Testing completed in 0.34s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-31 23:41:28
+Config: tmp_test_cnn_NAN_custom_value_100_v17_iv_tensor.pt.yaml
+Device: cpu
+Selected model folder: 20250830_230916
+Using model file: best_model.pth
+Model type from checkpoint config: CNN
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN model
+Model trained for 15 epochs
+Model parameters: 305
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.009920
+MSE: 0.009920
+MAE: 0.089033
+QLIKE: 0.140978
+R²: -2.3501
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250830_230916\test_results.pth
+✅ Testing completed in 0.33s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-31 22:19:52
+Config: tmp_test_cnn2_NAN_custom_value_100_v17_iv_tensor.pt.yaml
+Device: cpu
+Selected model folder: 20250830_231053
+Using model file: best_model.pth
+Model type from checkpoint config: CNN2
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN2 model
+Model trained for 3 epochs
+Model parameters: 19,729
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.013770
+MSE: 0.013770
+MAE: 0.102944
+QLIKE: 255.831879
+R²: -3.6502
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250830_231053\test_results.pth
+✅ Testing completed in 0.32s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-31 22:19:46
+Config: tmp_test_cnn_NAN_custom_value_100_v17_iv_tensor.pt.yaml
+Device: cpu
+Selected model folder: 20250830_230916
+Using model file: best_model.pth
+Model type from checkpoint config: CNN
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN model
+Model trained for 15 epochs
+Model parameters: 305
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.009920
+MSE: 0.009920
+MAE: 0.089033
+QLIKE: 0.140978
+R²: -2.3501
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250830_230916\test_results.pth
+✅ Testing completed in 0.34s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-31 21:58:00
+Config: tmp_test_cnn2_NAN_custom_value_100_v17_iv_tensor.pt.yaml
+Device: cpu
+Selected model folder: 20250830_231053
+Using model file: best_model.pth
+Model type from checkpoint config: CNN2
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN2 model
+Model trained for 3 epochs
+Model parameters: 19,729
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.013770
+MSE: 0.013770
+MAE: 0.102944
+QLIKE: 255.831879
+R²: -3.6502
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250830_231053\test_results.pth
+✅ Testing completed in 0.86s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-31 21:57:54
+Config: tmp_test_cnn_NAN_custom_value_100_v17_iv_tensor.pt.yaml
+Device: cpu
+Selected model folder: 20250830_230916
+Using model file: best_model.pth
+Model type from checkpoint config: CNN
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN model
+Model trained for 15 epochs
+Model parameters: 305
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.009920
+MSE: 0.009920
+MAE: 0.089033
+QLIKE: 0.140978
+R²: -2.3501
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250830_230916\test_results.pth
+✅ Testing completed in 0.13s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-31 21:55:42
+Config: tmp_test_cnn2_NAN_custom_value_100_v17_iv_tensor.pt.yaml
+Device: cpu
+Selected model folder: 20250830_231053
+Using model file: best_model.pth
+Model type from checkpoint config: CNN2
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN2 model
+Model trained for 3 epochs
+Model parameters: 19,729
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.013770
+MSE: 0.013770
+MAE: 0.102944
+QLIKE: 255.831879
+R²: -3.6502
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250830_231053\test_results.pth
+✅ Testing completed in 0.33s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-31 21:55:35
+Config: tmp_test_cnn_NAN_custom_value_100_v17_iv_tensor.pt.yaml
+Device: cpu
+Selected model folder: 20250830_230916
+Using model file: best_model.pth
+Model type from checkpoint config: CNN
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN model
+Model trained for 15 epochs
+Model parameters: 305
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.009920
+MSE: 0.009920
+MAE: 0.089033
+QLIKE: 0.140978
+R²: -2.3501
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250830_230916\test_results.pth
+✅ Testing completed in 0.33s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-31 20:59:26
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250830_230916
+Using model file: best_model.pth
+Model type from checkpoint config: CNN
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN model
+Model trained for 15 epochs
+Model parameters: 305
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.009920
+MSE: 0.009920
+MAE: 0.089033
+QLIKE: 0.140978
+R²: -2.3501
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250830_230916\test_results.pth
+✅ Testing completed in 0.37s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-31 20:56:29
+Config: tmp_test_cnn2_NAN_custom_value_100_v17_iv_tensor.pt.yaml
+Device: cpu
+Selected model folder: 20250830_231053
+Using model file: best_model.pth
+Model type from checkpoint config: CNN2
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN2 model
+Model trained for 3 epochs
+Model parameters: 19,729
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.013770
+MSE: 0.013770
+MAE: 0.102944
+QLIKE: 255.831879
+R²: -3.6502
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250830_231053\test_results.pth
+✅ Testing completed in 0.35s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-31 20:56:22
+Config: tmp_test_cnn_NAN_custom_value_100_v17_iv_tensor.pt.yaml
+Device: cpu
+Selected model folder: 20250830_230916
+Using model file: best_model.pth
+Model type from checkpoint config: CNN
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN model
+Model trained for 15 epochs
+Model parameters: 305
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.009920
+MSE: 0.009920
+MAE: 0.089033
+QLIKE: 0.140978
+R²: -2.3501
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250830_230916\test_results.pth
+✅ Testing completed in 0.43s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-31 20:48:23
+Config: tmp_test_cnn2_NAN_custom_value_100_v17_iv_tensor.pt.yaml
+Device: cpu
+Selected model folder: 20250830_231053
+Using model file: best_model.pth
+Model type from checkpoint config: CNN2
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN2 model
+Model trained for 3 epochs
+Model parameters: 19,729
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.013770
+MSE: 0.013770
+MAE: 0.102944
+QLIKE: 255.831879
+R²: -3.6502
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250830_231053\test_results.pth
+✅ Testing completed in 0.32s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-31 20:48:17
+Config: tmp_test_cnn_NAN_custom_value_100_v17_iv_tensor.pt.yaml
+Device: cpu
+Selected model folder: 20250830_230916
+Using model file: best_model.pth
+Model type from checkpoint config: CNN
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN model
+Model trained for 15 epochs
+Model parameters: 305
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.009920
+MSE: 0.009920
+MAE: 0.089033
+QLIKE: 0.140978
+R²: -2.3501
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250830_230916\test_results.pth
+✅ Testing completed in 0.33s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-31 00:08:48
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250830_231053
+Using model file: best_model.pth
+Model type from checkpoint config: CNN2
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN2 model
+Model trained for 3 epochs
+Model parameters: 19,729
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.013770
+MSE: 0.013770
+MAE: 0.102944
+QLIKE: 255.831879
+R²: -3.6502
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250830_231053\test_results.pth
+✅ Testing completed in 8.54s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-31 00:05:21
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250830_230916
+Using model file: best_model.pth
+Model type from checkpoint config: CNN
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN model
+Model trained for 15 epochs
+Model parameters: 305
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.009920
+MSE: 0.009920
+MAE: 0.089033
+QLIKE: 0.140978
+R²: -2.3501
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250830_230916\test_results.pth
+✅ Testing completed in 32.93s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-30 23:59:40
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250830_231053
+Using model file: best_model.pth
+Model type from checkpoint config: CNN2
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN2 model
+Model trained for 3 epochs
+Model parameters: 19,729
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.013770
+MSE: 0.013770
+MAE: 0.102944
+QLIKE: 255.831879
+R²: -3.6502
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250830_231053\test_results.pth
+✅ Testing completed in 5.30s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-30 23:59:05
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250830_230916
+Using model file: best_model.pth
+Model type from checkpoint config: CNN
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN model
+Model trained for 15 epochs
+Model parameters: 305
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.009920
+MSE: 0.009920
+MAE: 0.089033
+QLIKE: 0.140978
+R²: -2.3501
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250830_230916\test_results.pth
+✅ Testing completed in 25.37s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-28 18:45:40
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250828_184454
+Using model file: best_model.pth
+Model type from checkpoint config: CNN
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN model
+Model trained for 41 epochs
+Model parameters: 305
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000146
+MSE: 0.000146
+MAE: 0.008452
+QLIKE: 0.002793
+R²: 0.9506
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250828_184454\test_results.pth
+✅ Testing completed in 4.63s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-28 15:49:59
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250828_154638
+Using model file: best_model.pth
+Model type from checkpoint config: CNN
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN model
+Model trained for 117 epochs
+Model parameters: 10
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000148
+MSE: 0.000148
+MAE: 0.009754
+QLIKE: 0.003702
+R²: 0.9499
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250828_154638\test_results.pth
+✅ Testing completed in 3.89s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-28 14:59:15
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250828_145808
+Using model file: best_model.pth
+Model type from checkpoint config: CNN2
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN2 model
+Model trained for 19 epochs
+Model parameters: 19,729
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000135
+MSE: 0.000135
+MAE: 0.008268
+QLIKE: 0.002914
+R²: 0.9544
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250828_145808\test_results.pth
+✅ Testing completed in 4.13s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-28 14:26:05
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250828_142153
+Using model file: best_model.pth
+Model type from checkpoint config: CNN2
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN2 model
+Model trained for 19 epochs
+Model parameters: 19,729
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000135
+MSE: 0.000135
+MAE: 0.008268
+QLIKE: 0.002914
+R²: 0.9544
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250828_142153\test_results.pth
+✅ Testing completed in 6.15s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-28 13:49:42
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250828_134635
+Using model file: best_model.pth
+Model type from checkpoint config: CNN2
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN2 model
+Model trained for 61 epochs
+Model parameters: 19,889
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000403
+MSE: 0.000403
+MAE: 0.014924
+QLIKE: 0.012192
+R²: 0.8640
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250828_134635\test_results.pth
+✅ Testing completed in 5.22s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-28 13:33:13
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250828_133049
+Using model file: best_model.pth
+Model type from checkpoint config: CNN2
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN2 model
+Model trained for 68 epochs
+Model parameters: 19,889
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000249
+MSE: 0.000249
+MAE: 0.011783
+QLIKE: 0.005430
+R²: 0.9160
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250828_133049\test_results.pth
+✅ Testing completed in 5.46s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-28 13:29:08
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250828_132652
+Using model file: best_model.pth
+Model type from checkpoint config: CNN2
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN2 model
+Model trained for 55 epochs
+Model parameters: 19,889
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000302
+MSE: 0.000302
+MAE: 0.013109
+QLIKE: 0.007279
+R²: 0.8979
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250828_132652\test_results.pth
+✅ Testing completed in 5.92s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-26 15:52:22
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250826_155022
+Using model file: best_model.pth
+Model type from checkpoint config: CNN
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN model
+Model trained for 92 epochs
+Model parameters: 169
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000443
+MSE: 0.000443
+MAE: 0.016185
+QLIKE: 0.014344
+R²: 0.8503
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250826_155022\test_results.pth
+✅ Testing completed in 3.29s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-23 20:39:42
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250823_203636
+Using model file: best_model.pth
+Model type from checkpoint config: CNN2
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN2 model
+Model trained for 62 epochs
+Model parameters: 14,721
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000310
+MSE: 0.000310
+MAE: 0.013488
+QLIKE: 196.380203
+R²: 0.8952
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250823_203636\test_results.pth
+✅ Testing completed in 5.96s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-21 02:34:52
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250821_023004
+Using model file: best_model.pth
+Model type from checkpoint config: CNN2
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN2 model
+Model trained for 67 epochs
+Model parameters: 11,905
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000309
+MSE: 0.000309
+MAE: 0.013498
+QLIKE: 0.007030
+R²: 0.8957
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250821_023004\test_results.pth
+✅ Testing completed in 6.57s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-21 02:29:19
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250821_022626
+Using model file: best_model.pth
+Model type from checkpoint config: CNN
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN model
+Model trained for 70 epochs
+Model parameters: 11,905
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000298
+MSE: 0.000298
+MAE: 0.012808
+QLIKE: 0.007912
+R²: 0.8994
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250821_022626\test_results.pth
+✅ Testing completed in 5.30s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-21 01:28:22
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250821_011458
+Using model file: best_model.pth
+Model type from checkpoint content: HAR Analytical (OLS)
+Model was retrained on 339680 combined train+val samples
+Model type from checkpoint content: HAR Analytical (OLS)
+Loading HAR test DataFrames...
+Reconstructing HAR models from checkpoint...
+Running HAR evaluation on test data...
+HAR method: Analytical (OLS)
+📊 TEST RESULTS:
+MSE: 0.006206
+MAE: 0.071858
+QLIKE: 0.085390
+R²: -1.0920
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250821_011458\test_results.pth
+✅ Testing completed in 956.10s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-20 22:28:53
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250820_222140
+Using model file: best_model.pth
+Model type from checkpoint content: HAR Analytical (OLS)
+Loading HAR test DataFrames...
+Reconstructing HAR models from checkpoint...
+Running HAR evaluation on test data...
+HAR method: Analytical (OLS)
+📊 TEST RESULTS:
+MSE: 0.007287
+MAE: 0.077912
+QLIKE: 0.097213
+R²: -1.4563
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250820_222140\test_results.pth
+✅ Testing completed in 873.78s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-18 22:50:03
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250818_220742
+Using model file: best_model.pth
+Model type from checkpoint config: CNN
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN model
+Model trained for 70 epochs
+Model parameters: 11,905
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000298
+MSE: 0.000298
+MAE: 0.012808
+QLIKE: 0.007912
+R²: 0.8994
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250818_220742\test_results.pth
+✅ Testing completed in 60.36s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-18 22:48:18
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250818_224131
+Using model file: best_model.pth
+Model type from checkpoint config: CNN2
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN2 model
+Model trained for 19 epochs
+Model parameters: 11,905
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000239
+MSE: 0.000239
+MAE: 0.012540
+QLIKE: 0.006524
+R²: 0.9193
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250818_224131\test_results.pth
+✅ Testing completed in 7.64s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-18 22:40:21
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250818_223525
+Using model file: best_model.pth
+Model type from checkpoint content: HAR Numerical (Adam)
+Loading HAR test DataFrames...
+Reconstructing HAR models from checkpoint...
+Running HAR evaluation on test data...
+HAR method: Numerical (Adam)
+📊 TEST RESULTS:
+MSE: 0.000091
+MAE: 0.005706
+QLIKE: 0.001358
+R²: 0.9692
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250818_223525\test_results.pth
+✅ Testing completed in 5.43s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-18 22:28:31
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250818_222540
+Using model file: best_model.pth
+Model type from checkpoint content: HAR Analytical (OLS)
+Loading HAR test DataFrames...
+Reconstructing HAR models from checkpoint...
+Running HAR evaluation on test data...
+HAR method: Analytical (OLS)
+📊 TEST RESULTS:
+MSE: 0.000084
+MAE: 0.005517
+QLIKE: 0.001262
+R²: 0.9717
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250818_222540\test_results.pth
+✅ Testing completed in 8.88s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-17 21:44:02
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250817_214235
+Using model file: best_model.pth
+Model type from checkpoint content: HAR Analytical (OLS)
+Loading HAR test DataFrames...
+Reconstructing HAR models from checkpoint...
+Running HAR evaluation on test data...
+HAR method: Analytical (OLS)
+📊 TEST RESULTS:
+MSE: 0.000056
+MAE: 0.004500
+QLIKE: 0.000766
+R²: 0.9799
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250817_214235\test_results.pth
+✅ Testing completed in 7.27s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-17 18:35:21
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250817_183425
+Using model file: best_model.pth
+Model type from checkpoint content: HAR Numerical (Adam)
+Loading HAR test DataFrames...
+Reconstructing HAR models from checkpoint...
+Running HAR evaluation on test data...
+HAR method: Numerical (Adam)
+📊 TEST RESULTS:
+MSE: 0.000059
+MAE: 0.004596
+QLIKE: 0.000819
+R²: 0.9785
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250817_183425\test_results.pth
+✅ Testing completed in 6.45s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-17 17:54:53
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250817_175404
+Using model file: best_model.pth
+Model type from checkpoint content: HAR Analytical (OLS)
+Loading HAR test DataFrames...
+Reconstructing HAR models from checkpoint...
+Running HAR evaluation on test data...
+HAR method: Analytical (OLS)
+📊 TEST RESULTS:
+MSE: 0.000056
+MAE: 0.004500
+QLIKE: 0.000766
+R²: 0.9799
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250817_175404\test_results.pth
+✅ Testing completed in 8.59s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-17 17:41:24
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250817_174104
+Using model file: best_model.pth
+Model type from checkpoint content: HAR Analytical (OLS)
+Loading HAR test DataFrames...
+Reconstructing HAR models from checkpoint...
+Running HAR evaluation on test data...
+HAR method: Analytical (OLS)
+📊 TEST RESULTS:
+MSE: 0.000056
+MAE: 0.004500
+QLIKE: 0.000766
+R²: 0.9799
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250817_174104\test_results.pth
+✅ Testing completed in 7.62s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-17 17:39:11
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250817_173637
+Using model file: best_model.pth
+Model type from checkpoint content: HAR Numerical (Adam)
+Loading HAR test DataFrames...
+Reconstructing HAR models from checkpoint...
+Running HAR evaluation on test data...
+HAR method: Numerical (Adam)
+📊 TEST RESULTS:
+MSE: 0.122248
+MAE: 0.260308
+QLIKE: 3386228.000000
+R²: -43.2274
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250817_173637\test_results.pth
+✅ Testing completed in 6.93s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-17 16:27:23
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250817_143928
+Using model file: best_model.pth
+Model type from checkpoint content: HAR
+Loading HAR test DataFrames...
+Reconstructing HAR models from checkpoint...
+Running HAR evaluation on test data...
+📊 TEST RESULTS:
+MSE: 0.000056
+MAE: 0.004500
+QLIKE: 0.000766
+R²: 0.9799
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250817_143928\test_results.pth
+✅ Testing completed in 75.57s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-16 19:04:09
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250816_185850
+Using model file: best_model.pth
+Model type from checkpoint config: CNN2
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN2 model
+Model trained for 67 epochs
+Model parameters: 11,905
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000308
+MSE: 0.000309
+MAE: 0.013498
+QLIKE: 0.007030
+R²: 0.8957
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250816_185850\test_results.pth
+✅ Testing completed in 162.72s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-08-16 18:41:23
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250816_183812
+Using model file: best_model.pth
+Model type from checkpoint config: CNN
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN model
+Model trained for 70 epochs
+Model parameters: 11,905
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000297
+MSE: 0.000298
+MAE: 0.012808
+QLIKE: 0.007912
+R²: 0.8994
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250816_183812\test_results.pth
+✅ Testing completed in 20.42s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-07-18 14:55:44
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250718_121859
+Using model file: best_model.pth
+Model type from checkpoint config: CNN2
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN2 model
+Model trained for 99 epochs
+Best validation loss: 0.000850
+Model parameters: 11,905
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000847
+MSE: 0.000848
+MAE: 0.021694
+QLIKE: 84.277695
+R²: 0.7137
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250718_121859\test_results.pth
+✅ Testing completed in 8.68s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-07-18 14:50:58
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250718_122706
+Using model file: best_model.pth
+Model type from checkpoint config: CNN
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN model
+Model trained for 100 epochs
+Best validation loss: 0.001355
+Model parameters: 11,905
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.001698
+MSE: 0.001702
+MAE: 0.030658
+QLIKE: 104512.835938
+R²: 0.4251
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250718_122706\test_results.pth
+✅ Testing completed in 160.36s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-07-18 12:39:29
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250718_121859
+Using model file: best_model.pth
+Model type from checkpoint config: CNN2
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Initialized CNN2 model
+Model trained for 99 epochs
+Best validation loss: 0.000850
+Model parameters: 11,905
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000847
+MSE: 0.000848
+MAE: 0.021694
+QLIKE: 84.277695
+R²: 0.7137
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250718_121859\test_results.pth
+✅ Testing completed in 11.57s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-07-18 12:30:44
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250718_072040
+Using model file: best_model.pth
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Model trained for 110 epochs
+Best validation loss: 0.001620
+Model parameters: 11,905
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.002315
+MSE: 0.002321
+MAE: 0.035341
+QLIKE: 50154.515625
+R²: 0.2161
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250718_072040\test_results.pth
+✅ Testing completed in 41.76s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-07-18 12:30:10
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250718_122706
+Using model file: best_model.pth
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Model trained for 100 epochs
+Best validation loss: 0.001355
+Model parameters: 11,905
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.001698
+MSE: 0.001702
+MAE: 0.030658
+QLIKE: 104512.835938
+R²: 0.4251
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250718_122706\test_results.pth
+✅ Testing completed in 6.26s
+________________________________________________________________________
+🧪 STARTING IV FORECASTING MODEL TESTING
+Testing started: 2025-07-17 23:50:52
+Config: config.yaml
+Device: cpu
+Selected model folder: 20250717_233432
+Using model file: best_model.pth
+Loading test data...
+Test data: X[1653, 1, 8, 11], y[1653, 1, 8, 11]
+Loading trained model...
+Model trained for 99 epochs
+Best validation loss: 0.000465
+Model parameters: 11,905
+Running model evaluation on test data...
+📊 TEST RESULTS:
+MSE Loss: 0.000477
+MSE: 0.000479
+MAE: 0.016251
+QLIKE: 1330.088379
+R²: 0.8383
+Test results saved to: C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models\20250717_233432\test_results.pth
+✅ Testing completed in 22.33s
+________________________________________________________________________

@@ -1,0 +1,16 @@
+$schema: https://azuremlschemas.azureedge.net/latest/commandJob.schema.json
+type: command
+display_name: sequential-train-cpu
+code: . # send your repo as-is
+command: >-
+  bash -lc " python -V && pip install --upgrade pip && if [ -f requirements.txt ]; then pip install -r requirements.txt; fi && python sequential_trainer.py "
+
+environment:
+  image: pytorch/pytorch:2.3.0-cpu # CPU-only, simple + reliable
+compute: azureml:cpu-cluster
+experiment_name: masterarbeit
+environment_variables:
+  OUTPUT_DIR: ./outputs # write your logs/csv/checkpoints here
+  NON_INTERACTIVE: "1" # prevents any input() prompts from blocking
+resources:
+  instance_count: 1

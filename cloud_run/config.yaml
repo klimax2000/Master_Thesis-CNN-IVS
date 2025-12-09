@@ -1,0 +1,131 @@
+iv_surface:
+  csv_path: "C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Data/S_P_nach_Filter_20220203_matrix_impl_Martin.csv"
+  x_path: "C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Data/v17_iv_tensor.pt"
+  output_path: "v17_iv_tensor.pt"   # changed to local file
+
+  # Grid-Konfiguration (Kelly verwendet Delta-basiertes Gitter mit ATM-Zentrierung)
+  grid_type: "delta"
+  delta_range: [-0.5, 0.5]              # Delta-Grenzen (wird zum Filtern verwendet)
+  restack_delta: True                   # True: Reihenfolge +0.1→+0.5, dann −0.5→−0.1
+  grid_shape: [10, 18]                  # 10 Delta-Stufen × 18 Laufzeiten
+
+  # Tensor trimming configuration
+  trim_delta_top: 1                     # Remove 1 delta level from top (most negative delta)
+  trim_delta_bottom: 1                  # Remove 1 delta level from bottom (most positive delta)
+  trim_maturity_left: 2                 # Remove 2 maturity levels from left (shortest maturities)
+  trim_maturity_right: 5                # Remove 5 maturity levels from right (longest maturities)
+
+  # Laufzeit-Filterung
+  min_days: 16                          # Kelly: keine Optionen mit <16 Tagen
+  max_days: 360                         # Maximal 2 Jahre Laufzeit (730 Tage)
+
+  # Optionsauswahl
+  option_type: "both"                   # Call, Put oder Both
+  use_otm_only: true                    # Nur Out-of-the-money Optionen wie in Kelly
+
+  # Interpolationsmethode (siehe Code: 3 Varianten)
+  interpolation_method: "linear"        # Optionen: "kernel" (eigene Glättung), "linear" (Scipy), "rbf" (RBFInterpolator)
+  kernel_bandwidth: 1.0                 # Nur bei "kernel": Bandbreite der Gauß-Kern-Gewichtung
+
+  # Normalisierung (optional für CNN-Vorverarbeitung)
+  normalize: false                      # True = Z-Standardisierung (graustufenähnlich): (x - μ) / σ über alle Oberflächen
+
+  # NaN treatment configuration
+  nan_treatment: "zero"        # Options: "zero", "global_mean", "global_median",  # "delta_mean", "delta_median", "nearest_neighbor", "custom_value"
+  nan_fill_value: 0.0                   # Custom value to use when nan_treatment="custom_value"
+
+# Data splitting configuration
+data_split:
+  # Split method - NEW PARAMETER
+  split_method: "temporal"              # Options: "random" or "temporal"
+  
+  # Split ratios
+  test_ratio: 0.3                       # 30% for test set
+  val_ratio: 0.2                        # 20% of remaining data for validation
+  
+  # Reproducibility (only used for random splitting)
+  seed: 42
+  
+  # Output paths for split tensors
+  output_dir: "."
+  train_x_path: "X_train2.pt"
+  train_y_path: "y_train2.pt"
+  val_x_path:   "X_val2.pt"
+  val_y_path:   "y_val2.pt"
+  test_x_path:  "X_test2.pt"
+  test_y_path:  "y_test2.pt"
+  
+  # Split indices (for reproducibility and tracking)
+  save_indices: true                    # Save split indices for later reference
+  indices_path: "split_indices2.pt"
+  har_df_dir: "."
+  har_df_train_x_name: "X_train2_df.pkl"
+  har_df_val_x_name:   "X_val2_df.pkl"
+  har_df_test_x_name:  "X_test2_df.pkl"
+  har_df_train_y_name: "y_train2_df.pkl"
+  har_df_val_y_name:   "y_val2_df.pkl"
+  har_df_test_y_name:  "y_test2_df.pkl"
+
+# Target variable configuration - Forward-looking Implied Volatility
+target:
+  y_path: "C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Data/y_target.pt"
+  target_type: "forward_iv"             # Forward-looking implied volatility
+  forecast_horizon: "1_day"             # Options: "1_day", "1_week", "1_month"
+  # Time shift mapping (handled automatically by load.py):
+  #   "1_day"   -> 1 step   (next trading day)
+  #   "1_week"  -> 7 steps  (next trading week)  
+  #   "1_month" -> 22 steps (next trading month)
+  target_description: "One day ahead IV surface prediction"
+  normalize_target: false               # Whether to normalize target IV values
+  log_transform: false                  # Whether to apply log transformation to target
+
+training:
+  epochs: 500                          # CNN/CNN2 use 100; HAR (numerical) use 3000
+  batch_size: 32                        # Reduce from 32 to fit in 8GB RAM
+  learning_rate: 0.0001                   # CNN/CNN2 prefer 0.0001; HAR (numerical) 0.01
+  patience: 15
+  min_delta: 0.0001
+  val_ratio: 0.2                        # 20% of window for validation
+  
+  # Learning rate scheduler
+  use_scheduler: true
+  scheduler_type: "ReduceLROnPlateau"              # Options: StepLR, ExponentialLR, CosineAnnealingLR, ReduceLROnPlateau
+  scheduler_params:
+    step_size: 30
+    gamma: 0.1
+  
+  # Weight initialization
+  weight_initialization:
+    type: "kaiming_uniform"             # Options: xavier_uniform, xavier_normal, kaiming_uniform, kaiming_normal, normal, uniform
+    gain: 1.0
+  
+  # Loss function
+  loss_function: "mse"                  # Options: mse, mae, mape
+  mape_epsilon: 0.00000001
+  
+  # Gradient clipping
+  gradient_clip_value: 1.0              # Set to a number to enable, e.g., 1.0
+
+output:
+  model_dir: "C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models"
+  best_model_name: "best_model.pth"
+  results_name: "training_results.pth"
+  logs_name: "training_logger.log"
+
+model:
+  type: "cnn2"          # "cnn2", "cnn", or "har"
+  use_ols: true        # only for HAR: false = numerical (Adam); true = analytical OLS
+  print_ols_summary: false
+  dropout_enabled: true  # enable/disable Dropout2d in CNN/CNN2
+  dropout_p: 0.25        # dropout probability
+
+# Rolling window configuration (used by moving_window.py)
+windows:
+  train_window_days: 251  #Array Zählung beginnt bei 0 d.h. sind hier 1001 -> 1000 train days
+  horizon: 1            # one day ahaed 
+  step_size_days: 1     # move window by one day 
+
+# Optional overrides for moving-window outputs/logs
+results_root: "C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models_moving_window"
+log_dir: "C:/Users/vince/Desktop/Lernumgebung/UR/Masterarbeit/Results/models_moving_window"
+log_file: "moving_window_train_test.log"

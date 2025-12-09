@@ -1,0 +1,18 @@
+arch: CNN2
+config_path: C:\Users\vince\Desktop\Lernumgebung\UR\Masterarbeit\config.yaml
+device: cpu
+grid_shape:
+- 8
+- 11
+importance_range:
+- -1.8121694438377745e-06
+- 6.609762931475416e-05
+mean_importance: 2.6613770387484692e-05
+model_path: C:\Users\vince\Desktop\Lernumgebung\UR\Masterarbeit\Results\models\20250902_211158\best_model.pth
+patch_size:
+- 3
+- 3
+std_importance: 2.0899713490507565e-05
+stride:
+- 1
+- 1

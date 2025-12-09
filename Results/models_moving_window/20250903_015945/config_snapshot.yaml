@@ -1,0 +1,98 @@
+iv_surface:
+  csv_path: C:/Users/Masterarbeit/Data/S_P_nach_Filter_20220203_matrix_impl_Martin.csv
+  x_path: C:/Users/Masterarbeit/Data/v17_iv_tensor.pt
+  output_path: C:/Users/Masterarbeit/Data/v17_iv_tensor.pt
+  y_target_df: C:/Users/Masterarbeit/Data/v17_iv_df_target.pkl
+  X_features_df: C:/Users/Masterarbeit/Data/v17_iv_df_features.pkl
+  grid_type: delta
+  delta_range:
+  - -0.5
+  - 0.5
+  restack_delta: true
+  grid_shape:
+  - 10
+  - 18
+  trim_delta_top: 1
+  trim_delta_bottom: 1
+  trim_maturity_left: 2
+  trim_maturity_right: 5
+  min_days: 16
+  max_days: 360
+  option_type: both
+  use_otm_only: true
+  interpolation_method: linear
+  kernel_bandwidth: 1.0
+  normalize: false
+  nan_treatment: zero
+  nan_fill_value: 0.0
+data_split:
+  split_method: temporal
+  test_ratio: 0.3
+  val_ratio: 0.2
+  seed: 42
+  output_dir: C:/Users/Masterarbeit/Data/data_splits
+  train_x_path: X_train2.pt
+  train_y_path: y_train2.pt
+  val_x_path: X_val2.pt
+  val_y_path: y_val2.pt
+  test_x_path: X_test2.pt
+  test_y_path: y_test2.pt
+  save_indices: true
+  indices_path: split_indices3.pt
+  har_df_dir: C:/Users/Masterarbeit/Data/data_splits_tensor_to_df
+  har_df_train_x_name: X_train3_df.pkl
+  har_df_val_x_name: X_val3_df.pkl
+  har_df_test_x_name: X_test3_df.pkl
+  har_df_train_y_name: y_train3_df.pkl
+  har_df_val_y_name: y_val3_df.pkl
+  har_df_test_y_name: y_test3_df.pkl
+target:
+  y_path: C:/Users/Masterarbeit/Data/y_target.pt
+  target_type: forward_iv
+  forecast_horizon: 1_day
+  target_description: One day ahead IV surface prediction
+  normalize_target: false
+  log_transform: false
+training:
+  epochs: 500
+  batch_size: 32
+  learning_rate: 0.0001
+  patience: 15
+  min_delta: 0.0001
+  val_ratio: 0.2
+  use_scheduler: true
+  scheduler_type: ReduceLROnPlateau
+  scheduler_params:
+    step_size: 30
+    gamma: 0.1
+  weight_initialization:
+    type: kaiming_uniform
+    gain: 1.0
+  loss_function: mse
+  mape_epsilon: 1.0e-08
+  gradient_clip_value: 1.0
+output:
+  model_dir: C:/Users/Masterarbeit/Results/models
+  best_model_name: best_model.pth
+  results_name: training_results.pth
+  logs_name: training_logger.log
+model:
+  type: har
+  use_ols: true
+  print_ols_summary: false
+  dropout_enabled: true
+  dropout_p: 0.25
+  regularization:
+    use_ridge: true
+    ridge_alpha: 1.0e-06
+    adaptive_alpha: true
+    min_alpha: 1.0e-08
+    max_alpha: 0.001
+windows:
+  train_window_days: 1001
+  horizon: 20
+  step_size_days: 1
+results_root: C:/Users/Masterarbeit/Results/models_moving_window
+log_dir: C:/Users/Masterarbeit/Results/models_moving_window
+log_file: moving_window_train_test.log
+interactive: true
