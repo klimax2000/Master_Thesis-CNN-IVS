@@ -390,7 +390,7 @@ The U-Net architecture was originally developed for the segmentation of biologic
   <tr>
     <td>
       <img 
-        src="outputs/unetorig.png" 
+        src="outputs/images/unetorig.png" 
         width="350"
       /><br/>
       Original U-Net architecture ( et al., 2015)
